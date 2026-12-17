@@ -146,3 +146,14 @@ p{margin:0 0 1em}
 .narration-chunk{transition:background-color .15s ease}
 .narration-chunk.active{background:#F3E7B8;border-radius:4px}
 @media (max-width:900px){.player-grid{grid-template-columns:1fr}}
+
+/* now playing bar */
+.now-playing{position:sticky;bottom:0;z-index:40;background:rgba(47,93,80,.96);color:#fff;border-top:1px solid #245043;backdrop-filter:blur(8px)}
+.now-playing-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 24px;flex-wrap:wrap}
+.now-playing-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.now-playing-title{color:#fff;font-weight:700;text-decoration:none}
+.now-playing .small{color:#D7E7E1}
+.now-playing-controls{display:flex;gap:8px;flex-wrap:wrap}
+.btn-sm{padding:8px 12px;font-size:.85rem;min-height:38px}
+.now-playing .btn-secondary{color:#fff;border-color:#9FC0B2;background:transparent}
+.now-playing .btn-secondary:hover{background:rgba(255,255,255,.1)}

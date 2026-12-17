@@ -1,8 +1,11 @@
 ﻿import storiesData from "../content/stories.canonical.json";
 import demoData from "../content/demo-retellings.canonical.json";
+import worldData from "../content/world-fables.canonical.json";
 import type { StoriesData, DemoData, Story, DemoRetelling } from "./types";
 
-export const stories = (storiesData as StoriesData).stories;
+const tolstoy = (storiesData as StoriesData).stories;
+const world = (worldData as StoriesData).stories;
+export const stories = [...tolstoy, ...world];
 export const demos = (demoData as DemoData).items;
 export const demoNote = (demoData as DemoData).note;
 export const demoByStoryId = new Map<string, DemoRetelling>(demos.map(d => [d.storyId, d]));
@@ -15,6 +18,7 @@ export function getDemo(storyId: string): DemoRetelling | undefined {
 }
 export const THEMES = Array.from(new Set(stories.map(s => s.theme))).sort((a,b)=>a.localeCompare(b, 'hi'));
 export const LANGUAGES = Array.from(new Set(stories.map(s => s.language)));
+export const COLLECTIONS = Array.from(new Set(stories.map(s => s.collection)));
 
 export const STORY_STATUS = {
   imported: (_s: Story) => true,

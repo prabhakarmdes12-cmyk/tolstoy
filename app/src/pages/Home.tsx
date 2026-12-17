@@ -12,20 +12,20 @@ export function Home() {
           <div>
             <span className="eyebrow">A reading garden for children</span>
             <h1>Tolstoy’s Story Garden</h1>
-            <p className="lead">Short stories from the Leo Tolstoy collection, prepared for gentle reading, reflection, and read-aloud time. This is a careful work-in-progress: stories are cataloged and transparent about review status before publication.</p>
+            <p className="lead">Short moral stories for gentle reading and read-aloud time. Includes the Tolstoy collection (cataloged with rights/review status) plus 120 public-domain world fables for seamless listening across the library.</p>
             <div className="btn-row">
               <Link className="btn" to="/stories">Explore the stories</Link>
               <Link className="btn btn-secondary" to="/stories?demo=1">Try demo experiences</Link>
             </div>
             <div className="stat-row" aria-label="Collection status">
-              <div className="stat"><span className="stat-num">{s.total}</span><span className="stat-label">Stories cataloged</span></div>
+              <div className="stat"><span className="stat-num">{s.total}</span><span className="stat-label">Stories available</span></div>
               <div className="stat"><span className="stat-num">{s.demo}</span><span className="stat-label">Demo experiences</span></div>
               <div className="stat"><span className="stat-num">{s.approved}</span><span className="stat-label">Approved for publish</span></div>
             </div>
           </div>
           <div className="hero-note">
             <h2 style={{fontSize:"1.25rem"}}>Built with care</h2>
-            <p>Original Tolstoy texts are public domain, but this edition’s translation, scans, and illustrations are not rights-cleared here. OCR drafts are shown only as unverified source material. No accounts, no ads, no tracking.</p>
+            <p>Tolstoy originals are public domain, but this edition’s translation/scans/illustrations are not rights-cleared. OCR drafts are shown only as unverified source material. World fables are public-domain imports. No accounts, no ads, no tracking.</p>
           </div>
         </div>
       </section>
@@ -48,16 +48,16 @@ export function Home() {
       <section className="section section-alt">
         <div className="shell grid-3">
           <div className="card">
-            <h3>Read together</h3>
-            <p>Large, calm text and simple navigation designed for a child and grown-up to share.</p>
+            <h3>Listen seamlessly</h3>
+            <p>Press Play on any story and keep listening while you browse. Device read-aloud works across the whole library (voice availability depends on your device).</p>
           </div>
           <div className="card">
             <h3>Honest content status</h3>
-            <p>Every story shows whether it is a draft, in review, or approved. Unavailable media is never faked.</p>
+            <p>Every story shows whether it is a draft, imported, in review, or approved. Unavailable media is never faked.</p>
           </div>
           <div className="card">
             <h3>Growing library</h3>
-            <p>A data-driven story engine supports the full 104-story collection as each story is reviewed and cleared.</p>
+            <p>A data-driven engine supports the full catalog and world-fable collection without per-story hardcoded pages.</p>
           </div>
         </div>
       </section>

@@ -1,12 +1,13 @@
 ﻿import { useMemo, useState, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
-import { stories, THEMES, getDemo } from "../lib/content";
+import { stories, THEMES, COLLECTIONS, getDemo } from "../lib/content";
 import { StoryCard } from "../components/StoryCard";
 
 export function Stories() {
   const [params, setParams] = useSearchParams();
   const [q, setQ] = useState(params.get("q") || "");
   const [lang, setLang] = useState(params.get("lang") || "all");
+  const [collection, setCollection] = useState(params.get("collection") || "all");
   const [theme, setTheme] = useState(params.get("theme") || "all");
   const [demoOnly, setDemoOnly] = useState(params.get("demo") === "1");
 
@@ -14,24 +15,26 @@ export function Stories() {
     const next = new URLSearchParams();
     if (q) next.set("q", q);
     if (lang !== "all") next.set("lang", lang);
+    if (collection !== "all") next.set("collection", collection);
     if (theme !== "all") next.set("theme", theme);
     if (demoOnly) next.set("demo", "1");
     setParams(next, { replace: true });
-  }, [q, lang, theme, demoOnly, setParams]);
+  }, [q, lang, collection, theme, demoOnly, setParams]);
 
   const filtered = useMemo(() => {
     const n = q.trim().toLowerCase();
     return stories.filter(s => {
       if (demoOnly && !getDemo(s.id)) return false;
       if (lang !== "all" && s.language !== lang) return false;
+      if (collection !== "all" && s.collection !== collection) return false;
       if (theme !== "all" && s.theme !== theme) return false;
       if (n) {
-        const hay = `${s.id} ${s.title.display} ${s.theme} ${s.author} ${s.text.ocrDraft}`.toLowerCase();
+        const hay = `${s.id} ${s.title.display} ${s.theme} ${s.author} ${s.collection} ${s.text.ocrDraft}`.toLowerCase();
         if (!hay.includes(n)) return false;
       }
       return true;
     });
-  }, [q, lang, theme, demoOnly]);
+  }, [q, lang, collection, theme, demoOnly]);
 
   return (
     <section className="section">
@@ -40,7 +43,7 @@ export function Stories() {
           <div>
             <span className="eyebrow">The collection</span>
             <h1 style={{fontSize:"clamp(1.8rem,4vw,2.8rem)"}}>Stories</h1>
-            <p>Browse all 104 cataloged entries. Search by title, theme, or text. Items marked “Catalog draft” show unverified OCR source material; “Demo experience” includes an editorial child-friendly adaptation.</p>
+            <p>Browse {stories.length} stories. Search by title, theme, or text. Tolstoy-collection items remain OCR drafts unless reviewed/cleared; world fables are public-domain imports marked for editorial review. Demo experiences include an adaptation layer.</p>
           </div>
         </div>
 
@@ -48,6 +51,13 @@ export function Stories() {
           <div className="field" style={{flex:2}}>
             <label htmlFor="q">Search</label>
             <input id="q" value={q} onChange={e=>setQ(e.target.value)} placeholder="Search title, theme, or words…" />
+          </div>
+          <div className="field">
+            <label htmlFor="collection">Collection</label>
+            <select id="collection" value={collection} onChange={e=>setCollection(e.target.value)}>
+              <option value="all">All collections</option>
+              {COLLECTIONS.map(c => <option key={c} value={c}>{c}</option>)}
+            </select>
           </div>
           <div className="field">
             <label htmlFor="lang">Language</label>
