@@ -2,11 +2,11 @@
 import { getStory, getDemo } from "../lib/content";
 import { DemoExperience } from "../components/DemoExperience";
 import { Notice } from "../components/StoryCard";
+import { NarrationPlayer } from "../components/NarrationPlayer";
 
 function splitScenes(text: string): string[] {
   const paras = text.split(/\n\s*\n/).map(s => s.replace(/\s+/g," ").trim()).filter(Boolean);
   if (paras.length >= 2) return paras.slice(0, 6);
-  // fallback: split by sentences
   const sentences = text.replace(/\s+/g," ").match(/[^.!?।]+[.!?।]?/g)?.map(s=>s.trim()).filter(Boolean) || [text];
   const chunks: string[] = [];
   for (let i=0;i<sentences.length;i+=2) chunks.push(sentences.slice(i,i+2).join(" "));
@@ -41,6 +41,11 @@ export function StoryPage() {
 
         <div className="reader-layout">
           <div className="reader-panel">
+            <NarrationPlayer
+              text={demo ? demo.scenes.join("\n\n") : story.text.ocrDraft}
+              lang={story.language}
+              label={demo ? "Listen to the demo retelling" : "Listen to the draft (OCR)"}
+            />
             {demo ? (
               <DemoExperience demo={demo} />
             ) : (
@@ -49,7 +54,7 @@ export function StoryPage() {
                   <strong>Unverified OCR draft.</strong> This text was extracted by OCR and has not been proofread or approved for publication. It may contain errors, missing words, or wrong punctuation. It is shown here only for editorial preparation.
                 </Notice>
                 <h2 style={{marginTop:20}}>Guided reading (draft)</h2>
-                <p className="small">Read the real OCR draft in small parts. Then use the reflection prompt. This is a reading aid, not an approved children’s edition.</p>
+                <p className="small">Read the real OCR draft in small parts. Then use the reflection prompt. This is a reading aid, not an approved children's edition.</p>
                 {scenes.map((t,i)=>(
                   <div className="scene-card" key={i}>
                     <div className="scene-num">Part {i+1}</div>
@@ -82,7 +87,7 @@ export function StoryPage() {
               <li><strong>Editorial status</strong>{story.editorial.status}</li>
               <li><strong>Rights status</strong>{story.rights.status}</li>
               <li><strong>Publication</strong>{story.editorial.publishReady ? "Approved" : "Not approved / not cleared"}</li>
-              <li><strong>Audio</strong>{story.media.audio.status.replace(/_/g," ")} — {story.media.audio.note}</li>
+              <li><strong>Audio</strong>{story.media.audio.status.replace(/_/g," ")} — {story.media.audio.note}. Device read-aloud is available on this page when supported.</li>
               <li><strong>Illustrations</strong>{story.media.illustrations.status.replace(/_/g," ")} — {story.media.illustrations.note}</li>
             </ul>
             <div className="notice notice-warn" style={{marginTop:16}}>

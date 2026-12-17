@@ -133,3 +133,16 @@ p{margin:0 0 1em}
 @media (prefers-reduced-motion: reduce){
   *{scroll-behavior:auto!important;transition:none!important}
 }
+
+/* narration player */
+.player{margin-bottom:20px}
+.player-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.player-controls{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.player-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end;margin-bottom:10px}
+.player-grid .field{min-width:0}
+.player-grid input[type="range"]{width:100%;min-height:46px}
+.player-status{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:6px}
+.narration-text{margin-top:14px;padding:16px;background:#FBF8F1;border:1px solid var(--line);border-radius:12px;max-height:220px;overflow:auto;line-height:1.9;font-size:.96rem}
+.narration-chunk{transition:background-color .15s ease}
+.narration-chunk.active{background:#F3E7B8;border-radius:4px}
+@media (max-width:900px){.player-grid{grid-template-columns:1fr}}
