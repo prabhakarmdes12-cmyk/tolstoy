@@ -1,0 +1,57 @@
+{
+  "id": "TOL-054",
+  "title": {
+    "native": "खरगोश और मेढक",
+    "display": "खरगोश और मेढक"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 92,
+    "printedPageEnd": 92,
+    "pdfPages": [
+      47
+    ]
+  },
+  "theme": "भय और आशा",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बार खरगोश इकट्ठे हुए और अपनी बदक़िस्मती का रोना रोने लगे : “ लोग , कुत्ते, उक़ाब और दूसरे जानवर भी हमें मार डालते हैं। लगातार डरते रहने और यातना सहने से तो यही ज्यादा अच्छा है कि हम एक बार ही मर जायें। आओ , सब डूब जायें। ”\n\nसभी खरगोश फुदकते हुए फील पर जा पहुंचे, ताकि डूब जायें। मेढकों ने खरगोद्ों की आवाजें सुनीं तो भटपट पानी में डुबकियां लगा लीं। तब एक खरगोश ने कहा: “ज़रा रुक जाओ , भाइयो! डूबने की जल्दी नहीं करो। मेढकों की जिन्दगी तो हमसे भी बुरी है --वे तो हमसे भी डरते हैं।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TOL-096",
+  "title": {
+    "native": "लोमड़ी और भेड़िया",
+    "display": "लोमड़ी और भेड़िया"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 152,
+    "printedPageEnd": 152,
+    "pdfPages": [
+      77
+    ]
+  },
+  "theme": "हिंसा और स्वार्थ",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "किसी लोमड़ी ने एक भेड़िये को अपने दांत तेज करते देखा। लोमड़ी बोली :\n\n“तू किसलिये दांत तेज़ कर रहा है? लड़ने को तो कोई सामने है ही नहीं। ”\n\nभेड़िये ने जवाब दिया:\n\n52 “जब तक लड़ने को कोई नहीं है, तब तक ही मैं अपने\n\nदांत तेज़ कर सकता हूं। लड़ने का वक्त आने पर दांत तेज़ करने की फ़ुरसत ही कहां होगी। ”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

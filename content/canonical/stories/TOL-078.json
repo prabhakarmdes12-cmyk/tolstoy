@@ -1,0 +1,57 @@
+{
+  "id": "TOL-078",
+  "title": {
+    "native": "मोर",
+    "display": "मोर"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 128,
+    "printedPageEnd": 129,
+    "pdfPages": [
+      65
+    ]
+  },
+  "theme": "नेतृत्व और योग्यता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बार पक्षी अपना ज़ार यानी राजा चुनने के लिये जमा हुए। मोर ने अपने पंख फैला लिये और अपने को ज़ार कहने लगा। सभी पक्षियों ने उसकी सुन्दरता के लिये उसे जार चुन लेना चाहा। तभी मैना बोली:\n\n“मोर, तुम हमें यह बताओ कि बाज़ जब हम पर भपटेगा तो जार बन जाने पर तुम उससे हमारी रक्षा कैसे करोगे? ”\n\nमोर को कोई जवाब नहीं सूका। सभी पक्षी सोचने लगे कि मोर को जार चुन लेना ठीक होगा या नहीं। उन्होंने मोर के बजाय उक़ाब को अपना जार चुना।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

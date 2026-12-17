@@ -1,0 +1,57 @@
+{
+  "id": "TOL-005",
+  "title": {
+    "native": "उक़ाब, कौवा और चरवाहा",
+    "display": "उक़ाब, कौवा और चरवाहा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 22,
+    "printedPageEnd": 22,
+    "pdfPages": [
+      12
+    ]
+  },
+  "theme": "समझदारी",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "चरागाह में भेड़ें चर रही थीं। अचानक कहीं से एक उक़ाब प्रकट हुआ, नीचे भपटा, उसने एक मेमने के बदन में अपने पंजे गड़ाये और उसे उड़ा ले गया। कौबे ने यह देखा और उसका भी मांस खाने को मन हो आया। उसने अपने आपसे कहा:\n\n“यह तो बड़ा आसान काम है। मैं भी ऐसा कर सकता हं और मो भी उक़ाब से बेहतर। उक़ाब तो बेवक़ूफ़ है, उसने छोटा-सा मेमना ही उठाया, लेकिन मैं वह मोटा दुम्बा उठा लुंगा।\n\nकौवे ने दुम्बे के बालों में अपने पंजे फंसा दिये और उसे ऊपर उठाना चाहा--लेकिन ऐसा नहीं कर सका। इतना ही नहीं, कौवे की समझ में नहीं आ रहा था कि दुम्बे के बालों में से वह खुद अपने पंजे कैसे निकाले। इसी वक्त चरवाहा आया , उसने दुम्बे के वालों में से कौवे के पंजे निकाले और उसे मारकर फेंक दिया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

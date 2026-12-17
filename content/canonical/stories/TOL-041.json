@@ -1,0 +1,57 @@
+{
+  "id": "TOL-041",
+  "title": {
+    "native": "व्याध-पतंग और चींटियां",
+    "display": "व्याध-पतंग और चींटियां"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 74,
+    "printedPageEnd": 74,
+    "pdfPages": [
+      38
+    ]
+  },
+  "theme": "समय और तैयारी",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "पतभड़ में चींटियों का गेहूं भीग गया और वे उसे सुखाने लगीं। भूले व्याध-पतंग ने उनसे खाने को गेहूं मांगा। चींटियों ने उससे पूछा:\n\n“तूने गर्मियों में अपने लिये खुराक क्यों जमा नहीं की? ”\n\nव्याघ-पतंग ने उत्तर दिया;\n\n“ फ़ुरसत नहीं थी --मैं गाने गाता रहा। ”\n\nचींटियां हंस पड़ीं और बोलीं :\n\n“अगर तू ग्रार्मियों में गाने गाता रहा तो अब जाड़े में नाचता रह।”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

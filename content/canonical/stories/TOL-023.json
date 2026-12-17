@@ -1,0 +1,57 @@
+{
+  "id": "TOL-023",
+  "title": {
+    "native": "लोमड़ी और भेड़िया",
+    "display": "लोमड़ी और भेड़िया"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 50,
+    "printedPageEnd": 50,
+    "pdfPages": [
+      26
+    ]
+  },
+  "theme": "सोच और उपाय",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "पिस्सुओं ने एक लोमड़ी का बुरा हाल कर डाला। उसने पिस्सुओं से पिंड छुड़ने की एक तरकीब सोची। वह नदी पर गयी और बहुत धीरे-धीरे अपनी पूंछ पानी में डालने लगी। पिस्सू उसकी पूंछ से उछलकर उसकी पीठ पर आ ग़ये। तब लोमड़ी अपनी पिछली टांगों को पानी में डालने लगी। पिस्सू उसकी पीठ पर और आगे-आगे, गर्दन तथा सिर पर जाने लगे। लोमड़ी और अधिक गहराई में चली गयी और सिर्फ़ उसका सिर ही बाहर दिखाई देता रह गया। सारे पिस्सू उसके थूथन पर जमा हो गये। तब लोमड़ी ने पानी में डुबकी लगा दी। पिस्सू तट पर भाग गये और लोमड़ी दूसरी जगह पर पानी से बाहर आ गयी।\n\nभेड़िये ने यह सब देखा और इसी चीज़ को और भी बेहतर ढंग से करना चाहा। भेड़िये ने फ़ौरन नदी में छलांग लगा दी, गहरी डुबकी लगायी और यह सोचकर देर तक पानी में बैठा रहा कि उसके बदन पर चिपके हुए सारे पिस्सू मर जायेंगे। वह पानी से बाहर निकला तो सारे पिस्सू -फिर से सजीव हो उठे और उसे काटने लगे।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

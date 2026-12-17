@@ -1,0 +1,58 @@
+{
+  "id": "TOL-076",
+  "title": {
+    "native": "खरगोश और कछुआ",
+    "display": "खरगोश और कछुआ"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 125,
+    "printedPageEnd": 125,
+    "pdfPages": [
+      63
+    ]
+  },
+  "theme": "निरंतर प्रयास",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक खरगोश और कछुए में बहस हो गयी कि कौन ज़्यादा तेज दौड़ता है। उन्होंने डेढ़ किलोमीटर तक दौड़ लगाने का फ़ैसला किया। खरगोश तो फ़ौरन ही कछुए से आगे निकल गया “मुझे उतावली करने की क्या ज़रूरत है? मैं थोड़ी देर बैठकर आराम कर सकता हूं।” वह बैठ गया और उसे नींद आ गयी। लेकिन कछुआ लगातार रेंगता रहा, रेंगता रहा और जब खरगोश की आंख खुली तो कछुआ डेढ़ किलोमीटर तक की मंजिल तय भी कर चुका था।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "demo_script_available",
+    "template": "sequence_the_race",
+    "demoScriptId": "TOL-076"
+  },
+  "availability": "catalog_only"
+}

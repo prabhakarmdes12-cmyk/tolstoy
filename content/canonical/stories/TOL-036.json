@@ -1,0 +1,57 @@
+{
+  "id": "TOL-036",
+  "title": {
+    "native": "मुर्ग़ी और सोने के अंडे",
+    "display": "मुर्ग़ी और सोने के अंडे"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 67,
+    "printedPageEnd": 67,
+    "pdfPages": [
+      34
+    ]
+  },
+  "theme": "धैर्य और लालच",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "किसी एक आदमी की मुर्गी सोने के अंडे देती थी। उसने एक बार ही बहुत-सा सोना हासिल करना चाहा और यह मानते हुए कि मुर्गी के भीतर सोने का बहुत बड़ा डला है, उसे मांर डाला। लेकिन भीतर से यह मुर्गी बाक़ी मुर्गियों जैसी ही",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

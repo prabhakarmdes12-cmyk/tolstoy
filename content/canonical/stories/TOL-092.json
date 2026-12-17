@@ -1,0 +1,57 @@
+{
+  "id": "TOL-092",
+  "title": {
+    "native": "सूखी घास पर कुत्ता",
+    "display": "सूखी घास पर कुत्ता"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 146,
+    "printedPageEnd": 146,
+    "pdfPages": [
+      74
+    ]
+  },
+  "theme": "स्वार्थ",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक कुत्ता सायबान में सूखी घास पर लेटा हुआ था। एक गाय का घास खाने को मन हुआ, वह सायबान में गयी, उसने सूखी घास के ढेर के पास जाकर उसमें अपना सिर घुसेड़ दिया और जैसे ही घास से मुँह भरा, वैसे ही कुत्ता गुरति हुए उस पर भपटा। गाय वहां से दूर हट गयी और बोली : ह॒\n\n“न तो खुद खाता है और न मुझे ही खाने देता है।”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

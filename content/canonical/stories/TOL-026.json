@@ -1,0 +1,57 @@
+{
+  "id": "TOL-026",
+  "title": {
+    "native": "साही और विषहीन सांप",
+    "display": "साही और विषहीन सांप"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 53,
+    "printedPageEnd": 53,
+    "pdfPages": [
+      27
+    ]
+  },
+  "theme": "सीमाओं का सम्मान",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक साही विषहीन सांप के पास गई और बोली:\n\n“भैया, मुझे कुछ देर के लिये अपने बिल में रह लेने दे।”\n\nविषहीन सांप ने उसे अपने बिल में आ जाने दिया। साही के बिल में आते ही विषहीन सांप के बच्चों का जीना हराम हो गया। विषहीन सांप ने उससे कहा:\n\n“मैंने तुझे कुछ देर के लिये बिल में आने दिया था। अब तू यहां से चली जा, मेरे बच्चों को तेरे कांटे चुभते हैं और उन्हें दर्द होता है। ”\n\nसाही ने जवाब दिया:\n\n“जिन्हें दर्द होता है, वे यहां से चले जायें, मेरे लिये तो यहां ही बड़ा मज़ा है।”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

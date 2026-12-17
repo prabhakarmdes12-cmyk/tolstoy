@@ -1,0 +1,57 @@
+{
+  "id": "TOL-001",
+  "title": {
+    "native": "घोड़ा और घोड़ी",
+    "display": "घोड़ा और घोड़ी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 15,
+    "printedPageEnd": 15,
+    "pdfPages": [
+      8
+    ]
+  },
+  "theme": "सलाह और जिम्मेदारी",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक घोड़ी दिन-रात खेत में चरती रहती, हल में जुता नहीं करती थी, जबकि घोड़ा दिन के वक़्त हल में जुता रहता और रात को चरता। घोड़ी ने उससे. कहा :\n\n“किसलिये जुता करते हो? तुम्हारी जगह मैं तो कभी ऐसा न करती। मालिक मुझ पंर चाबुक बरसाता, मैं उस पर दुलत्ती चलाती। ”\n\nअगले दिन घोड़े ने ऐसा ही किया। किसान ने देखा कि घोड़ा अड़ियल हो गया है, इसलिये उसने घोड़ी को ही हल में जोत दिया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

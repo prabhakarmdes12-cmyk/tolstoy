@@ -1,0 +1,57 @@
+{
+  "id": "TOL-082",
+  "title": {
+    "native": "बटेर और शिकारी",
+    "display": "बटेर और शिकारी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 133,
+    "printedPageEnd": 133,
+    "pdfPages": [
+      67
+    ]
+  },
+  "theme": "विश्वासघात",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बटेर किसी शिकारी के जाल में फंस गया और उसकी मिन््नत-समाजत करने लगा कि वह उसे छोड़ दे।\n\n“तुम मुझे आज़ाद कर दो,” वह बोला, “मैं तुम्हारे काम आऊंगा। मैं दूसरे बटेरों को तुम्हारे जाल में ला फंसाऊंगा। / *\n\n“सुन रे, बटेर,” शिकारी बोला, “मैंने तो यों भी तुमे न छोड़ा होता और अब बिल्कुल नहीं छोड़ंगा । मैं तो सिर्फ़ इसलिये ही तेरी गर्दन मरोड़ दूंगा कि तू अपने भाइयों के साथ ग़रह्दारी करना चाहता है।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

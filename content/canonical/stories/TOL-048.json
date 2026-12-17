@@ -1,0 +1,57 @@
+{
+  "id": "TOL-048",
+  "title": {
+    "native": "मुर्ग़ी और अबाबील",
+    "display": "मुर्ग़ी और अबाबील"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 84,
+    "printedPageEnd": 84,
+    "pdfPages": [
+      43
+    ]
+  },
+  "theme": "विवेक",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक मुर्गी को सांप के अंडे मिल गये। वह उन्हें सेने लगी। अबाबील ने यह देखा और बोली:\n\n“कैसी बुद्धू है री, तू! तू इन्हें अंडों से बाहर निकालेगी और ये बड़े होने पर सबसे पहले तुझे ही डसेंगे।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

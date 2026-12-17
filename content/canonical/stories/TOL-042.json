@@ -1,0 +1,58 @@
+{
+  "id": "TOL-042",
+  "title": {
+    "native": "मेढकी और शेर",
+    "display": "मेढकी और शेर"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 75,
+    "printedPageEnd": 76,
+    "pdfPages": [
+      38,
+      39
+    ]
+  },
+  "theme": "भय और वास्तविकता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "शेर ने मेढकी को बहुत ज़ोर से टरटराते सुनकर यह सोचा कि ज़रूर कोई बहुत बड़ा जानवर है जो ऐसे शोर मचा रहा है। वह कुछ देर तक इन्तज़ार करता रहा और तब उसने एक मेढकी को दलदल में से बाहर आते देखा। शेर ने अपने पंजे से उसे कुचल डाला :\n\n“देखो तो ज़रा-सी मेढकी ने ही मुझे डरा दिया।”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

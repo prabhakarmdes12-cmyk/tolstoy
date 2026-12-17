@@ -1,0 +1,57 @@
+{
+  "id": "TOL-021",
+  "title": {
+    "native": "शेर और गधा",
+    "display": "शेर और गधा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 48,
+    "printedPageEnd": 48,
+    "pdfPages": [
+      25
+    ]
+  },
+  "theme": "आत्मज्ञान",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बार एक शेर शिकार के लिये निकला तो उसने गधे को अपने साथ ले लिया और उससे बोला:\n\n“गधे, तुम जंग्रल में जाकर पूरे ज़ोर से रेंको। तुम्हारा गला काफ़ी बड़ा है। तुम्हारे रेंकने से जो भी जानवर डरकर भागने लगेंगे, मैं उन्हें कपट लूंगा।\n\nगधे ने ऐसा ही किया। वह खूब ज़ोर से रेंकने लगा और जानवर अपनी सुध-बुध भूलकर दौड़ने लगे। शेर उनका शिकार कर लेता था। शिकार खत्म होने पर शेर ने गधे से कहा:\n\n“ शाबाश्य है तुम्हें, तुम खूब रेंकते रहे।\n\nतब से गधा इसी तरह रेंकेत और यह इन्तज़ार करता रहता है कि कोई उसकी तारीफ़ करे।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "TOL-073",
+  "title": {
+    "native": "सरकंडा और जैतून का पेड़",
+    "display": "सरकंडा और जैतून का पेड़"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 121,
+    "printedPageEnd": 122,
+    "pdfPages": [
+      61,
+      62
+    ]
+  },
+  "theme": "लचीलापन",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "सरकंडे और जैतून के पेड़ में यह बहस हो गयी कि उन दोनों में से कौन ज़्यादा मज़बूत और ताक़तवर है। जैतून के पेड़ ने सरकंडे का मज़ाक़ उड़ाते हुए कहा कि वह तो हवा का हर भोंका आने पर भुक जाता है। सरकंडा खामोश रहा। जोर की आंधी आयी--सरकंडा खूब हिलता-डुलता, दायें-बायें होता और ज़मीन तक भुकता रहा--इस तरह बच गया। जैतून के पेड़ ने अपनी शाखाओं को आंधी के खिलाफ़ अकड़ा लिया और इस तरह टूट गया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TOL-009",
+  "title": {
+    "native": "तीतर और लोमड़ी",
+    "display": "तीतर और लोमड़ी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 28,
+    "printedPageEnd": 29,
+    "pdfPages": [
+      15
+    ]
+  },
+  "theme": "सतर्कता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 2,
+  "text": {
+    "ocrDraft": "किसी पेड़ पर तीतर बैठा था। लोमड़ी उसके क़रीब आई और बोली :\n\n“नमस्ते, तीतर, मेरे प्यारे मित्र। जैसे ही सुनी तुम्हारी आवाज , वैसे ही मिलने आ गयी तुम्हारे पास। ”\n\n“बड़ी मेहरबानी की है तुमने,” तीतर ने जवाब दिया।\n\nलोमड़ी ने यह ढोंग किया मानो उसे सुनाई न दे रहा हो और बोली : “तुम क्या कह रहे हो? मुझे सुनाई नहीं दे रहा। तुम अच्छे तीतर, मेरे प्यारे मित्र, घास पर घूमने, मुभसे बातें करने के लिये नीचे क्यों नहीं आ जाते? पेड़ पर से मुझे तुम्हारी आवाज़ सुनायी नहीं दे रही।\n\nतीतर ने जवाब दिया: “मैं घास पर आने से डरता हूं। हम परिन्दों के लिये ज़मीन पर चलना खतरनाक होता है।\n\n“ तुम क्या मुझसे डरते हो?” लोमड़ी ने पूछा।\n\n“तुमसे नहीं, दूसरे जानवरों से डरता हूं,” तीतर ने उत्तर दिया। “सभी तरह के जानवर होते हैं।\n\n“नहीं, प्यारे तीतर, मेरे अच्छे मित्र, आज से यह क़ानून बना दिया गया है कि सारी पृथ्वी पर अमन-चैन होना चाहिये। आज से जानवर एक दूसरे को हानि नहीं पहुंचायेंगे। ” ९\n\n“यह तो बहुत अच्छा हुआ,” तीतर ने जबाब दिया, “क्योंकि उधर से कुछ कुत्ते भागते आ रहे हैं। अगर पहलेवाली बात होती तो तुम्हें भागना पड़ता, लेकिन अब तुम्हारे लिये डरने की कोई बात नहीं। ”\n\nकुत्तों के बारे में सुनकर लोमड़ी के कान खड़े हो गये और बह भागने को तैयार हो गयी। “तुम किधर चल दीं?” तीतर ने पूछा। “अब तो क़ानून बन गया है, कुत्ते तुम्हारा बाल भी बांका नहीं करेंगे। 29 “कौन जाने!” लोमड़ी ने जवाब दिया। “हो सकता है कि उन्होंने क़ानून के बारे में न सुना हो। ” और दुम दबाकर भाग गयी।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

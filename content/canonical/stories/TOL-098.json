@@ -1,0 +1,57 @@
+{
+  "id": "TOL-098",
+  "title": {
+    "native": "दो मेढक",
+    "display": "दो मेढक"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 154,
+    "printedPageEnd": 154,
+    "pdfPages": [
+      78
+    ]
+  },
+  "theme": "दूरदर्शिता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "गर्मी से सारे तालाब और दलदल सूख गये। दो मेढक पानी की तलाश में गये, फुदककर कुएं की मेंड़ पर बैठ गये और सोचने लगे कि कुएं में कूदें या न कूदें। जवान मेढक बोला :\n\n“हमें कूद जाना चाहिये। वहां पानी बहुत है और वहां हमें परेशान भी कोई नहीं करेगा। ”\n\nलेकिन दूसरे मेढक ने जवाब दिया:\n\n“नहीं, हमें नहीं कूदना चाहिये। पानी तो झायद वहां बहुत है, लेकिन अगर कुआं सूख गया तो हम वहां से बाहर तो नहीं निकल सकेंगे। ”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

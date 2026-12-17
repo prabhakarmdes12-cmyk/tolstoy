@@ -1,0 +1,57 @@
+{
+  "id": "TOL-029",
+  "title": {
+    "native": "झूठा लड़का",
+    "display": "झूठा लड़का"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 57,
+    "printedPageEnd": 57,
+    "pdfPages": [
+      29
+    ]
+  },
+  "theme": "सच्चाई और विश्वास",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक लड़का भेड़ों का रेवड़ चराता था। उसने मानों यह मानते हुए कि उसे भेड़िया दिखाई दिया है, चिल्लाना शुरू किया:\n\n“मदद करो, भेडिया आ गया, भेड़िया आ गया!”\n\nकिसान भागकर आये और उन्होंने देखा कि लड़के ने भूठ बोला है। लड़के ने दो-तीन बार ऐसे ही किया और अगली बार सचमुच ही भेड़िया आ गया।\n\nलड़का चिल्लाने लगा:\n\n“जल्दी से भागकर आओ, जल्दी से, भेड़िया आ गया!\n\nकिसानों ने सोचा कि वह पहले की तरह इस बार भी उन्हें धोखा दे रहा है और इसलिये कोई -भी उसकी मदद को नहीं आया। भेडिये ने देखा कि उसके लिये डरने की कोई बात नहीं है और उसने सारी भेड़ें मार डालीं।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

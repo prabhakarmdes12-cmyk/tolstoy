@@ -1,0 +1,57 @@
+{
+  "id": "TOL-033",
+  "title": {
+    "native": "गधा और घोड़ा",
+    "display": "गधा और घोड़ा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 62,
+    "printedPageEnd": 63,
+    "pdfPages": [
+      32
+    ]
+  },
+  "theme": "सहयोग",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक आदमी के पास एक गधा और एक घोड़ा. था। वे सड़क पर चले जा रहे थे। गधे ने घोड़े से कहा:\n\n“मुझ पर बहुत ज़्यादा बोफ लदा हुआ है। मैं इसे ले जा नहीं पाऊंगा, थोड़ा-सा तू ले। ”\n\nघोड़े ने उसकी बात नहीं मानी। बहुत ज़्यादा बोझ की वजह से गधा ग्रिकर मर गया। मालिक ने गधे की पीठ पर लदा हुआ सारा बोक और साथ ही गधे की खाल भी घोड़े की पीठ पर लाद दी। तब घोड़े ने दुखी होते हुए कहा:\n\n“ओह, मैं बेचारा, क्रिस्मत का मारा! मैंने गधे का थोड़ासा बोक भी अपनी पीठ पर नहीं लेना चाहा था और अब मुझे उसका सारा बोझ और साथ ही उसकी खाल भी ले जानी पड़ रही है।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

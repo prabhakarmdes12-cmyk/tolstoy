@@ -1,0 +1,57 @@
+{
+  "id": "TOL-002",
+  "title": {
+    "native": "लोमड़ी और सारस",
+    "display": "लोमड़ी और सारस"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 16,
+    "printedPageEnd": 17,
+    "pdfPages": [
+      9
+    ]
+  },
+  "theme": "समान व्यवहार",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक लोमड़ी ने सारस को अपने यहां खाने पर बुलाया और चौंडी तदतरी में दलिया डालकर उसके सामने रख दिया। सारस अपनी लम्बी चोंच से कुछ भी नहीं खा पाया और लोसड़ी खुद ही सारा दलिया चाट-चाटकर खा गयी। अगले दिन सारस ने लोमड़ी को- अपने घर आमन्त्रित किया और तंग मुंहवाली सुराही में शोरबा डालकर लोमड़ी के सामने पेश कर\n\nदिया। लोमड़ी सुराही में अपनी थूथनी नहीं घुसेड़ सकी, लेकिन सारस ने अपनी पूरी गर्दन उसमें डालकर खुद ही सारा शोरबा पी लिया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

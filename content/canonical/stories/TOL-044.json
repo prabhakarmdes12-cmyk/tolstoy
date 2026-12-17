@@ -1,0 +1,57 @@
+{
+  "id": "TOL-044",
+  "title": {
+    "native": "नौकरानियां और मुर्ग़ा",
+    "display": "नौकरानियां और मुर्ग़ा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 78,
+    "printedPageEnd": 78,
+    "pdfPages": [
+      40
+    ]
+  },
+  "theme": "कारण और परिणाम",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक गुह-स्वामिनी अपनी नौकरानियों को रात को ही जगा देती और जैसे ही मुर्गा बांग देता, वैसे ही उन्हें काम में जुटा देती। नौकरानियों को यह अच्छा नहीं लगता था और इसलिये उन्होंने मुर्गे को मार डालने का इरादा बनाया, ताकि वह मालकिन को जगाया न करे। उन्होंने उसे मार डाला, लेकिन इससे उनकी हालत और भी ख़राब हो गयी। मालकिन इस डर से कि कहीं देर तक सोती न रह जाये, और भी जल्दी उठने तथा नौकरानियों को पहले से भी जल्दी जग्राने लगी।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

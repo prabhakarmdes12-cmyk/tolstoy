@@ -1,0 +1,57 @@
+{
+  "id": "TOL-012",
+  "title": {
+    "native": "मोटा हो जानेवाला चूहा",
+    "display": "मोटा हो जानेवाला चूहा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 34,
+    "printedPageEnd": 34,
+    "pdfPages": [
+      18
+    ]
+  },
+  "theme": "संयम",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक चूहा फ़र्श के तख्तों को कुतरता रहा, फ़र्की में सूरास्र हो गया। चूहा उसमें से भीतर घुस गया और वहां उसे खाने को बहुत कुछ मिल ग्या। चूहा लालची था, उसने इतना अधिक खाया कि उसका पेट बेहद फूल गया। दिन निकलने पर चूहे ने अपनी जगह वापस जाना चाहा, लेकिन उसका पेट इतना फूला हुआ था कि वह सूराख में से नहीं गुज़र सका।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

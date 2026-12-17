@@ -1,0 +1,57 @@
+{
+  "id": "TOL-032",
+  "title": {
+    "native": "कछुआ और उक़ाब",
+    "display": "कछुआ और उक़ाब"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 60,
+    "printedPageEnd": 61,
+    "pdfPages": [
+      31
+    ]
+  },
+  "theme": "अपनी क्षमता पहचानना",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक कछुआ उक़ाब की मिन्नत करने लगा कि वह उसे उड़ना सिखा दे। उक़ाब ने उसे समभाया कि हवा में उड़ना कछुओं का काम नहीं। लेकिन कछुआ लगातार उसकी मिन्नत करता रहा। तब उक़ाब उसे अपने पंजों में उठाकर आकाश में ले गया और हवा में छोड़ दिया। कछुआ पत्थरों पर गिरा और उसके टुकड़े-टुकड़े हो गये।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

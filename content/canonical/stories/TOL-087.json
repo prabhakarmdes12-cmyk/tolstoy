@@ -1,0 +1,57 @@
+{
+  "id": "TOL-087",
+  "title": {
+    "native": "चमगादड़",
+    "display": "चमगादड़"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 139,
+    "printedPageEnd": 139,
+    "pdfPages": [
+      70
+    ]
+  },
+  "theme": "अवसरवाद",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "बहुत पुराने ज़माने में जानवरों और पक्षियों के बीच जोर की' लड़ाई हुई। चमगादड़ ने न तो जानवरों. और न पक्षियों का साथ दिया, बल्कि इस इन्तज़ार में रहा कि कौनसा पक्ष जीतता है।\n\nशुरू में पक्षी जानवरों पर विजयी होने लगे तो चमगादड़ उनके साथ हो गया, उनके साथ उड़ता रहा और अपने को पक्षी कहता रहा। लेकिन बाद में जब जानवरों की जीत होने लगी तो चमगादड़ उनके साथ जा मिला। उसने उन्हें अपने दांत और पंजे दिखाये और यकीन दिलाया कि वह जानवर है तथा जानवरों को प्यार करता है। आख़िर में पक्षी जीत गये और चमगादड़ फिर से उनके पास पहुंचा। लेकिन पक्षियों ने उसे खदेड़ दिया।\n\nचमगादड़ अब जानवरों के पास भी नहीं जा सकता था। तब से चमगादड़ तहखानों और पेड़ों के कोटरों में रहता है, सिर्फ़ ज्ञामों को ही बाहर निकलता है और न तो जानवरों और न पक्षियों के ही साथ रहता है।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

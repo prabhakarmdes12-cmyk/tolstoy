@@ -1,0 +1,57 @@
+{
+  "id": "TOL-008",
+  "title": {
+    "native": "चुहिया, मुर्ग़ा और बिल्ला",
+    "display": "चुहिया, मुर्ग़ा और बिल्ला"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 26,
+    "printedPageEnd": 27,
+    "pdfPages": [
+      14
+    ]
+  },
+  "theme": "दिखावे से सावधानी",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 2,
+  "text": {
+    "ocrDraft": "नन््ही चुहिया घूमने के लिये बाहर गयी। उसने अहाते में चक्कर लगाया और मां के पास वापस आ गयी।\n\n“ओह अम्मां, मैंने दो जानवर देखे हैं। उनमें से एक भयानक और दूसरा दयालु है।\n\nमां ने पूछा:\n\n“ कैसे लगते हैं ये जानवर? ”\n\nनन््ही चुहिया ने जवाब दिया:\n\n“उनमें से एक बड़ा भयानक है, अहाते में बड़ी अकड़\n\nसे चल रहा था--उसके पंजे काले हैं, कलगी लाल है, आंखों के डेले बाहर को निकले हुए. हैं और नाक हुक जैसी है। जब मैं उसके पास से गुज़री तो उसने अपना बड़ा-सा मुंह खोल लिया, एक टांग ऊपर उठा ली और इतने जोर से चिल्लाया कि डर के मारे मेरी समझ में ही नहीं आ रहा था कि मैं कहां जाऊं।\n\n“यह मुर्गा है,” ननन्हीं चुहिया की मां ने जवाब दिया। “बह किसी के साथ कभी बुराई नहीं करता, उससे डरने की जरूरत नहीं। और दूसरा जानवर कैसा है?\n\n“दूसरा लेटा हुआ धूप सेंक रहा था। उसकी गर्दन सफ़ेद है, पैर भूरे और नर्म-तर्म हैं। वह अपनी सफ़ेद छाती को चाट रहा था और मेरी तरफ़ देखते हुए अपनी पूंछ को प्रीरे-धीरे हिला रहा था। / नन््ही चुहिया की मां कह उठी:\n\n“अरी तू निरी बुद्ध है, बिल्कुल बुद्धू है। यही तो बिल्ला",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

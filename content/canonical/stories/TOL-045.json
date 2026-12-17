@@ -1,0 +1,57 @@
+{
+  "id": "TOL-045",
+  "title": {
+    "native": "कुत्ता और उसकी परछाई",
+    "display": "कुत्ता और उसकी परछाई"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 79,
+    "printedPageEnd": 79,
+    "pdfPages": [
+      40
+    ]
+  },
+  "theme": "लालच",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक कुत्ता तख्ते पर चलते हुए नदी को लांघ रहा था और उसके मुंह में मांस का दुकड़ा था। पानी में उसे अपनी परछाईं नज़र आयी और उसने सोचा कि एक दूसरा कुत्ता मांस लिये जा रहा है। उसने मांस का अपना टुकड़ा फेंक दिया और उस दूसरे कुत्ते के मुंह से मांस छीनने के लिये उस पर अपटा। लेकिन वहां न तो कुत्ता था और न मांस ही। इसी बीच उसके मांस को लहर बहा ले गयी।\n\nइस तरह यह कुत्ता मांस के बिना ही रह गया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

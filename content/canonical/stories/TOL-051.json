@@ -1,0 +1,57 @@
+{
+  "id": "TOL-051",
+  "title": {
+    "native": "लोमड़ी और बकरा",
+    "display": "लोमड़ी और बकरा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 87,
+    "printedPageEnd": 87,
+    "pdfPages": [
+      44
+    ]
+  },
+  "theme": "दूरदर्शिता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बकरे को बहुत जोर की प्यास लगी। वह ढाल , से नीचे उतरकर कुएं पर चला गया, उसने छककर पानी पी लिया और इसके परिणामस्वरूप बहुत भारी हो गया। वह ढाल पर वापस चढ़ने लगा, मगर ऐसा नहीं कर पाया और मिमियाने लगा। लोमड़ी ने उसे देखा और बोली:\n\n“तेरे साथ ऐसा ही होना चाहिये था, उल्लू! अगर तेरे दिमाग्र में उतनी ही अक्ल होती जितने तेरी दाढ़ी में बाल हैं तो तूने नीचे उतरने से पहले यह सोचा होता कि वापस कैसे जायेगा। /",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

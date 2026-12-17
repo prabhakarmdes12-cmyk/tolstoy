@@ -1,0 +1,57 @@
+{
+  "id": "TOL-016",
+  "title": {
+    "native": "समुद्र, नदियां और नाले",
+    "display": "समुद्र, नदियां और नाले"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 38,
+    "printedPageEnd": 39,
+    "pdfPages": [
+      20
+    ]
+  },
+  "theme": "तर्क और वचन",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक आदमी ने दूसरे से बहस करते हुए कहा कि वह बहुत ज़्यादा पानी पी सकता है। वह बोला:\n\n“मैं तो समुद्र ही पी सकता हूं।\n\n“ नहीं पी सकते।\n\n“पी सकता हूं। बेशक शर्त लगा लो। मैं एक हजार रूबलों की शर्त लगाने को तैयार हूं कि पूरा समुद्र ही पी जाऊंगा।\n\nअगली सुबह को इस आदमी से कहा गया:\n\n“या तो तुम जाकर सागर को पियो या एक हज़ार रूबल दो!\n\nइस आदमी ने जवाब दिया:\n\n“मैंने समुद्र पी की बात कही थी और उसे पी भी जाऊंगा। लेकिन मैंने सभी नदियां पीने को नहीं कहा था। सारी नदियों और नालों के पानी को समुद्र में जाने से रोक दो और तब मैं समुद्र को पी जाऊंगा। ”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

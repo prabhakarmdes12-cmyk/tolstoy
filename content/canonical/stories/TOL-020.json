@@ -1,0 +1,57 @@
+{
+  "id": "TOL-020",
+  "title": {
+    "native": "बिल्ला और घंटी",
+    "display": "बिल्ला और घंटी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 46,
+    "printedPageEnd": 47,
+    "pdfPages": [
+      24
+    ]
+  },
+  "theme": "योजना और अमल",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बिल्ले के कारण चूहों का नाक में दम आ गया। बह हर दिन ही दो-तीन चूहे खा जाता था। चूहों ने अपनी सभा बुलायी और विचार करने लगे कि बिल्ले से कैसे बचें। वे सोचते रहे, सोचते रहे--मगर उनकी समभक में कोई उपाय नहीं आया।\n\nतब एक छोटा-सा चुहा बोला:\n\n“मैं तुम्हें बिल्ले से बचने को तरकीब बताता हूं। हम इसीलिये मारे जाते हैं कि हमें उसके अपने क़रीब आने का पता नहीं चलता। बिलले के गले में घण्टी बांध देनी चाहिये, ताकि वह टनटन बजती रहे। ऐसा होने पर वह जब भी हमारे क़रीब आयेगा, हमें घण्टी सुनायी दे जायेगी और हम भाग जायेंगे।\n\n“तेरी यह सलाह बहुत अच्छी है,” एक बूढ़े चूहे ने कहा, “लेकिन बिल्ले के गले में किसी को घण्टी तो बांधनी चाहिये। तू ने तरकीब तो अच्छी सोची है, लेकिन हम तुमे तभी धन्यवाद देंगे, जब तू बिल्ले के गले में घण्टी बांध देगा।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

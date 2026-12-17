@@ -1,0 +1,57 @@
+{
+  "id": "TOL-075",
+  "title": {
+    "native": "खरगोश",
+    "display": "खरगोश"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 124,
+    "printedPageEnd": 124,
+    "pdfPages": [
+      63
+    ]
+  },
+  "theme": "सावधानी",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक खरगोश कुत्तों से बचकर जंगल में भाग गया। जंगल में उसे चैन मिला, लेकिन चूंकि बहुत ज़्यादा डर गया था, इसलिये उसने और भी अधिक अच्छी तरह से छिप जाना चाहा। वह कोई और भी गहरी जगह ढूंढ़ने लगा, एक खडडु में पेड़ों के भुरभुट में घुस गया, मगर वहां एक भेड़िया छिपा हुआ था जिसने उसे दबोच लिया। “दायद यह ठीक ही कहा जाता है,” खरगोश ने सोचा, “कि जो है, उसी से सब्र करना चाहिये। मैं ज़्यादा अच्छी तरह से छिपना चाहता था, इसलिये मारा ही गया। ”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

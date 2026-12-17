@@ -1,0 +1,57 @@
+{
+  "id": "TOL-100",
+  "title": {
+    "native": "सांड और मेढकी",
+    "display": "सांड और मेढकी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 156,
+    "printedPageEnd": 156,
+    "pdfPages": [
+      79
+    ]
+  },
+  "theme": "ईर्ष्या और तुलना",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक सांड भील के पास चला ग्रया। वहां मेढक-मेढकियां थे। एक मेढक को तो उसने कुचल भी डाला और बाक़ी पानी में भाग गये। एक मेढकी का बच्चा अपनी मां के पास गया और बोला:\n\n“ओह, मां, कितना बड़ा जानवर देखा है मैंने ---दिल में दहशत पैदा करता है।”\n\n“” क्या मुभसे भी बड़ा है?” मां ने पूछा।\n\n“कहीं बड़ा। ”\n\nबूढ़ी मेढकी ने अपने को फुला लिया और पूछा:\n\n“क्या वह अब भी मुभसे बड़ा है?”\n\n“हां, बड़ा है।”\n\nमेढकी ने अपने को और फुला लिया।\n\n“क्या वह अब भी मुभसे बड़ा है?”\n\n“हां, बड़ा है। अपने को फुलाते हुए बेशक फट जाओ, लेकिन सांड के बराबर नहीं हो सकेगी। ”\n\nबूढ़ी भेढकी ने पूरा ज़ोर लगाकर अपने को फुलाया और फट ग्रयी।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

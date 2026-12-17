@@ -1,0 +1,57 @@
+{
+  "id": "TOL-099",
+  "title": {
+    "native": "मादा-भेड़िया और सूअर",
+    "display": "मादा-भेड़िया और सूअर"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 155,
+    "printedPageEnd": 155,
+    "pdfPages": [
+      78
+    ]
+  },
+  "theme": "सावधानी और भरोसा",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक मादा-भेड़िया ने सूअर से अनुरोध किया कि वह उसे\n\nअपने यहां रात बिता लेने दो। सूअर ने उसे ऐसा करने दिया। उसी रात मादा-भेड़िया ने बच्चे दे दिये। कुछ समय बाद सूअर ने अपनी जगह खाली करने को कहा।\n\n“तुम तो देख ही रहे हो कि बच्चे छोटे हैं, थोड़ा इन्तज़ार करो, ' मादा-भेड़िया ने उत्तर दिया।\n\nसूअर ने सोचा: “ठीक है, थोड़ा इन्तज़ार कर लेता हूं।”\n\nगर्मी बीत गयी, सूअर अपनी जगह खाली करने को कहने लगा। मादा-भेड़िया ने जवाब दिया:\n\n“तुम हमें छूने तक की हिम्मत तो करके देखों। हम छः हैं, तुम्हारे टुकड़े-टुकड़े कर डालेंगे।”'",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TOL-095",
+  "title": {
+    "native": "भेड़िया और घोड़ी",
+    "display": "भेड़िया और घोड़ी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 150,
+    "printedPageEnd": 151,
+    "pdfPages": [
+      76
+    ]
+  },
+  "theme": "सतर्कता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "किसी भेड़िये ने एक बछेरे को खाना चाहा। वह घोड़ों के भुंड के पास गया और बोला:\n\n“क्यां बात है कि तुम्हारा एक बछेरा लंगड़ाता है? शायद तुम्हें उसका इलाज करना नहीं आता? हम भेड़ियों के पास एक ऐसी दवाई है कि कभी कोई लंगड़ायेगा ही नहीं।\n\nएक घोड़ी ने पूछा : हु\n\n“तो तू इलाज करना जानता है?”\n\n“ बेशक जानता हूं। ”\n\n“जरा मेरी पिछली दायीं टांग का इलाज कर दे, मेरे सुम में दर्द हो रहा है।\n\nभेड़िया घोड़ी के करीब गया और जैसे ही वह उसकी पिछली टांग के नज़दीक हुआ, वैसे ही उसने ऐसे ज़ोर से उसे लात मारी कि उसके सारे दांत टूट गये।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

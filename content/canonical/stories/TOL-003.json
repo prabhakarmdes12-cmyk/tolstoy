@@ -1,0 +1,57 @@
+{
+  "id": "TOL-003",
+  "title": {
+    "native": "बन्दरी के बच्चे",
+    "display": "बन्दरी के बच्चे"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 18,
+    "printedPageEnd": 19,
+    "pdfPages": [
+      10
+    ]
+  },
+  "theme": "समान स्नेह",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बन्दरी के दो बच्चे थे। एक को वह प्यार करती थी, मगर दूसरे को नहीं। एक दिन लोगों ने बन्दरों की खदेड़ना शुरू किया। बन्दरी ने कटपट अपने चहेते बच्चे को उठाया और उसे लेकर भाग चली। दूसरे बच्चे को उसने वहीं छोड़ दिया। यह बच्चा, जो बन्दरी का लाइला नहीं था, पेड़ों के भुरमुट में जा छिपा, लोगों की उस पर नज़र नहीं पड़ी\n\nऔर वे उसके क़रीब से भागते हुए आगे निकल गये। बन्दरी इतनी उतावली में पेड़ पर चढ़ी कि उसके प्यारे बच्चे का सिर तने से टकरा गया और वह मर गया। लोगों के जाने पर बन्दरी उस बच्चे को ढूंढ़ने गयी जिसे प्यार नहीं करती थी, किन्तु वह भी उसे नहीं मिला और वह अकेली रह गयी।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

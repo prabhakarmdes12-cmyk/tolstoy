@@ -1,0 +1,57 @@
+{
+  "id": "TOL-007",
+  "title": {
+    "native": "दो राही",
+    "display": "दो राही"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 24,
+    "printedPageEnd": 25,
+    "pdfPages": [
+      13
+    ]
+  },
+  "theme": "साझेदारी",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "दो राही साथ-साथ जा रहे थे। उनमें से एक बूढ़ा और दूसरा नौजवान था। अचानक उन्होंने क्या देखा कि रास्ते में रुपयों से भरी हुई थैली पड़ी है। नौजवान ने उसे उठा लिया और बोला: “भगवान ने मुझ पर कैसी क्ृपा की है।”\n\nबूढ़े ने आपत्ति करते हुए कहा: “यह तो हम दोनों की है। ”\n\nनौजवान ने उत्तर दिया:\n\n“नहीं, यह हमें एकसाथ ही नहीं मिली है। इसे तो मैंने ही उठाया है।\n\nबूढ़ा चुप हो गया। ये दोनों कुछ और दूर गये। अचानक पीछे से घोड़ों के सरपट दौड़ते आने और लोगों के यह चिल्लाने की आवाज़ें सुनायी दीं : “ रुपयों की थैली किसने चुरायी है? ”\n\nनौजवान डर गया और बोला:\n\n” दादा, इस थैली के कारण हम पर कोई मुसीबत न आ जाये।\n\nबूढ़े ने जवाब दिया:\n\n“यह थैली तो तुम्हें मिली है,. हमें नहीं । इसलिये मुसीबत भी तुम पर आयेगी, हम पर नहीं। ”\n\nनौजवान को पकड़ लिया गया, उस पर मुक़दमा चलाने के लिये उसे शहर ले जाया गया, जबकि बूढ़ा अपने घर चला गया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

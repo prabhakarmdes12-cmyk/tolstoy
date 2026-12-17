@@ -1,0 +1,58 @@
+{
+  "id": "TOL-027",
+  "title": {
+    "native": "कौवा और घड़ा",
+    "display": "कौवा और घड़ा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 54,
+    "printedPageEnd": 54,
+    "pdfPages": [
+      28
+    ]
+  },
+  "theme": "समस्या समाधान",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "कौवा पानी पीना चाहता था। अहाते में पानी का घड़ा रखा था, लेकिन सिर्फ़ उसके तल में ही पानी था। कौवे के लिये उसे पीना संभव नहीं था। वह घड़े में कंकड़ डालने लगा और उसने इतने कंकड़ डाल दिये कि पानी ऊपर आ गया और उसने उसे पी लिया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "demo_script_available",
+    "template": "drop_pebbles",
+    "demoScriptId": "TOL-027"
+  },
+  "availability": "catalog_only"
+}

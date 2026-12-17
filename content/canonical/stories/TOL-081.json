@@ -1,0 +1,57 @@
+{
+  "id": "TOL-081",
+  "title": {
+    "native": "मोर और सारस",
+    "display": "मोर और सारस"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 132,
+    "printedPageEnd": 132,
+    "pdfPages": [
+      67
+    ]
+  },
+  "theme": "रूप और क्षमता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक मोर और सारस में बहस हो गयी कि उनमें से कौन अधिक महत्त्वपूर्ण है। मोर बोला:\n\n“मैं सभी पक्षियों से अधिक सुन्दर हुूं। मेरी पूंछ में इन्द्रधन्ष के सभी रंग चमकते हैं, जबकि तू भूरा-भूरा और -भद्दा है।\n\nसारस ने जवाब दिया:\n\n“लेकिन मैं ऊंचे आकाश में उड़ता हूं और तू गन्दे अहाते में घूमता है।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

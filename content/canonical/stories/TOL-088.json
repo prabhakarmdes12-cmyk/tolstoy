@@ -1,0 +1,57 @@
+{
+  "id": "TOL-088",
+  "title": {
+    "native": "कंजूस",
+    "display": "कंजूस"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 140,
+    "printedPageEnd": 141,
+    "pdfPages": [
+      71
+    ]
+  },
+  "theme": "धन का उपयोग",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "किसी कंजूस आदमी ने रुपयों की तिजोरी भर ली, उसे ज़मीन में गाड़ दिया और वह हर दिन चोरी-छिपे उसे देखने जाता। उसके नौकर ने उसे ऐसा करते देख लिया और रात को वहां जाकर तिजोरी चुरा ली। कंजूस आदमी तिजोरी को देखने गया और उसे वहां न पाकर रोने लगा। पड़ोसी ने उसे रोते देखकर कहा:\n\n“तुम किसलिये रो रहे हो? तुम रुपयों का कोई उपयोग तो करते नहीं थे। अब उस गढ़े को देखने जाते रहा करो, जहां तिजोरी में रुपये दबे हुए थे। तुम्हारे लिये यह एक ही बात होगी।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TOL-061",
+  "title": {
+    "native": "भेड़िया और बकरी",
+    "display": "भेड़िया और बकरी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 102,
+    "printedPageEnd": 103,
+    "pdfPages": [
+      52
+    ]
+  },
+  "theme": "सतर्कता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक भेड़िये ने चट्टानी पहाड़ी पर बकरी को चरते देखा।\n\nभेड़िये के लिये उसके क़रीब पहुंचना संभव नहीं था। सो उसने बकरी से कहा:\n\n“तू नीचे क्यों नहीं आ जाती, यहां जमीन भी समतल है और घास भी ज़्यादा मीठी है।\n\nबकरी ने उसे जवाब दिया:\n\n“भ्रड़ियि, तू मेरी भलाई के लिये मुझे नीचे नहीं बुला रहा है। तुझे मेरे चारे की नहीं, अपने पेट की फ़िक्र है।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

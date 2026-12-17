@@ -1,0 +1,57 @@
+{
+  "id": "TOL-043",
+  "title": {
+    "native": "भेड़िया और सारस",
+    "display": "भेड़िया और सारस"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 77,
+    "printedPageEnd": 77,
+    "pdfPages": [
+      39
+    ]
+  },
+  "theme": "कृतज्ञता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक .भेड़िये के गले में हड्डी फंस गयी और वह किसी तरह भी उसे निकाल नहीं सका। तब उसने सारस को बुलाकर कहा :\n\n“सुन, सारस, तेरी गर्दन बड़ी लम्बी है, तू उसे मेरे मुंह में डालकर चोंच से हड्डी बाहर निकाल ले। इसके लिये मैं तुझे इनाम दूंगा।\n\nसारस ने भेड़िये के मुंह में गर्दन घुसेड़कर हड्डी निकाल ली और बोला:\n\n“तो अब दे इनाम। ”\n\nभेड़िये ने दांत किटकिटाये और जवाब दिया:\n\n“तेरे लिये क्या इतना ही इनाम कम है कि जब तेरी गर्दन मेरे दांतों के बीच थी तो मैंने उसे काट नहीं लिया? ”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

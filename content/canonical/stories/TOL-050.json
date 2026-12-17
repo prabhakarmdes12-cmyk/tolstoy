@@ -1,0 +1,57 @@
+{
+  "id": "TOL-050",
+  "title": {
+    "native": "बाग़वान और उसके बेटे",
+    "display": "बाग़वान और उसके बेटे"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 86,
+    "printedPageEnd": 86,
+    "pdfPages": [
+      44
+    ]
+  },
+  "theme": "परिश्रम",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बाग्रबान ने यह चाहा कि वह अपने बेटों को अच्छी तरह से बाग्बानी करना सिखा दे। जब उसका मरने का वक्त आया तो उसने बेटों को अपने पास बुलवाकर उनसे कहा:\n\n“मेरे बेटों, मेरा देहान्त हो जाने के बाद तुम अंगूरों के बगीचे में जो कुछ छिपा हैं, उसे ढूंढ़ लेना। ”\n\nबेटों ने सोचा कि वहां कोई ख़ज़ाना छिपा हुआ है। पिता के मर जाने के बाद वह उसे ढूंढने लगे और उन्होंने सारा बगीचा खोद डाला। खज़ाना तो उन्हें नहीं मिला, लेकिन उन्होंने बगीचे को इतनी अच्छी तरह से खोद दिया कि वहां पहले से कहीं ज़्यादा उपज होने लगी और वे अमीर हो गये।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

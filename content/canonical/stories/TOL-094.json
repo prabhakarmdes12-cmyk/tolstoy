@@ -1,0 +1,57 @@
+{
+  "id": "TOL-094",
+  "title": {
+    "native": "कुत्ता और चोर",
+    "display": "कुत्ता और चोर"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 148,
+    "printedPageEnd": 149,
+    "pdfPages": [
+      75
+    ]
+  },
+  "theme": "ईमानदारी और प्रलोभन",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "रात के वक्त एक चोर किसी अहाते में घुस गया। कुत्ता उसकी आहट पाकर भौंकने लगा। चोर ने रोटी का टुकड़ा निकालकर कुत्ते के सामने फेंक दिया। कुत्ते ने रोटी की तरफ़ ध्यान नहीं दिया, चोर पर भपटा और उसकी टांग को काटने लगा।\n\n“अरे, तू किसलिये मुझे काट रहा है? मैं तो तुके रोटी दे रहा हूं,” चोर ने कहा।\n\n“इसलिये काट रहा हूं कि जब तक तूने मेरे सामने रोटी नहीं फेंकी थी, मैं यह नहीं जानता था. कि तू अच्छा या बुरा आदमी है। लेकिन अब जब तू मुझे रिश्वत देना चाहता है तो मैं यक्रीनी तौर पर जानता हूं कि तू बुरा आदमी है। ”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

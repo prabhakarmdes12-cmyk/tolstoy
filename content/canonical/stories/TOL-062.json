@@ -1,0 +1,57 @@
+{
+  "id": "TOL-062",
+  "title": {
+    "native": "बारहसिंगा",
+    "display": "बारहसिंगा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 104,
+    "printedPageEnd": 105,
+    "pdfPages": [
+      53
+    ]
+  },
+  "theme": "दिखावे और उपयोगिता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बारहसिंगा पानी पीने के लिये नदी पर गया। पानी में अपनी परछाई देखकर वह अपने सींगों की प्रशंसा करने लगा कि वे इतने बड़े-बड़े और इतने फैले-फैले हैं। लेकिन टांगों को देखने पर कह उठा: ः *\n\n“ मेरी टांगें भह्टी और पतली-पतली हैं। ”\n\nअचानक शेर आ गया और बारहसिंगे की ओर भपटा। बारहसिंगा खुले मैदान में चौकड़ियां भरने +लगा। वह॒ बच निकला, मगर जैसे ही जंगल में पहुंचा, उसके सींग शाखाओं में उलक गये और शेर ने उसे. दबोच लिया। मरते हुए बारहसिंगे ने कहा :\n\n“मैं भी कैसा मूर्ख हूं। जिन टांगों को मैंने भद्दी और पतली-पतली कहा था, उन्होंने मुझे बचाया और जिन सींगों को देखकर खुश हुआ था, उन्होंने ही मुझे मरवा दिया। ”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

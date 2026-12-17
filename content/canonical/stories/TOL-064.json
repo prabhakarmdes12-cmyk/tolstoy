@@ -1,0 +1,57 @@
+{
+  "id": "TOL-064",
+  "title": {
+    "native": "बूढ़ा और मौत",
+    "display": "बूढ़ा और मौत"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 107,
+    "printedPageEnd": 107,
+    "pdfPages": [
+      54
+    ]
+  },
+  "theme": "जीवन का मूल्य",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "किसी बूढ़े ने एक बार जंगल में लकड़ियां काटीं, उनका गठ्ठा बनाया और घर ले चला। उसे बहुत दूर जाना था, वह बुरी तरह-थक गया, उसने गट्ठा नीचे रख दिया और बोला: “काश , मुझे मौत आ जाये। / मौत उसके सामने आकर खड़ी हो गयी और बोली: “मैं आ गयी, तुम क्या चाहते हो, बाबा? ” , बूढ़ा डर गया और कहने लगा: “तुम मेरा यह गद्ठा उठा ले चलो।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TOL-067",
+  "title": {
+    "native": "कौवा और लोमड़ी",
+    "display": "कौवा और लोमड़ी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 111,
+    "printedPageEnd": 111,
+    "pdfPages": [
+      56
+    ]
+  },
+  "theme": "चापलूसी",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक कौवे ने कहीं से मांस का टुकड़ा हासिल कर लिया और उसे चोंच में दबाकर वृक्ष पर बैठ गया। एक लोमड़ी का भी मांस खाने को मन हुआ और वह पेड़ के क़रीब आकर बोली :\n\n“अरे, कौवे, तुझे देखती हूं तो सोचती हुं कि तेरे जैसे क़द और सुन्दरतावाले को राजा होना चाहिये। अगर तेरे पास जोरदार आवाज़ भी होती तो सचमुच ही राजा बन जाता। ”\n\nकौवे ने यह सुना तो मुंह खोलकर पूरे ज़ोर से कांय-कांय करने लगा। मांस का टुकड़ा नीचे गिर गया। लोमड़ी ने उसे उठा लिया और बोली:\n\n“ओह, कौवे, अगर तेरे पास थोड़ी अक्ल भी होती तो तू सचमुच ही राजा बन जाता।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TOL-025",
+  "title": {
+    "native": "बालिका और व्याध-पतंग",
+    "display": "बालिका और व्याध-पतंग"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 52,
+    "printedPageEnd": 52,
+    "pdfPages": [
+      27
+    ]
+  },
+  "theme": "जीवों के प्रति दया",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बालिका ने व्याध-पतंग पकड़ लिया और उसकी डांगें तोड़ डालनी चाही। बालिका के पिता बोले :\n\n“पौ फटने पर यही व्याघ-पतंग गाते हैं।\n\nबालिका को उनका गाना याद आ गया और उसने व्याध-पतंग को छोड़ दिया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

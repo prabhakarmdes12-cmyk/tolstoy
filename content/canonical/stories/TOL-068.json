@@ -1,0 +1,57 @@
+{
+  "id": "TOL-068",
+  "title": {
+    "native": "दो दोस्त",
+    "display": "दो दोस्त"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 112,
+    "printedPageEnd": 113,
+    "pdfPages": [
+      57
+    ]
+  },
+  "theme": "सच्ची मित्रता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "दो दोस्त जंगल में से जा रहे थे कि एक भालू सामने आ गया। दोनों में से एक तो भागकर पेड़ पर चढ़ गया और छिप गया, मगर दूसरा वहीं रह गया। उसके लिये ज़मीन पर लेटकर मुर्दा होने का ढोंग करने के सिवा कोई चारा नहीं था।\n\nभालू इस लड़के के क़रीब आकर इसे सूंघने लगा---लड़के\n\nने तो सांस लेना भी बन्द कर दिया। भालू ने उसका मुंह सूंघा और यह मानकर कि मुर्दा है, आगे चला गया। भालू के जाने पर दूसरा लड़का पेड़ से नीचे उतरा और उसने हंसते हुए पूछा :\n\n“तो भालू ने तुम्हारे कान में क्या कहा था?”\n\n“उसने कहा था कि खतरे या मुसीबत के वक्त जो लोग अपने साथियों को छोड़कर भाग जाते हैं, वे बुरे होते हैं।''",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

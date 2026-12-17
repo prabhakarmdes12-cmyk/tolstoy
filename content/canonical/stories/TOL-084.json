@@ -1,0 +1,57 @@
+{
+  "id": "TOL-084",
+  "title": {
+    "native": "बाज़ और कबूतर",
+    "display": "बाज़ और कबूतर"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 135,
+    "printedPageEnd": 135,
+    "pdfPages": [
+      68
+    ]
+  },
+  "theme": "गलत भरोसा",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 2,
+  "text": {
+    "ocrDraft": "एक बाज़ कबूतरों का पीछा करता रहा, करता रहा, मगर उसे एक भी कबूतर पकड़ पाने में सफलता नहीं मिली। तब उसने उनको धोखा देने की तरकीब सोची। वह कबूतरों के दरबे के क़रीब एक पेड़ पर जा बैठा और उनसे कहने लगा कि वह उनकी सेवा करना चाहता है।\n\n“मेरे पास तो कोई काम-काज नहीं है,” वह बोला, “और मैं तुम्हें बहुत प्यार करता हूं। तुम मुझे अपने दरबे में आ जाने दो, मुझे अपना जार बना लो और तब मैं तुम्हारा सेवक बनकर रहूंगा। न सिर्फ़ मैं खुद तुम्हारे साथ कोई बुराई नहीं करूंगा, बल्कि किसी दूसरे को भी तुम्हारे साथ कोई ज़्यादती नहीं करने दूंगा।\n\nकबूतर राज़ी हो गये और उन्होंने बाज़ को अपने दरबे में आ जाने दिया। दरबे में आ जाने के बाद बाज़ दूसरी ही बोली बोलने लगा।\n\n“मैं तुम्हारा ज्ञार हुं और तुम्हें मेरी हर बात माननी\n\nचाहिये। सबसे पहली बात तो यह है कि मुझे अपने खाने:\n\nके लिये हर दिन एक कबूतर चाहियेगा।\n\nऔर वह हर दिन एक कबूतर खाने लगा। कबूतर बेहद दुखी होकर सोचने लगे कि वे क्या करें। लेकिन देर हो चुकी थी।\n\n“इसे तो दरबे में आने ही नहीं देना चाहिये था,\" वे बोले। “मगर अब तो कुछ भी नहीं हो सकता।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

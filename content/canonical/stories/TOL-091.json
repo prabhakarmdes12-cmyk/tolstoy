@@ -1,0 +1,57 @@
+{
+  "id": "TOL-091",
+  "title": {
+    "native": "चरवाहा",
+    "display": "चरवाहा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 144,
+    "printedPageEnd": 145,
+    "pdfPages": [
+      73
+    ]
+  },
+  "theme": "बिना सोचे वचन",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "किसी चरवाहे की एक भेड़ गुम हो गयी। वह ढूंढ़ता रहा, ढूंढ़ता रहा, मगर भेड़ उसे कहीं नहीं मिली। वह प्रार्थना - करने लगा और उसने भगवान को यह वचन दिया कि अगर उसे चोर मिल जायेंगे तो वह गिरजे में जाकर दस कोपेक की मोमबत्ती जलायेगा। अगले दिन वह जंगल में गया और वहां\n\nउसे भेड़िये दिखाई दिये। वे उसकी भेड़ का बचा-बचाया मांस खा रहे थे। चोर तो अब उसके सामने थे। लेकिन जैसे ही भेड़िये उस पर भपटे, वैसे ही वह भगवान का नाम जपता हुआ यह वचन देने लगा कि अगर भेड़िये उसकी जान नहीं लेंगे तो वह गिरजे में जाकर एक रूबल की मोमबत्ती जलायेगा।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

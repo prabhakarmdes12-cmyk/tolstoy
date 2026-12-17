@@ -1,0 +1,57 @@
+{
+  "id": "TOL-089",
+  "title": {
+    "native": "आदमी और कुत्ता",
+    "display": "आदमी और कुत्ता"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 142,
+    "printedPageEnd": 142,
+    "pdfPages": [
+      72
+    ]
+  },
+  "theme": "मदद और गलतफहमी",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक कुत्ता कुएं में गिर गया। आदमी. ने उसे बाहर निकालने की कोशिश की, लेकिन कुत्ते ने उसे काट लिया। आदमी ने उसे कुएं में वापस फेंक दिया और बोला:\n\n“मैं तेरी जान बचाना चाहता भ्रा और इसके बदले में अगर तू मुझे काठ ही सकता है तो कुएं में ही पड़ा रह।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

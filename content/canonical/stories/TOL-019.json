@@ -1,0 +1,57 @@
+{
+  "id": "TOL-019",
+  "title": {
+    "native": "बन्दर और लोमड़ी",
+    "display": "बन्दर और लोमड़ी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 44,
+    "printedPageEnd": 45,
+    "pdfPages": [
+      23
+    ]
+  },
+  "theme": "नेतृत्व और विवेक",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बार जानवरों ने बन्दर को अपना मुखिया चुन लिया। लोमड़ी ने उसके पास जाकर कहा:\n\n“तुम तो अब हमारे मुखिया हो, मैं तुम्हारी कुछ सेवा करना चाहती हूं--मुझे जंगल में एक खज़ाना मिल गया है। मेरे साथ चलो, मैं तुम्हें दिखा देती हूं। ”\n\nबन्दर बहुत खुश हुआ और लोमड़ी के पीछे-पीछे चल दिया। लोमड़ी उसे एक फंदे के पास ले गयी और बोली :\n\n“यह रहा खज़ाना, खुद ही ले लो, तुम्हारे बिना मैंने तो इसे छूना भी नहीं चाहा। ”\n\nबन्दर ने फंदे में अपना पंजा डाला और फंस गया। तब लोमड़ी भागकर गयी, सभी जानवरों को बुला लायी और बन्दर की तरफ़ इशारा करते हुए बोली :\n\n“देखो तो, तुमने कैसा मुखिया चुना है। उसे तो ज़रा भी अक्ल नहीं है, फंदे में फंस गया है।”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

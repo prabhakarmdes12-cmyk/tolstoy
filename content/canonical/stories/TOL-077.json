@@ -1,0 +1,57 @@
+{
+  "id": "TOL-077",
+  "title": {
+    "native": "बटेरी और उसके बच्चे",
+    "display": "बटेरी और उसके बच्चे"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 126,
+    "printedPageEnd": 127,
+    "pdfPages": [
+      64
+    ]
+  },
+  "theme": "आत्मनिर्भरता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 3,
+  "text": {
+    "ocrDraft": "एक बटेरी जई के खेत में अपने बच्चों को पाल रही थी' और लगातार चिन्तित रहती थी कि खेत का मालिक कहीं फ़तलल की कठाई न झुरू कर दे। वह दाना-दुबका चुनने के लिये जाते वक़्त अपने बच्चों से बहुत ध्यान से लोगों की बातें सुनने को कह जाती।\n\nएक झाम को बटेरी लौटी तो बच्चों ने उसे बताया:\n\n“बुरी ख़बर है, मां। मालिक अपने बेटे के साथ आया था और उसने कहा था: 'हमारी जई की' फ़लल पक गयी और अब उसे काटना चाहिये। तुम हमारे पड़ोसियों और दोस्त-मित्रों के पास जाकर उनसे कह आओ कि मैं उनसे फ़सल काटने के लिये आने की प्रार्थना करता हूं।' यह तो बहुत बुरी बात है। मां, हमें कहीं और ले जाओ, क्योंकि कल सुबह ही मालिक के पड़ोसी फ़सल काटने आ जायेंगे। ''\n\nबूढ़ी बटेरी ने यह सुना और बोली:\n\n“फ़िक्र की कोई बात नहीं है, बच्चो! तुम इतमीनान से यहां बैठे रहो, अभी कुछ समय तक फ़सल नहीं कटेगी। /\n\nअगले दिन वह फिर तड़के ही उड़ गयी और बहुत ध्यान से मालिक की बातचीत सुनने को कह गयी। बूढ़ी बटेरी जब शाम को लौटी तो बच्चों ने उसे बताया:\n\n“मालिक फिर से आया था। वह दोस्त-मित्रों और पड़ोसियों का इन्तंज़ार करता रहा, मगर कोई भी नहीं आया। उसने बेटे से कहा: 'तुम अपने भाइयों, बहनोइयों और रिष्तेदारों के यहां जाकर कह आओ कि पिता जी ने जई की फ़ंसल कटवाने के लिये कल आने का अनुरोध किया है।'”\n\n“तुम कोई चिन्ता नहीं करो, बच्चों, कल भी फ़ंसल नहीं काटी जायेगी , ” बूढ़ी बटेरी ने कहा।\n\nअगले दिन फिर लौटने पर उसने बच्चों से पूछा:\n\n“आज क्या हुआ , बच्चो? ”\n\n“मालिक आज फिर बेटे के साथ आया था। वे दोनों रिव्तेदारों का इन्तज़ार करते रहे, मगर कोई नहीं आया। तब उसने बेटे से कहा: 'लगता है कि हमें किसी की भी मदद की आश्ञा नहीं करनी चाहिये। जई पक गयी है। तुम हंसिये तैयार कर लो। कल तड़के हम खुद ही फ़सल काटने आयेंगे। ' ”\n\n“तो बच्चों,” बटेरी बोली, “अगर दूसरों की मदद का इन्तज़ार किये बिना आदमी खुद ही अपना काम करने को तैयार हो जाता है तो वह उसे कर ही लेगा। अब हमें यहां से जाना चाहिये।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

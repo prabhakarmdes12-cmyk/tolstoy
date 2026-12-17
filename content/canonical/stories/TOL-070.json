@@ -1,0 +1,57 @@
+{
+  "id": "TOL-070",
+  "title": {
+    "native": "भेड़िया और मेमना",
+    "display": "भेड़िया और मेमना"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 116,
+    "printedPageEnd": 117,
+    "pdfPages": [
+      59
+    ]
+  },
+  "theme": "अन्याय",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": ".किसी. भेड़िये ने देखा कि एक मेमना नदी पर पानी पी रहा है।\n\nभेड़िये ने उसे खाना चाहा और इसलिये उससे भंगड़ा करने लगा: .\n\n“तू .पानी को गनदा कर रहा है, मुझे पीने नहीं दे रहा।\n\nमेसने ने जवाब दिया:\n\n“ओह, भेड़िये, मैं पानी को कैसे गन्दा कर सकता हूं? मैं तो गहरे पानी में खड़ा हूं और उसे होंठों से छू ही रहा हूं।\n\nलेकिन भेड़िया उसे दोषी ठहराने के लिये यह बोला:\n\n“पिछली गर्मी में तूने मेरे बाप के साथ क्यों झगड़ा किया था? 8\n\nमेमने ने उत्तर दिया:\n\n“पिछली गर्मी में तो मैं पैदा ही नहीं हुआ था। ”\n\nभेड़िये को गुस्सा आ गया और वह कह उठा:\n\n“तेरे पास तो हर बात का जवाब तैयार है। लेकिन मुभे भूख लगी है और इसलिये मैं तुके खा जाता हूं।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

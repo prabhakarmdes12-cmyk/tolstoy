@@ -1,0 +1,58 @@
+{
+  "id": "TOL-028",
+  "title": {
+    "native": "पक्षी",
+    "display": "पक्षी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 55,
+    "printedPageEnd": 56,
+    "pdfPages": [
+      28,
+      29
+    ]
+  },
+  "theme": "सावधानी",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "किसी पेड़ की शाखा पर एक पक्षी बैठा था। नीचे घास में एक दाना पड़ा था। पक्षी ने मन में सोचा:\n\n“मैं नीचे जाकर इसे चुग लेता हूं। ”\n\nबह नीचे गया और जाल में फंस गया।\n\n“यह भी कोई बात हुई?” पक्षी कह उठा। “बाज़ तो जिन्दा पक्षियों को पकड़ लेते हैं और उन्हें कुछ नहीं होता, लेकिन मैं सिर्फ़ एक दाने के लिये ही मुसीबत में फंस गयी।\n\nभ्कः",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

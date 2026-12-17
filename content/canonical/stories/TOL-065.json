@@ -1,0 +1,57 @@
+{
+  "id": "TOL-065",
+  "title": {
+    "native": "शेर और लोमड़ी",
+    "display": "शेर और लोमड़ी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 108,
+    "printedPageEnd": 108,
+    "pdfPages": [
+      55
+    ]
+  },
+  "theme": "निरीक्षण और विवेक",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक शेर जब बूढ़ां हो गया तो वह जानवरों का शिकार नहीं कर पाता था। इसलिये उसने एक चालाकी सोची--वह गुफा में जाकर लेट गया और बीमार होने का ढोंग करने लगा। जानवर उसकी तबीयत का हालचाल पूछने के लिये गुफा में जाते और वह उन्हें खा जाता। लोमड़ी इस मामले को भांप\n\n* गयी और गुफ़ा के बाहर ही खड़ी रहकर उसने पूछा:\n\n“ कैसी तबीयत है, शेर बादशाह? ”\n\n“बहुत बुरी है। लेकिन तुम अन्दर क्यों नहीं आ जातीं? ”\n\nलोमड़ी ने जवाब दिया:\n\n“इसलिये अन्दर नहीं आती कि पैरों के निश्ञानों से देख रही हंं-- भीतर तो बहुत गये , मगर बाहर कोई नहीं आया। ”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

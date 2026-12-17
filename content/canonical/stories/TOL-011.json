@@ -1,0 +1,57 @@
+{
+  "id": "TOL-011",
+  "title": {
+    "native": "तूफ़ान में नाव",
+    "display": "तूफ़ान में नाव"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 32,
+    "printedPageEnd": 33,
+    "pdfPages": [
+      17
+    ]
+  },
+  "theme": "साहस और कर्म",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "कुछ मछुए नाव में जा रहे थे। तूफ़ान आ गया। मछुए डर गये। उन्होंने चप्पू फेंक दिये और भगवान से प्रर्थना करने लगे कि वह उनकी जान बचा दे। नाव तट से ज्यादा दूर होती हुई नदी में बढ़ी जाती थी। तब एक बुजुर्ग मछुए ने कहा:\n\n“ चप्पू किसलिये फेंक दिये? भगवान को याद करो, लेकिन नाव को तट की तरफ़ खेते रहो।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TOL-086",
+  "title": {
+    "native": "हंडिया और कड़ाही",
+    "display": "हंडिया और कड़ाही"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 138,
+    "printedPageEnd": 138,
+    "pdfPages": [
+      70
+    ]
+  },
+  "theme": "सीमाएं",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "हंडिया और कड़ाही में भंगड़ा- हो गया। हंडिया ने कड़ाही को यह धमकी दी कि वह उस पर चोट करेगी।\n\n“इससे फ़र्क़ ही क्या पड़ता है,” कड़ाही ने जवाब दिया, “कि तू मुझ पर चोट करेगी या मैं तुक पर। हर हालत में तू ही टूटेगी। ”",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

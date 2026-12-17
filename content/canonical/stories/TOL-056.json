@@ -1,0 +1,57 @@
+{
+  "id": "TOL-056",
+  "title": {
+    "native": "लोमड़ी",
+    "display": "लोमड़ी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 95,
+    "printedPageEnd": 95,
+    "pdfPages": [
+      48
+    ]
+  },
+  "theme": "स्वार्थपूर्ण सलाह",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक लोमड़ी फंदे में फंस गयी, उसकी दुम कट गयी, मगर वह खुद बच निकली। वह सोचने लगी कि अपनी इस शर्म से कैसे निजात हासिल करे। उसने बाक़ी लोमड़ियों को जमा किया और उन्हें भी अपनी दुमें कटवा देने को प्रेरित करते हुए बोली :\n\n“ हमारी दुमें बिल्कुल बेकार हैं, हम तो फालतू वज़न लिये फिरती हैं।\n\nएक लोमड़ी ने जवाब दिया\n\n“अगर तू खुद दुम कटी न होती तो ऐसा कभी न कहती।\n\nदुमकटी लोमड़ी कुछ भी जवाब न देकर वहां से चुपचाप चलती बनी।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

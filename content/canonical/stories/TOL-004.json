@@ -1,0 +1,57 @@
+{
+  "id": "TOL-004",
+  "title": {
+    "native": "भेड़िया और गिलहरी",
+    "display": "भेड़िया और गिलहरी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 20,
+    "printedPageEnd": 21,
+    "pdfPages": [
+      11
+    ]
+  },
+  "theme": "दया और प्रसन्नता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक गिलहरी पेड़ की शाखाओं पर इधर-उधर फुदक रही थी कि ऊंघते हुए भेड़िये के ऊपर जा गिरी। भेड़िया उछलकर खड़ा हुआ और उसने गिलहरी को खा जाना चाहा। गिलहरी\n\n' गिड़गिड़ाने और उसकी मिननत करने लगी:\n\n“मुझे छोड़ दो।\n\nभेड़िये ने जवाब दिया:\n\n“अच्छी बात है, मैं तुझे छोड़ दूंगा, लेकिन मुझे इतना बता दे कि तुम गिलहरियां इतनी खुश क्यों रहती हो। मैं हमेशा दुखी और उदास रहता हूं, लेकिन तुम पर नज़र डालता हूं तो तुम्हें हमेशा खेलता-कूदता पाता हूं। ”\n\nगिलहरी ने जबाब दिया\n\n“तुम पहले मुझे पेड़ पर जाने दो। वहां जाकर मैं तुम्हें बता दूंगी, वरना मुझे तुमसे डर लग रहा है।\n\nभेड़िये ने उसे छोड़ दिया। गिलहरी पेड़ पर वापस चली गयी और वहां से बोली :\n\n“तुम इसलिये दुखी और उदास रहते हो कि दिल के बुरे हो। बुराई ही तुम्हारा दिल जलाती रहती है। हम गिलहरियां इसीलिये खुश रहती हैं कि दयालु हैं और किसी के साथ बुराई नहीं करतीं।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

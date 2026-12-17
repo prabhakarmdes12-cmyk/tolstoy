@@ -1,0 +1,57 @@
+{
+  "id": "TOL-074",
+  "title": {
+    "native": "बिल्ली और भेड़ा",
+    "display": "बिल्ली और भेड़ा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 123,
+    "printedPageEnd": 123,
+    "pdfPages": [
+      62
+    ]
+  },
+  "theme": "ईर्ष्या और भेदभाव",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "कहीं एक किसान रहता था। उसके पास एक बिल्ली और एक' भेड़ा था। किसान जब काम से घर लौटता तो बिल्ली भागकर उसके पास जाती, उसका हाथ चाटती, उसकी पीठ पर कूदती और उसके साथ अपना तन रगड़ती। किसान उसे सहलाता और उसे खाने को रोटी देता।\n\nभेड़े का मन हुआ कि उसे भी इसी तरह सहलाया जाये और रोटी खिलाई जाये। एक दिन जब किसान खेत से लौटा, तो भेड़ा भागता हुआ उसके पास गया, उसने उसका हाथ चाटा, उसकी टांगों से अपना तन रमगड़ा। किसान को यह सब मज़ाक़-सा लगा और वह यह इन्तज़ार करने लगा कि आगे क्या होगा। भेड़ा पीछे से आया, पिछली टांगों पर खड़ा होकर वह किसान की पीठ पर कूदा। किसान ज़मीन पर गिर पड़ा।\n\nकिसान के बेटे ने जब यह देखा कि भेड़े ने उसके पिता को नीचे गिरा दिया है तो कोड़ा लिया और भेड़े की कसकर पिटाई की।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

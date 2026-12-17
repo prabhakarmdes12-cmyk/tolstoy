@@ -1,0 +1,57 @@
+{
+  "id": "TOL-035",
+  "title": {
+    "native": "किसान औरत और मुर्ग़ी",
+    "display": "किसान औरत और मुर्ग़ी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 66,
+    "printedPageEnd": 66,
+    "pdfPages": [
+      34
+    ]
+  },
+  "theme": "लालच और संतुलन",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक मुर्सी हर दिन एक अंडा देती थी। उसकी मालकिन ने सोचा कि अगर वह उसे ज़्यादा खुराक देने लगे तो मुर्गी हर दिन दो अंडे देने लगेगी। उसने ऐसा ही किया। मुर्गी बेहद मोटी हो गयी और उसने अंडे देना बिल्कुल ही बन्द कर दिया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

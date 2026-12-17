@@ -1,0 +1,57 @@
+{
+  "id": "TOL-030",
+  "title": {
+    "native": "चींटी और कबूतरी",
+    "display": "चींटी और कबूतरी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 58,
+    "printedPageEnd": 58,
+    "pdfPages": [
+      30
+    ]
+  },
+  "theme": "परोपकार",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक चींटी को प्यास लगी तो वह नदी-तट पर गयी। इसी वक्त ज़ोर की लहर आयी और वह डूबते-डूबते बची। एक कबूतरी चोंच में एक शाखा लिये हुए उड़ी चली जा रही थी। उसने देखा कि चींटी डूब रही है--उसने उसे बचाने के लिये शाखा नीचे फेंक दी। चींटी उस पर चढ़ गयी और इस तरह उसकी जान बच गयी। कुछ समय बाद एक शिकारी ने कबतरी को पकड़ने के लिये जाल बिछाया। चींटी रेंगती हुई शिकारी के पास गयी और उसने ज़ोर से उसकी टांग को काटा--शिकारी दर्द से चिल्ला उठा, उसके हाथ से जाल छूट गया। कबूतरी ने पंख फड़फड़ाये और उड़ गयी।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

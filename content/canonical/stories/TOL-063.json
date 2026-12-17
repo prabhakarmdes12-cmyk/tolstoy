@@ -1,0 +1,57 @@
+{
+  "id": "TOL-063",
+  "title": {
+    "native": "बारहसिंगा और अंगूरों का बगीचा",
+    "display": "बारहसिंगा और अंगूरों का बगीचा"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 106,
+    "printedPageEnd": 106,
+    "pdfPages": [
+      54
+    ]
+  },
+  "theme": "कृतज्ञता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बारहसिंगा शिकारियों से बचने के लिये अंगूरों के बगीचे में छिप गया। जब शिकारी उसके क़रीब से आगे निकल गये तो बारहसिंगा अंगूरों के पौधों के पत्ते खाने लगा।\n\nशिकारियों ने पत्ते हिलते देखे तो सोचने लगे: “पत्तों की ओट में जानवर तो नहीं छिपा हुआ है?” उन्होंने गोली चला दी और बारहसिंगा घायल हो गया।\n\nवह दम तोड़ते हुए बोला:\n\n“मैं इसी अन्त के लायक़ हुं, क्योंकि उन्हीं पत्तों को खाने लगा था जिन्होंने मेरी जान बचायी थी।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TOL-080",
+  "title": {
+    "native": "मधुमक्खियां और नरमधुमक्खियां",
+    "display": "मधुमक्खियां और नरमधुमक्खियां"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 131,
+    "printedPageEnd": 131,
+    "pdfPages": [
+      66
+    ]
+  },
+  "theme": "परिश्रम और प्रमाण",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "गर्मी के आते ही मधुमक्खियां के नर इस बात पर उनसे लड़ने लगे कि उनमें से कौन शहद खायेगा। मधुमक्खियों ने ततैये को इस भगड़े का फ़ैसला करने को बुलाया। ततैया बोला :\n\n“मैं फ़ौरन इस भगड़े का फ़ैसला नहीं कर सकता। मुझे यह मालूम नहीं कि तुममें से कौन शहद बनाता है। तुम दो अलग छत्तों में चले जाओं--एक में मादा मधुमक्खियां और दूसरे में नर। एक हफ्ते बाद मैं यह देखंगा कि तुममें से कौन ज़्यादा और अच्छा झहद बनाता है।\n\nनर भगड़ने लगे: “नहीं, हम सहमत नहीं हैं,” उन्होंने कहा। “तुम अभी इसका फ़ैसला करो।\n\nततैया बोला: “अच्छी बात है, मैं अभी इसका फ़ैसला कर देता हूं। तुम नर इसलिये सहमत नहीं हो कि शहद बनाना नहीं जानते और सिर्फ़ पराया शहद खाना ही. पसन्द करते हो। मधुमक्खियों , तुम इन निठल्लों को दूर भगा दो। ”\n\nऔर मधुमक्खियों ने उन्हें खदेड़ दिया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

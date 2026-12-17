@@ -1,0 +1,57 @@
+{
+  "id": "TOL-014",
+  "title": {
+    "native": "मेढकी, चुहिया और बाज़",
+    "display": "मेढकी, चुहिया और बाज़"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 36,
+    "printedPageEnd": 36,
+    "pdfPages": [
+      19
+    ]
+  },
+  "theme": "झगड़े के परिणाम",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "मेढकी और चुहिया के बीच भंगड़ा हो गया। वे दोनों खुले मैदान में निकलकर लड़ने लगीं। बाज़ ने देखा ,कि के उसके बारे में भूल गयी हैं, उसने भपट्टा मारा और दोनों को उठा ले गया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

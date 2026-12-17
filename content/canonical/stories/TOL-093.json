@@ -1,0 +1,57 @@
+{
+  "id": "TOL-093",
+  "title": {
+    "native": "भेड़िया और हड्डी",
+    "display": "भेड़िया और हड्डी"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 147,
+    "printedPageEnd": 147,
+    "pdfPages": [
+      74
+    ]
+  },
+  "theme": "आत्मसंयम",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक भेड़िया मुंह में हड्डी लिये जा रहा था। कुछ पिल्ले भौंकते हुए उसका पीछा करने लगे। भेड़िया उनके टुकड़े-टुकड़े कर सकता था, लेकिन वह अपना मुंह खोलना और हड्डी को नीचे नहीं गिराना चाहता था। इसलिये वह पिल्लों से दूर भाग गया।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}

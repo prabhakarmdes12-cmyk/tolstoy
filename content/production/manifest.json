@@ -1,0 +1,2503 @@
+{
+  "generatedAt": "2026-12-17T15:28:54.223Z",
+  "schemaVersion": "1.0.0",
+  "note": "Production manifest. No story is publish-ready. Rights/translation/illustration clearance and editorial review required for every item.",
+  "stories": [
+    {
+      "id": "TOL-001",
+      "title": "घोड़ा और घोड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-002",
+      "title": "लोमड़ी और सारस",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-003",
+      "title": "बन्दरी के बच्चे",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-004",
+      "title": "भेड़िया और गिलहरी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-005",
+      "title": "उक़ाब, कौवा और चरवाहा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-006",
+      "title": "दो मुर्ग़े और उक़ाब",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-007",
+      "title": "दो राही",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-008",
+      "title": "चुहिया, मुर्ग़ा और बिल्ला",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-009",
+      "title": "तीतर और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-010",
+      "title": "भेड़िया और कुत्ता",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-011",
+      "title": "तूफ़ान में नाव",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-012",
+      "title": "मोटा हो जानेवाला चूहा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-013",
+      "title": "चुहिया और मेढकी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-014",
+      "title": "मेढकी, चुहिया और बाज़",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-015",
+      "title": "गांव और शहर का चूहा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-016",
+      "title": "समुद्र, नदियां और नाले",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-017",
+      "title": "उक़ाब और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-018",
+      "title": "बिल्ली और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-019",
+      "title": "बन्दर और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-020",
+      "title": "बिल्ला और घंटी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-021",
+      "title": "शेर और गधा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-022",
+      "title": "भेड़िया और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-023",
+      "title": "लोमड़ी और भेड़िया",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-024",
+      "title": "किसान और क़िस्मत",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-025",
+      "title": "बालिका और व्याध-पतंग",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-026",
+      "title": "साही और विषहीन सांप",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-027",
+      "title": "कौवा और घड़ा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "pilot_demo",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": true,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "demo_available",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-028",
+      "title": "पक्षी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-029",
+      "title": "झूठा लड़का",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-030",
+      "title": "चींटी और कबूतरी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-031",
+      "title": "कौवा और कबूतर",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-032",
+      "title": "कछुआ और उक़ाब",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-033",
+      "title": "गधा और घोड़ा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-034",
+      "title": "शेर और चूहा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "pilot_demo",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": true,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "demo_available",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-035",
+      "title": "किसान औरत और मुर्ग़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-036",
+      "title": "मुर्ग़ी और सोने के अंडे",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-037",
+      "title": "कुत्ता, मुर्ग़ा और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-038",
+      "title": "गन्धमार्जार",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-039",
+      "title": "शेर, भालू और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-040",
+      "title": "भेड़िया और बुढ़िया",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-041",
+      "title": "व्याध-पतंग और चींटियां",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-042",
+      "title": "मेढकी और शेर",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-043",
+      "title": "भेड़िया और सारस",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-044",
+      "title": "नौकरानियां और मुर्ग़ा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-045",
+      "title": "कुत्ता और उसकी परछाई",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-046",
+      "title": "हिरन और हिरौटा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-047",
+      "title": "लोमड़ी और अंगूर",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-048",
+      "title": "मुर्ग़ी और अबाबील",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-049",
+      "title": "गधा और शेर की खाल",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-050",
+      "title": "बाग़वान और उसके बेटे",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-051",
+      "title": "लोमड़ी और बकरा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-052",
+      "title": "सारस और लक़लक़",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-053",
+      "title": "मछुआ और मछली",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-054",
+      "title": "खरगोश और मेढक",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-055",
+      "title": "बाप और बेटे",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-056",
+      "title": "लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-057",
+      "title": "मच्छर और शेर",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-058",
+      "title": "कुत्ता और भेड़िया",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-059",
+      "title": "जंगली और पालतू गधा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-060",
+      "title": "घोड़ा और उसके मालिक",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-061",
+      "title": "भेड़िया और बकरी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-062",
+      "title": "बारहसिंगा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-063",
+      "title": "बारहसिंगा और अंगूरों का बगीचा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-064",
+      "title": "बूढ़ा और मौत",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-065",
+      "title": "शेर और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-066",
+      "title": "बिल्ला और चूहे",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-067",
+      "title": "कौवा और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-068",
+      "title": "दो दोस्त",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-069",
+      "title": "किसान और जल-प्रेत",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-070",
+      "title": "भेड़िया और मेमना",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-071",
+      "title": "शेर, भेड़िया और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-072",
+      "title": "शेर, गधा और लोमड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-073",
+      "title": "सरकंडा और जैतून का पेड़",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-074",
+      "title": "बिल्ली और भेड़ा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-075",
+      "title": "खरगोश",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-076",
+      "title": "खरगोश और कछुआ",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "pilot_demo",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": true,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "demo_available",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-077",
+      "title": "बटेरी और उसके बच्चे",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-078",
+      "title": "मोर",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-079",
+      "title": "भालू और मधुमक्खियां",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-080",
+      "title": "मधुमक्खियां और नरमधुमक्खियां",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-081",
+      "title": "मोर और सारस",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-082",
+      "title": "बटेर और शिकारी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-083",
+      "title": "चिड़िया",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-084",
+      "title": "बाज़ और कबूतर",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-085",
+      "title": "मालिक और नौकर",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-086",
+      "title": "हंडिया और कड़ाही",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-087",
+      "title": "चमगादड़",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-088",
+      "title": "कंजूस",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-089",
+      "title": "आदमी और कुत्ता",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-090",
+      "title": "कुत्ता और छड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-091",
+      "title": "चरवाहा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-092",
+      "title": "सूखी घास पर कुत्ता",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-093",
+      "title": "भेड़िया और हड्डी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-094",
+      "title": "कुत्ता और चोर",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-095",
+      "title": "भेड़िया और घोड़ी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-096",
+      "title": "लोमड़ी और भेड़िया",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-097",
+      "title": "हिरन और घोड़ा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-098",
+      "title": "दो मेढक",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-099",
+      "title": "मादा-भेड़िया और सूअर",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-100",
+      "title": "सांड और मेढकी",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-101",
+      "title": "ज़ार के लिये प्रार्थना करनेवाले मेढक",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-102",
+      "title": "दुकानदार और चोर",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "TOL-103",
+      "title": "सूरज और हवा",
+      "language": "hi",
+      "source_file": "rus-h-suno-kahani-tolstoy.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "translation_and_illustration_rights_not_verified",
+        "needs_hindi_proofreading_against_scan"
+      ]
+    },
+    {
+      "id": "YAV-001",
+      "title": "Whose Is the Sun?",
+      "language": "en",
+      "source_file": "rus-whose-sun.pdf",
+      "priority": "batch_1_interactive_draft",
+      "pipeline": {
+        "imported": true,
+        "ocr_draft_present": true,
+        "proofread": false,
+        "translation_cleared": false,
+        "adaptation_written": false,
+        "sensitivity_review": false,
+        "illustrations_cleared": false,
+        "audio_recorded": false,
+        "approved": false,
+        "published": false
+      },
+      "availability": "catalog_only",
+      "blockers": [
+        "1973_english_translation_copyright_notice_rights_not_verified",
+        "partially_corrected_ocr_needs_final_proofreading"
+      ]
+    }
+  ]
+}

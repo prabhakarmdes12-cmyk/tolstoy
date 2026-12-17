@@ -1,0 +1,58 @@
+{
+  "id": "TOL-055",
+  "title": {
+    "native": "बाप और बेटे",
+    "display": "बाप और बेटे"
+  },
+  "author": "Leo Tolstoy (collection; some tales are retellings of traditional fables)",
+  "language": "hi",
+  "collection": "बच्चो, सुनो कहानी!",
+  "source": {
+    "file": "rus-h-suno-kahani-tolstoy.pdf",
+    "printedPageStart": 93,
+    "printedPageEnd": 94,
+    "pdfPages": [
+      47,
+      48
+    ]
+  },
+  "theme": "एकता",
+  "summary": null,
+  "ageRange": {
+    "min": 5,
+    "max": 10,
+    "note": "Needs editorial age review; some tales may be unsuitable for younger children."
+  },
+  "readingMinutesEstimate": 1,
+  "text": {
+    "ocrDraft": "एक बाप ने अपने बेटों को यह आदेश दिया क्रि बे हेल-मेल से रहें। लेकिन बेटों ने पिता की बात नहीं मानी। तब पिता ने उनसे एके भाड़ लाने को कहा\n\n“तुम इसे तोड़ो!”\n\nबेटे बहुत कोशिश करने पर भी उसे नहीं तोड़ पाये। तब पिता ने काड को खोल दिया .और बेटों से कहा कि वे उसकी एक-एक टहनी या तिनकों को तोड़ डालें।\n\nबेटों ने अलग-अलग तिनकों को बड़ी आसानी से तोड़ डाला। तब पिता ने कहा:\n\n“तुम लोगों पर भी यही बात लागू होती है अगर तुम सब मिल-जुलकर रहोगे तो कोई भी तुम्हें .किसी तरह की हानि नहीं पहुंचा सकेगा। लेकिन अगर तुम आपस में  लड़ो-कगड़ोगे या अलग हो जाओगे तो कोई भी तुम्हें आसानी से नष्ट कर डालेगा।",
+    "status": "ocr_draft_unverified",
+    "approvedText": null
+  },
+  "media": {
+    "audio": {
+      "status": "not_available",
+      "note": "No narration audio provided."
+    },
+    "illustrations": {
+      "status": "not_available",
+      "note": "No original/cleared illustrations provided."
+    }
+  },
+  "rights": {
+    "status": "translation_and_illustration_rights_not_verified",
+    "publishCleared": false,
+    "note": "Do not publish translation/scan/illustrations without rights review."
+  },
+  "editorial": {
+    "status": "needs_hindi_proofreading_against_scan",
+    "publishReady": false,
+    "reviewedBy": null,
+    "reviewedAt": null
+  },
+  "interactive": {
+    "status": "not_started",
+    "template": null
+  },
+  "availability": "catalog_only"
+}
