@@ -11,12 +11,12 @@ import {
   hasCoverClearance,
   isPublished,
 } from "../lib/content";
-import { DemoExperience } from "../components/DemoExperience";
 import { Notice } from "../components/StoryCard";
-import { NarrationPlayer } from "../components/NarrationPlayer";
-import { StoryArtwork } from "../components/StoryCover";
+import { StoryGarden } from "../components/StoryGarden";
+import { usePlayer } from "../lib/playerContext";
 
 export function StoryPage() {
+  const { mode } = usePlayer();
   const { id = "" } = useParams();
   const story = getStory(id);
   const demo = getDemo(id);
@@ -60,34 +60,14 @@ export function StoryPage() {
       : "Placeholder cover · generated artwork is not yet available.";
 
   return (
-    <section className="section">
+    <section className={`section story-page ${mode}-mode`}>
       <div className="shell">
-        <p><Link to="/stories">← All stories</Link></p>
-        <div className="section-head">
-          <div>
-            <span className="eyebrow">{story.collection}</span>
-            <h1 className="story-title" lang={story.language}>{story.title.display}</h1>
-            <div className="card-meta">
-              <span className="pill">{story.language === "hi" ? "Hindi" : "English"}</span>
-              <span className="pill">{story.theme}</span>
-              <span className="pill">{story.readingMinutesEstimate} min</span>
-              <span className={`pill ${published ? "pill-forest" : "pill-gold"}`}>{statusLabel}</span>
-            </div>
-          </div>
-        </div>
+        {mode === "read" && <p className="story-breadcrumb"><Link to="/stories">← All stories</Link></p>}
 
         <div className="reader-layout">
           <div className="reader-panel">
-            {!experience && (
-              <figure className="catalog-cover-figure">
-                <StoryArtwork story={story} eager />
-                <figcaption>{coverCaption}</figcaption>
-              </figure>
-            )}
-            {!experience && <NarrationPlayer storyId={story.id} />}
-            {demo ? (
-              <DemoExperience demo={demo} experience={experience} />
-            ) : (
+            <StoryGarden story={story} demo={demo} experience={experience} coverCaption={coverCaption} statusLabel={statusLabel} />
+            {!demo && (
               <>
                 {!editoriallyApproved && (
                   <Notice kind="warn">

@@ -1,6 +1,6 @@
 # Recorded-narration pilot plan
 
-Status: **plan only**. No human-recorded narration has been produced or cleared. The nine existing pilot MP3s are synthetic drafts; their scripts and transcripts were revised together, but pronunciation, pacing, listening quality, and publication rights remain unreviewed. Browser speech synthesis in the catalog is a separate reading aid.
+Status: **plan only**. No human-recorded narration has been produced or cleared. The nine existing pilot MP3s are synthetic drafts; their scripts and transcripts were revised together, but pronunciation, pacing, listening quality, and publication rights remain unreviewed. Browser speech synthesis in the catalog is a separate reading aid. The new 3.2-second dramatic intro is also an original synthetic draft generated from tones/noise, not a cleared music master; it plays before narration only after user interaction and must not overlap speech.
 
 ## Benchmark and scope
 
@@ -29,7 +29,7 @@ Use Audible and Audible Kids as a product benchmark for clear narration, comfort
 
 ## 4. Review the first scene with listeners
 
-Review the actual exported MP3 on headphones, a laptop speaker, and a phone speaker. Check pronunciation, word stress, pacing, breaths, noise, clipping, loudness, and whether a child can follow without reading. Test play, pause, replay, seeking, speed, transcript, keyboard operation, and the handoff between device speech and scene audio in current Chrome, Safari, and Firefox when those browsers are available.
+Review the actual exported MP3 on headphones, a laptop speaker, and a phone speaker. Check pronunciation, word stress, pacing, breaths, noise, clipping, loudness, and whether a child can follow without reading. Test play, pause, replay, seeking, speed, transcript, keyboard operation, music mute/volume, the dramatic-intro handoff, and the handoff between device speech and scene audio in current Chrome, Safari, and Firefox when those browsers are available. Confirm that the intro never overlaps narration and that recorded follow-along is not mistaken for word-aligned timing.
 
 Record named reviewer, date, findings, revisions, and clearance basis. A signature, file signature, jsdom test, or successful HTTP response is not a listening review. If the scene fails, revise and repeat this step before recording the other two.
 
