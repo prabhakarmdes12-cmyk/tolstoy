@@ -24,6 +24,7 @@ try {
   const { StoryPage } = await vite.ssrLoadModule("/src/pages/Story.tsx");
   const { Home } = await vite.ssrLoadModule("/src/pages/Home.tsx");
   const { PlayerProvider } = await vite.ssrLoadModule("/src/lib/player.tsx");
+  const { StoryIntroProvider } = await vite.ssrLoadModule("/src/components/StoryIntroProvider.tsx");
   const demos = readJson("content/canonical/demo-retellings.canonical.json").items;
   const experiences = readJson("content/experiences/pilots.json").items;
   const stories = readJson("content/canonical/stories.canonical.json").stories;
@@ -37,6 +38,8 @@ try {
       "<audio",
       'type="range"',
       "Transcript &amp; narration note",
+      "Draft estimated follow-along",
+      "not word-aligned",
       "Picture detective",
       "Imagine another ending",
       "What do you notice?",
@@ -55,13 +58,18 @@ try {
     const card = renderToStaticMarkup(h(MemoryRouter, null, h(StoryCard, { story })));
     assert.ok(card.includes("story-cover"), `${story.id} card has no artwork`);
     const page = renderToStaticMarkup(
-      h(PlayerProvider, null,
-        h(MemoryRouter, { initialEntries: [`/stories/${story.id}`] },
-          h(Routes, null, h(Route, { path: "/stories/:id", element: h(StoryPage) }))
+      h(MemoryRouter, { initialEntries: [`/stories/${story.id}`] },
+        h(StoryIntroProvider, null,
+          h(PlayerProvider, null,
+            h(Routes, null, h(Route, { path: "/stories/:id", element: h(StoryPage) }))
+          )
         )
       )
     );
     assert.ok(page.includes(story.title.display), `${story.id} page title missing`);
+    assert.ok(page.includes('data-testid="dramatic-intro-audio"'), `${story.id} intro asset element missing`);
+    assert.ok(page.includes('aria-label="Reading mode"'), `${story.id} mode controls missing`);
+    assert.ok(page.includes('Previous story') && page.includes('Next story'), `${story.id} story navigation missing`);
     if (story.id !== pilot.id) {
       assert.ok(page.includes("Replay sentence"), `${story.id} reader replay control missing`);
       assert.ok(page.includes("Sleep timer"), `${story.id} reader sleep timer missing`);

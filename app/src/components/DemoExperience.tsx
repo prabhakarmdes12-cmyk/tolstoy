@@ -1,125 +1,220 @@
-import { useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { DemoRetelling, StoryExperience } from "../lib/types";
 import { getStory, hasDemoClearance, hasExperienceClearance } from "../lib/content";
 import { SceneAudio } from "./SceneAudio";
 import { ImaginationStudio, NoticeWonder, PictureSequence } from "./ExperienceExtras";
 
-export function DemoExperience({ demo, experience }: { demo: DemoRetelling; experience?: StoryExperience }) {
+export function DemoExperience({ demo, experience, mode = "listen" }: { demo: DemoRetelling; experience?: StoryExperience; mode?: "listen" | "read" }) {
   const [scene, setScene] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [answered, setAnswered] = useState(false);
+  const pageRefs = useRef<(HTMLElement | null)[]>([]);
+  const previousMode = useRef(mode);
+  const isRead = mode === "read";
   const progress = Math.round(((scene + 1) / demo.scenes.length) * 100);
   const sceneMedia = experience?.scenes.find((item) => item.demoSceneIndex === scene);
   const language = experience?.language || getStory(demo.storyId)?.language || "en";
   const demoCleared = hasDemoClearance(demo);
   const experienceCleared = hasExperienceClearance(experience);
 
+  const scrollToScene = useCallback((index: number) => {
+    const element = pageRefs.current[index];
+    if (!element || typeof element.scrollIntoView !== "function") return;
+    const reduceMotion = typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    element.scrollIntoView({ block: "start", behavior: reduceMotion ? "auto" : "smooth" });
+  }, []);
+
+  const scheduleScroll = useCallback((index: number) => {
+    if (typeof window.requestAnimationFrame === "function") window.requestAnimationFrame(() => scrollToScene(index));
+    else scrollToScene(index);
+  }, [scrollToScene]);
+
+  const goToScene = useCallback((index: number, scroll = false) => {
+    const next = Math.max(0, Math.min(index, demo.scenes.length - 1));
+    setScene(next);
+    if (scroll && isRead) scheduleScroll(next);
+  }, [demo.scenes.length, isRead, scheduleScroll]);
+
+  // Mode changes are presentation-only. In particular, do not reset scene or
+  // remount SceneAudio: its currentTime and playback rate are story position.
+  useEffect(() => {
+    if (previousMode.current !== mode && isRead) scheduleScroll(scene);
+    previousMode.current = mode;
+  }, [mode, isRead, scene, scheduleScroll]);
+
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.defaultPrevented || event.repeat || event.altKey || event.ctrlKey || event.metaKey) return;
+      const target = event.target as HTMLElement | null;
+      if (target?.matches("input, select, textarea, button, a, summary, [contenteditable='true']")) return;
+      if (event.key === "PageDown" || event.key === "]") {
+        event.preventDefault();
+        goToScene(scene + 1, isRead);
+      } else if (event.key === "PageUp" || event.key === "[") {
+        event.preventDefault();
+        goToScene(scene - 1, isRead);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [scene, isRead, goToScene]);
+
+  const sceneFigure = (index: number, eager = false) => {
+    const media = experience?.scenes.find((item) => item.demoSceneIndex === index);
+    if (!experience || !media) return null;
+    return (
+      <figure className="illustrated-scene">
+        <img src={media.image.src} alt={media.image.alt} loading={eager ? "eager" : "lazy"} decoding="async" />
+        <figcaption><span>Scene {index + 1}</span><span>{experienceCleared ? "Experience art" : "AI-generated draft art"}</span></figcaption>
+      </figure>
+    );
+  };
+
+  const sceneText = (index: number) => (
+    <div className={`scene-card ${experience ? "illustrated-scene-text" : ""}`} aria-live={isRead ? undefined : "polite"}>
+      <div className="scene-num">Scene {index + 1}</div>
+      <p className="scene-text" lang={language}>{demo.scenes[index]}</p>
+    </div>
+  );
+
   return (
-    <div className="demo">
-      <div className={`notice ${demoCleared ? "notice-info" : "notice-warn"} demo-status`}>
-        <strong>{demoCleared ? "Adaptation clearance recorded." : "Editorial draft · not publication-cleared."}</strong>{" "}
-        {demoCleared ? "Check the story’s current release status and credits." : "This is not a verified translation or an approved children’s edition."}{" "}
-        {experience && (experienceCleared ? "Experience clearance is recorded; story release gates still apply." : "AI artwork and synthetic narration are unreviewed drafts.")}
-      </div>
-
-      <div className="progress-bar" role="progressbar" aria-label="Scene progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={progress}><div className="progress-fill" style={{ width: `${progress}%` }} /></div>
-      <p className="small scene-count">Scene {scene + 1} of {demo.scenes.length}</p>
-
+    <div className={`demo ${mode}-mode`} data-mode={mode} data-scene={scene + 1}>
       {experience && (
-        <div className="scene-dots" role="group" aria-label="Choose a scene">
-          {demo.scenes.map((_, index) => (
-            <button
-              type="button"
-              key={index}
-              className={index === scene ? "active" : ""}
-              onClick={() => setScene(index)}
-              aria-label={`Go to scene ${index + 1}`}
-              aria-current={index === scene ? "step" : undefined}
-            >{index + 1}</button>
+        <div className="scene-backdrops" aria-hidden="true">
+          {experience.scenes.map((media, index) => (
+            <div
+              key={media.image.src}
+              className={`scene-backdrop${index === scene ? " active" : ""}`}
+              style={{ backgroundImage: `url("${media.image.src}")` }}
+            />
           ))}
         </div>
       )}
-
-      {experience && sceneMedia && (
-        <figure className="illustrated-scene">
-          <img src={sceneMedia.image.src} alt={sceneMedia.image.alt} loading="eager" decoding="async" />
-          <figcaption><span>Scene {scene + 1}</span><span>{experienceCleared ? "Experience art" : "AI-generated draft art"}</span></figcaption>
-        </figure>
-      )}
-
-      <div className={`scene-card ${experience ? "illustrated-scene-text" : ""}`} aria-live="polite">
-        <div className="scene-num">Scene {scene + 1}</div>
-        <p className="scene-text" lang={language}>{demo.scenes[scene]}</p>
-      </div>
-
-      {experience && sceneMedia && (
-        <SceneAudio
-          key={scene}
-          src={sceneMedia.audio.src}
-          transcript={sceneMedia.audio.transcript}
-          sceneLabel={`Scene ${scene + 1} narration`}
-          language={language}
-          narratorLabel={experience.narrator.label}
-          narratorNote={experience.narrator.note}
-        />
-      )}
-      <div className="scene-nav">
-        <button type="button" className="btn btn-secondary" onClick={() => setScene((current) => Math.max(0, current - 1))} disabled={scene === 0}>Back</button>
-        <button type="button" className="btn" onClick={() => setScene((current) => Math.min(demo.scenes.length - 1, current + 1))} disabled={scene === demo.scenes.length - 1}>Next scene</button>
-        <span className="counter">{scene + 1} / {demo.scenes.length}</span>
-      </div>
-
-      <div className="card demo-question">
-        <h3>Check your understanding</h3>
-        <p className="question-text" lang={language}>{demo.question}</p>
-        <div className="choice-list" role="radiogroup" aria-label="Answer choices">
-          {demo.choices.map((choice, index) => {
-            let className = "choice";
-            if (selected === index) className += " selected";
-            if (answered && index === demo.correct) className += " correct";
-            if (answered && selected === index && index !== demo.correct) className += " incorrect";
-            return (
-              <label key={index} className={className}>
-                <input type="radio" name={`question-${demo.storyId}`} checked={selected === index} onChange={() => { setSelected(index); setAnswered(false); }} />
-                <span lang={language}>{choice}</span>
-              </label>
-            );
-          })}
+      <div className="demo-content">
+        <div className={`notice ${demoCleared ? "notice-info" : "notice-warn"} demo-status`}>
+          <strong>{demoCleared ? "Adaptation clearance recorded." : "Editorial draft · not publication-cleared."}</strong>{" "}
+          {demoCleared ? "Check the story’s current release status and credits." : "This is not a verified translation or an approved children’s edition."}{" "}
+          {experience && (experienceCleared ? "Experience clearance is recorded; story release gates still apply." : "AI artwork and synthetic narration are unreviewed drafts.")}
         </div>
-        <div className="btn-row">
-          <button type="button" className="btn" onClick={() => setAnswered(true)} disabled={selected === null}>Check answer</button>
-          {answered && <button type="button" className="btn btn-secondary" onClick={() => { setSelected(null); setAnswered(false); }}>Try again</button>}
+
+        <div className="progress-bar" role="progressbar" aria-label="Scene progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={progress}><div className="progress-fill" style={{ width: `${progress}%` }} /></div>
+        <p className="small scene-count">Scene {scene + 1} of {demo.scenes.length}</p>
+
+        {experience && (
+          <div className="scene-dots" role="group" aria-label="Choose a scene">
+            {demo.scenes.map((_, index) => (
+              <button
+                type="button"
+                key={index}
+                className={index === scene ? "active" : ""}
+                onClick={() => goToScene(index, isRead)}
+                aria-label={`Go to scene ${index + 1}`}
+                aria-current={index === scene ? "step" : undefined}
+              >{index + 1}</button>
+            ))}
+          </div>
+        )}
+
+        {isRead ? (
+          <div className="book-pages" aria-label="Illustrated story pages">
+            {demo.scenes.map((_, index) => (
+              <article
+                key={index}
+                ref={(element) => { pageRefs.current[index] = element; }}
+                className={`book-page${index === scene ? " active" : ""}`}
+                aria-label={`Scene ${index + 1} page`}
+                aria-current={index === scene ? "step" : undefined}
+                data-testid={`book-page-${index}`}
+              >
+                <div className="book-page-number">Page {index + 1} · Scene {index + 1}</div>
+                {sceneFigure(index)}
+                {sceneText(index)}
+                <button type="button" className="btn btn-secondary btn-sm" onClick={() => goToScene(index, true)} aria-label={`Listen from scene ${index + 1}`}>
+                  {index === scene ? "Current listening scene" : `Listen from scene ${index + 1}`}
+                </button>
+              </article>
+            ))}
+          </div>
+        ) : (
+          <div className="listen-scene" key="listen-scene">
+            {sceneFigure(scene, true)}
+            {sceneText(scene)}
+          </div>
+        )}
+
+        {experience && sceneMedia && (
+          <SceneAudio
+            key={scene}
+            src={sceneMedia.audio.src}
+            transcript={sceneMedia.audio.transcript}
+            sceneLabel={`Scene ${scene + 1} narration`}
+            language={language}
+            narratorLabel={experience.narrator.label}
+            narratorNote={experience.narrator.note}
+            followAlong={mode === "listen"}
+          />
+        )}
+        <div className="scene-nav" role="group" aria-label="Scene navigation">
+          <button type="button" className="btn btn-secondary" onClick={() => goToScene(scene - 1, isRead)} disabled={scene === 0}>Back</button>
+          <button type="button" className="btn" onClick={() => goToScene(scene + 1, isRead)} disabled={scene === demo.scenes.length - 1}>Next scene</button>
+          <span className="counter">{scene + 1} / {demo.scenes.length}</span>
         </div>
-        {answered && selected === demo.correct && <div className="feedback good" role="status">That’s right. <span lang={language}>{demo.lesson}</span></div>}
-        {answered && selected !== null && selected !== demo.correct && <div className="feedback try" role="status">Not yet. Look at the scene again and try another answer.</div>}
-      </div>
+        <p className="small scene-keyboard-help">Keyboard: <kbd>Space</kbd> / <kbd>K</kbd> play or pause · <kbd>R</kbd> replay · <kbd>PageUp</kbd> / <kbd>PageDown</kbd> or <kbd>[</kbd> / <kbd>]</kbd> to step scenes · <kbd>M</kbd> switch mode.</p>
 
-      <div className="card demo-activity">
-        <h3>Try it</h3>
-        <Activity demo={demo} language={language} />
-      </div>
-
-      {experience && (
-        <>
-          <div className="card experience-sequence-card">
-            <PictureSequence experience={experience} />
+        <div className="demo-extras">
+          <div className="card demo-question">
+            <h3>Check your understanding</h3>
+            <p className="question-text" lang={language}>{demo.question}</p>
+            <div className="choice-list" role="radiogroup" aria-label="Answer choices">
+              {demo.choices.map((choice, index) => {
+                let className = "choice";
+                if (selected === index) className += " selected";
+                if (answered && index === demo.correct) className += " correct";
+                if (answered && selected === index && index !== demo.correct) className += " incorrect";
+                return (
+                  <label key={index} className={className}>
+                    <input type="radio" name={`question-${demo.storyId}`} checked={selected === index} onChange={() => { setSelected(index); setAnswered(false); }} />
+                    <span lang={language}>{choice}</span>
+                  </label>
+                );
+              })}
+            </div>
+            <div className="btn-row">
+              <button type="button" className="btn" onClick={() => setAnswered(true)} disabled={selected === null}>Check answer</button>
+              {answered && <button type="button" className="btn btn-secondary" onClick={() => { setSelected(null); setAnswered(false); }}>Try again</button>}
+            </div>
+            {answered && selected === demo.correct && <div className="feedback good" role="status">That’s right. <span lang={language}>{demo.lesson}</span></div>}
+            {answered && selected !== null && selected !== demo.correct && <div className="feedback try" role="status">Not yet. Look at the scene again and try another answer.</div>}
           </div>
-          <div className="experience-extras-grid">
-            <NoticeWonder experience={experience} />
-            <ImaginationStudio experience={experience} />
+
+          <div className="card demo-activity">
+            <h3>Try it</h3>
+            <Activity demo={demo} language={language} />
           </div>
-        </>
-      )}
 
-      <details className="notice prototype-credit">
-        <summary>{experienceCleared ? "Experience credits & clearance" : "Draft credits & review status"}</summary>
-        {experience && <p>{experience.artCredit}</p>}
-        {experience && <p>Narration: {experience.narrator.note}</p>}
-        <p>Adaptation review: {demo.reviewedBy || "none recorded"} · Clearance: {demoCleared ? "recorded" : "not recorded"}.</p>
-        {experience && <p>Experience review: {experience.reviewedBy || "none recorded"} · Clearance: {experienceCleared ? "recorded" : "not recorded"}.</p>}
-      </details>
+          {experience && (
+            <>
+              <div className="card experience-sequence-card">
+                <PictureSequence experience={experience} />
+              </div>
+              <div className="experience-extras-grid">
+                <NoticeWonder experience={experience} />
+                <ImaginationStudio experience={experience} />
+              </div>
+            </>
+          )}
 
-      <div className="notice demo-lesson"><strong>Story idea:</strong> <span lang={language}>{demo.lesson}</span></div>
+          <details className="notice prototype-credit">
+            <summary>{experienceCleared ? "Experience credits & clearance" : "Draft credits & review status"}</summary>
+            {experience && <p>{experience.artCredit}</p>}
+            {experience && <p>Narration: {experience.narrator.note}</p>}
+            <p>Adaptation review: {demo.reviewedBy || "none recorded"} · Clearance: {demoCleared ? "recorded" : "not recorded"}.</p>
+            {experience && <p>Experience review: {experience.reviewedBy || "none recorded"} · Clearance: {experienceCleared ? "recorded" : "not recorded"}.</p>}
+          </details>
+
+          <div className="notice demo-lesson"><strong>Story idea:</strong> <span lang={language}>{demo.lesson}</span></div>
+        </div>
+      </div>
     </div>
   );
 }

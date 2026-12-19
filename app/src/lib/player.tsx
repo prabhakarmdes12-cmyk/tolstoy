@@ -1,11 +1,12 @@
 import React, { useEffect, useRef, useState } from "react";
 import { stories } from "./content";
-import { announceDeviceSpeechStart, SCENE_AUDIO_START_EVENT } from "./audioEvents";
+import { announceDeviceSpeechStart, INTRO_MUSIC_START_EVENT, SCENE_AUDIO_START_EVENT } from "./audioEvents";
 import { hasKeyboardModifier, isInteractiveTarget } from "./keyboard";
+import { useIntroMusic } from "./introMusicContext";
 import { getNarrationLanguage, getNarrationText, splitNarrationText } from "./narrationText";
 import type { NarrationChunk } from "./narrationText";
 import { PlayerContext } from "./playerContext";
-import type { PlayerContextValue, PlayerState, PlayStoryOptions } from "./playerContext";
+import type { PlayerContextValue, PlayerState, PlayStoryOptions, ReaderMode } from "./playerContext";
 
 const SETTINGS_KEY = "tolstoy.reader.settings.v1";
 const DEFAULT_RATE = 0.95;
@@ -54,11 +55,13 @@ function isPlayKey(event: KeyboardEvent): boolean {
 }
 
 export function PlayerProvider({ children }: { children: React.ReactNode }) {
+  const intro = useIntroMusic();
   const supported = typeof window !== "undefined" && "speechSynthesis" in window;
   const synth = supported ? window.speechSynthesis : null;
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [voiceURI, setVoiceURI] = useState("");
   const [rate, setRate] = useState(DEFAULT_RATE);
+  const [mode, setMode] = useState<ReaderMode>("listen");
   const [highlight, setHighlight] = useState(true);
   const [autoNext, setAutoNext] = useState(false);
   const [sleepMinutes, setSleepMinutes] = useState(0);
@@ -67,13 +70,16 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const [storyId, setStoryId] = useState<string | null>(null);
   const [chunks, setChunks] = useState<NarrationChunk[]>([]);
   const [cursor, setCursor] = useState(0);
+  const [wordCursor, setWordCursor] = useState<number | null>(null);
   const [state, setState] = useState<PlayerState>("idle");
   const [message, setMessage] = useState("");
 
   const gen = useRef(0);
+  const introRef = useRef(intro);
   const storyIdRef = useRef<string | null>(null);
   const stateRef = useRef<PlayerState>("idle");
   const cursorRef = useRef(0);
+  const wordCursorRef = useRef<number | null>(null);
   const chunksRef = useRef<NarrationChunk[]>([]);
   const voicesRef = useRef<SpeechSynthesisVoice[]>([]);
   const voiceURIRef = useRef("");
@@ -94,6 +100,11 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   function changeCursor(next: number) {
     cursorRef.current = next;
     setCursor(next);
+  }
+
+  function changeWordCursor(next: number | null) {
+    wordCursorRef.current = next;
+    setWordCursor(next);
   }
 
   function changeChunks(next: NarrationChunk[]) {
@@ -181,9 +192,11 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     }
   }, [settingsReady, voiceURI, rate, highlight, autoNext, sleepMinutes]);
 
+  useEffect(() => { introRef.current = intro; });
   useEffect(() => { storyIdRef.current = storyId; }, [storyId]);
   useEffect(() => { stateRef.current = state; }, [state]);
   useEffect(() => { cursorRef.current = cursor; }, [cursor]);
+  useEffect(() => { wordCursorRef.current = wordCursor; }, [wordCursor]);
   useEffect(() => { chunksRef.current = chunks; }, [chunks]);
   useEffect(() => { voicesRef.current = voices; }, [voices]);
   useEffect(() => { voiceURIRef.current = voiceURI; }, [voiceURI]);
@@ -209,10 +222,23 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       synth.cancel();
       changeState("idle");
       changeCursor(0);
+      changeWordCursor(null);
       setMessage("Device narration stopped so scene audio can play.");
     };
+    const pauseForIntro = () => {
+      if (stateRef.current !== "playing") return;
+      gen.current++;
+      clearAutoNextTimer();
+      synth.cancel();
+      changeState("paused");
+      setMessage("Narration paused while the dramatic intro plays.");
+    };
     window.addEventListener(SCENE_AUDIO_START_EVENT, stopForSceneAudio);
-    return () => window.removeEventListener(SCENE_AUDIO_START_EVENT, stopForSceneAudio);
+    window.addEventListener(INTRO_MUSIC_START_EVENT, pauseForIntro);
+    return () => {
+      window.removeEventListener(SCENE_AUDIO_START_EVENT, stopForSceneAudio);
+      window.removeEventListener(INTRO_MUSIC_START_EVENT, pauseForIntro);
+    };
   }, [synth]);
 
   useEffect(() => () => {
@@ -299,7 +325,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     if (!next) return;
     autoNextTimerRef.current = setTimeout(() => {
       autoNextTimerRef.current = null;
-      if (gen.current === token) playStory(next.id, { restart: true });
+      if (gen.current === token) playStory(next.id, { restart: true, skipIntro: true });
     }, 350);
   }
 
@@ -318,13 +344,21 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     utterance.onstart = () => {
       if (token !== gen.current) return;
       changeCursor(index);
+      changeWordCursor(null);
       changeState("playing");
       setMessage(voice ? `Reading with ${voice.name}.` : "Reading with the device default voice.");
+    };
+    utterance.onboundary = (event) => {
+      if (token !== gen.current || !Number.isFinite(event.charIndex)) return;
+      // Boundary events are optional in device voices. When supplied, they
+      // give us a real character offset rather than a timer-based guess.
+      changeWordCursor(Math.max(0, event.charIndex));
     };
     utterance.onend = () => {
       if (token !== gen.current) return;
       const next = index + 1;
       changeCursor(next);
+      changeWordCursor(null);
       if (next >= ch.length) finishStory(id, ch, token);
       else speakFrom(id, ch, next, token);
     };
@@ -342,7 +376,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     }
   }
 
-  function playStory(id: string, opts?: PlayStoryOptions) {
+  function playStoryDirect(id: string, opts?: PlayStoryOptions) {
     if (!synth) {
       setMessage("Device narration is not supported in this browser.");
       return;
@@ -365,6 +399,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     setStoryId(id);
     changeChunks(nextChunks);
     changeCursor(startAt);
+    changeWordCursor(null);
     changeState("playing");
     setMessage("Preparing device narration…");
     if (sleepMinutesRef.current > 0 && sleepRemainingRef.current === null) {
@@ -373,7 +408,33 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     speakFrom(id, nextChunks, startAt, gen.current);
   }
 
+  /** All user-facing device playback entries share the route's intro provider. */
+  function playStory(id: string, opts?: PlayStoryOptions) {
+    const currentIntro = introRef.current;
+    if (opts?.skipIntro || !currentIntro || currentIntro.storyId !== id) {
+      playStoryDirect(id, opts);
+      return;
+    }
+    if (currentIntro.isPlaying) {
+      currentIntro.cancelIntro();
+      return;
+    }
+    if (!currentIntro.hasPlayed) {
+      currentIntro.playIntro(() => playStoryDirect(id, opts));
+      return;
+    }
+    playStoryDirect(id, opts);
+  }
+
+  function cancelPendingIntro(id: string | null) {
+    const currentIntro = introRef.current;
+    if (id && currentIntro?.storyId === id && currentIntro.isPlaying) {
+      currentIntro.cancelIntro();
+    }
+  }
+
   function pause() {
+    cancelPendingIntro(storyIdRef.current);
     if (!synth) return;
     gen.current++;
     clearAutoNextTimer();
@@ -388,13 +449,55 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   }
 
   function stop() {
+    cancelPendingIntro(storyIdRef.current);
     gen.current++;
     clearAutoNextTimer();
     clearSleepTimer();
     synth?.cancel();
     changeState("idle");
     changeCursor(0);
+    changeWordCursor(null);
     setMessage("Stopped.");
+  }
+
+  /** Move the shared reader position without requiring a mode remount. */
+  function seekStory(id: string, index: number) {
+    const same = storyIdRef.current === id;
+    const nextChunks = same && chunksRef.current.length
+      ? chunksRef.current
+      : splitNarrationText(getNarrationText(id));
+    if (!nextChunks.length) return;
+    const next = Math.max(0, Math.min(Math.round(index), nextChunks.length - 1));
+    const wasPlaying = same && stateRef.current === "playing";
+    storyIdRef.current = id;
+    setStoryId(id);
+    changeChunks(nextChunks);
+    changeCursor(next);
+    changeWordCursor(null);
+    if (wasPlaying) {
+      playStory(id, { startAt: next });
+    } else {
+      gen.current++;
+      synth?.cancel();
+      changeState(same && stateRef.current === "paused" ? "paused" : "idle");
+      setMessage(`Position set to sentence ${next + 1} of ${nextChunks.length}.`);
+    }
+  }
+
+  /** Leave a story route without letting its device voice follow the user. */
+  function clearStory() {
+    cancelPendingIntro(storyIdRef.current);
+    gen.current++;
+    clearAutoNextTimer();
+    clearSleepTimer();
+    synth?.cancel();
+    storyIdRef.current = null;
+    setStoryId(null);
+    changeChunks([]);
+    changeCursor(0);
+    changeWordCursor(null);
+    changeState("idle");
+    setMessage("");
   }
 
   function restart() {
@@ -444,10 +547,10 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     ? Math.min(100, Math.round((Math.min(cursor, chunks.length) / chunks.length) * 100))
     : 0;
   const value: PlayerContextValue = {
-    supported, storyId, state, cursor, chunks, voices, voiceURI, setVoiceURI: updateVoiceURI,
+    supported, storyId, state, mode, setMode, cursor, wordCursor, chunks, voices, voiceURI, setVoiceURI: updateVoiceURI,
     rate, setRate: updateRate, highlight, setHighlight, autoNext, setAutoNext: updateAutoNext,
     sleepMinutes, sleepRemaining, setSleepMinutes: updateSleepMinutes, message,
-    playStory, pause, resume, stop, restart, replaySentence, nextSentence, previousSentence,
+    playStory, seekStory, clearStory, pause, resume, stop, restart, replaySentence, nextSentence, previousSentence,
     nextStory, prevStory, percent,
   };
   return <PlayerContext.Provider value={value}>{children}</PlayerContext.Provider>;

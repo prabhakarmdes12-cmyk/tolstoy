@@ -23,7 +23,7 @@ This is an editorial and engineering prototype, **not a published library**.
 
 The 104 source-package records comprise 103 Hindi Tolstoy-collection entries and `YAV-001`, separately credited to Yuri Averenkov. The world-fable file imports 120 of the 147 records preserved in `content/aesopFables.json`; it is not represented as a complete or rights-cleared Aesop edition.
 
-Three pilots include nine AI-generated draft WebP illustrations and nine revised synthetic MP3 narration clips with matching transcripts, seeking, replay, and speed controls. These are not human-reviewed or rights-cleared production assets. All 224 records have registered generated raster cover drafts with preserved JPEG sources and optimized WebPs. Generated-draft coverage is complete, but every cover still requires human art, editorial, cultural, accessibility, alt-text, and rights review; this is not publication clearance. The browser reader now supports sentence replay/navigation, highlighting, keyboard shortcuts, a sleep timer, and locally saved settings. Automatic advancement is off by default.
+Three pilots include nine AI-generated draft WebP illustrations and nine revised synthetic MP3 narration clips with matching transcripts, seeking, replay, and speed controls. These are not human-reviewed or rights-cleared production assets. All 224 records have registered generated raster cover drafts with preserved JPEG sources and optimized WebPs. Generated-draft coverage is complete, but every cover still requires human art, editorial, cultural, accessibility, alt-text, and rights review; this is not publication clearance. The browser reader now has distinct cinematic **Listen** and illustrated book-style **Read** views with shared story position, sentence/seek controls, keyboard shortcuts, transcripts, and Previous/Next Story navigation. A short original sample-free synthesized intro draft starts only after user interaction and hands off to narration through coordinated audio events; music mute/volume controls are separate from narration. Device speech uses real boundary events for word highlighting when available. Recorded pilots label their progress-based follow-along as estimated and not word-aligned. Automatic advancement is off by default.
 
 ## Repository map
 
@@ -37,8 +37,8 @@ Three pilots include nine AI-generated draft WebP illustrations and nine revised
 - `content/experiences/pilots.json` — separate prototype art, narration, transcript, credit, and interaction manifest.
 - `content/experiences/covers.json` — fail-closed generated-cover draft manifest; sources and review states remain separate from canonical clearance.
 - `content/experiences/source-art/covers/` and `cover-prompts/` — durable JPEG masters and reproducible batch commissions.
-- `scripts/` — import, derived-output, artwork-batch, manifest, and validation tools.
-- `app/` — Vite, React, and TypeScript prototype; optimized media is in `app/public/media/`.
+- `scripts/` — import, derived-output, artwork-batch, manifest, validation, and `generate-intro-music.py` (deterministic original WAV synthesis) tools.
+- `app/` — Vite, React, and TypeScript prototype; optimized media is in `app/public/media/`, including the labeled synthetic `media/intro/dramatic-intro.wav` draft.
 - `docs/` — architecture, content audit, implementation status, and `NARRATION_PILOT.md` (recorded-narration plan only).
 
 ## Run and check
@@ -53,7 +53,7 @@ npm run build
 npm run dev
 ```
 
-The content validator checks source fidelity, unique IDs, canonical/app/per-story copy freshness, demo references, experience assets and transcripts, generated-cover sources/derivatives and review states, manifest consistency, and the encoded publication-evidence gates. `npm test` also runs negative gate fixtures, isolated JSON/CSV corruption tests, server-rendered smoke checks, and 28 jsdom interaction tests across 9 files, including browser/manifest parity for all 224 records and route-level landing-page, pilot-audio, language, and skip-target semantics. These tests do not replace real-browser playback, listening, visual, or assistive-technology review. Lint currently reports zero warnings and zero errors; see `docs/IMPLEMENTATION_STATUS.md` for the remaining engineering and human-review backlog.
+The content validator checks source fidelity, unique IDs, canonical/app/per-story copy freshness, demo references, experience assets and transcripts, generated-cover sources/derivatives and review states, manifest consistency, and the encoded publication-evidence gates. `npm test` also runs negative gate fixtures, isolated JSON/CSV corruption tests, server-rendered smoke checks, and 38 jsdom interaction tests across 10 files, including browser/manifest parity for all 224 records, Listen/Read position preservation, boundary/estimated highlighting, intro handoff/cancellation, keyboard controls, Previous/Next Story navigation, and route-level landing-page, pilot-audio, language, and skip-target semantics. These tests do not replace real-browser playback, listening, visual, or assistive-technology review. Lint currently reports zero warnings and zero errors; see `docs/IMPLEMENTATION_STATUS.md` for the remaining engineering and human-review backlog.
 
 ## Content workflow
 

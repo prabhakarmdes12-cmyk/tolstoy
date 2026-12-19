@@ -2,13 +2,18 @@ import { createContext, useContext } from "react";
 import type { NarrationChunk } from "./narrationText";
 
 export type PlayerState = "idle" | "playing" | "paused" | "ended";
-export type PlayStoryOptions = { restart?: boolean; startAt?: number };
+export type ReaderMode = "listen" | "read";
+export type PlayStoryOptions = { restart?: boolean; startAt?: number; skipIntro?: boolean };
 
 export type PlayerContextValue = {
   supported: boolean;
   storyId: string | null;
   state: PlayerState;
+  mode: ReaderMode;
+  setMode: (mode: ReaderMode) => void;
   cursor: number;
+  /** Character offset reported by the device speech boundary event, if any. */
+  wordCursor: number | null;
   chunks: NarrationChunk[];
   voices: SpeechSynthesisVoice[];
   voiceURI: string;
@@ -24,6 +29,8 @@ export type PlayerContextValue = {
   setSleepMinutes: (value: number) => void;
   message: string;
   playStory: (id: string, opts?: PlayStoryOptions) => void;
+  seekStory: (id: string, index: number) => void;
+  clearStory: () => void;
   pause: () => void;
   resume: () => void;
   stop: () => void;

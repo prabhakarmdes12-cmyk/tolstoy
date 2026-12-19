@@ -48,6 +48,21 @@ describe("SceneAudio", () => {
     expect(screen.getByText(props.narratorNote)).toBeInTheDocument();
   });
 
+  it("supports global play, pause, and replay shortcuts without hijacking controls", () => {
+    const { container } = render(<SceneAudio {...props} />);
+    const audio = mediaElement(container);
+    Object.defineProperty(audio, "currentTime", { configurable: true, writable: true, value: 4 });
+    fireEvent.keyDown(window, { key: "k", code: "KeyK" });
+    expect(screen.getByRole("button", { name: "Pause Scene 1 narration" })).toBeInTheDocument();
+    fireEvent.keyDown(window, { key: " ", code: "Space" });
+    expect(screen.getByRole("button", { name: "Play Scene 1 narration" })).toBeInTheDocument();
+    fireEvent.keyDown(window, { key: "r", code: "KeyR" });
+    expect(audio.currentTime).toBe(0);
+    expect(screen.getByRole("button", { name: "Pause Scene 1 narration" })).toBeInTheDocument();
+    fireEvent.keyDown(screen.getByRole("button", { name: "Replay" }), { key: "k", code: "KeyK" });
+    expect(screen.getByRole("button", { name: "Pause Scene 1 narration" })).toBeInTheDocument();
+  });
+
   it("pauses when device speech starts and when the scene unmounts", async () => {
     const user = userEvent.setup();
     const { container, unmount } = render(<SceneAudio {...props} />);
@@ -82,6 +97,23 @@ describe("SceneAudio", () => {
     expect(seek.value).toBe("0");
     expect(seek.max).toBe("0");
     expect(seek).toBeDisabled();
+  });
+
+  it("marks recorded follow-along as estimated and updates emphasis on time updates", async () => {
+    const user = userEvent.setup();
+    const { container } = render(<SceneAudio {...props} followAlong />);
+    const audio = mediaElement(container);
+    Object.defineProperty(audio, "duration", { configurable: true, value: 12 });
+    Object.defineProperty(audio, "currentTime", { configurable: true, writable: true, value: 0 });
+    fireEvent.loadedMetadata(audio);
+    expect(screen.getByText(/not word-aligned/)).toBeInTheDocument();
+    expect(screen.getByText(/Press Play for sentence/)).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Play Scene 1 narration" }));
+    audio.currentTime = 6;
+    fireEvent.timeUpdate(audio);
+    expect(screen.getByTestId("scene-follow-along-text")).toBeInTheDocument();
+    expect(screen.getByTestId("follow-along-chunk-0")).toHaveClass("active");
+    expect(screen.getByTestId("follow-along-active-word")).not.toHaveTextContent(/^$/);
   });
 
   it("shows a readable fallback when playback cannot start", async () => {
