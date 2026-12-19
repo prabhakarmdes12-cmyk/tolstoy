@@ -22,8 +22,6 @@ export type PlayerContextValue = {
   setRate: (value: number) => void;
   highlight: boolean;
   setHighlight: (value: boolean) => void;
-  autoNext: boolean;
-  setAutoNext: (value: boolean) => void;
   sleepMinutes: number;
   sleepRemaining: number | null;
   setSleepMinutes: (value: number) => void;

@@ -45,7 +45,7 @@ describe("SceneAudio", () => {
     expect(audio.play).toHaveBeenCalledTimes(2);
     await user.click(screen.getByText("Transcript & narration note"));
     expect(screen.getByText(props.transcript)).toHaveAttribute("lang", "hi");
-    expect(screen.getByText(props.narratorNote)).toBeInTheDocument();
+    expect(container.querySelector(".audio-transcript .small")).toHaveTextContent(props.narratorNote);
   });
 
   it("supports global play, pause, and replay shortcuts without hijacking controls", () => {
@@ -107,7 +107,7 @@ describe("SceneAudio", () => {
     Object.defineProperty(audio, "currentTime", { configurable: true, writable: true, value: 0 });
     fireEvent.loadedMetadata(audio);
     expect(screen.getByText(/not word-aligned/)).toBeInTheDocument();
-    expect(screen.getByText(/Press Play for sentence/)).toBeInTheDocument();
+    expect(screen.getByText(/Press Play for estimated sentence/)).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "Play Scene 1 narration" }));
     audio.currentTime = 6;
     fireEvent.timeUpdate(audio);

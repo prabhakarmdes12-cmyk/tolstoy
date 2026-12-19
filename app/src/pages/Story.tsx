@@ -6,7 +6,6 @@ import {
   getCoverArtwork,
   hasEditorialApproval,
   hasRightsClearance,
-  hasDemoClearance,
   hasExperienceClearance,
   hasCoverClearance,
   hasLiteraryApproval,
@@ -27,11 +26,12 @@ export function StoryPage() {
 
   if (!story) {
     return (
-      <section className="section">
+      <section className="section not-found">
         <div className="shell">
-          <h1>Story not found</h1>
-          <p>This story ID is not in the catalog.</p>
-          <Link className="btn" to="/stories">Back to stories</Link>
+          <span className="eyebrow">Story Garden</span>
+          <h1>This story isn’t on the shelf.</h1>
+          <p>Follow your curiosity and find another tale.</p>
+          <Link className="btn" to="/stories">Explore stories</Link>
         </div>
       </section>
     );
@@ -42,105 +42,105 @@ export function StoryPage() {
   const editoriallyApproved = hasEditorialApproval(story);
   const rightsCleared = hasRightsClearance(story);
   const published = isPublished(story);
-  const demoCleared = hasDemoClearance(demo);
   const experienceCleared = hasExperienceClearance(experience);
   const generatedCover = getCoverArtwork(story.id);
   const coverCleared = hasCoverClearance(generatedCover);
   const statusLabel = published
     ? "Published"
-    : experience
-      ? (experienceCleared ? "Experience cleared · story release pending" : "Illustrated prototype · not cleared")
-      : demo
-        ? (demoCleared ? "Adaptation cleared · story release pending" : "Demo prototype · not cleared")
-        : editoriallyApproved
-          ? "Editorially approved · release pending"
-          : isSourcingCandidate
-            ? "Sourcing candidate · not approved"
-            : isOcr
-              ? "OCR draft · review required"
-              : "Imported text · review required";
+    : isSourcingCandidate
+      ? "Sourcing preview"
+      : experience || demo
+        ? "Draft preview"
+        : isOcr
+          ? "Draft transcription"
+          : editoriallyApproved
+            ? "Editorial preview"
+            : "Source preview";
   const coverCaption = experience
-    ? "Pilot scene art · see the experience credits and review status below."
+    ? experienceCleared ? "Illustrated preview" : "Draft art · synthetic narration"
     : generatedCover
-      ? (coverCleared ? "Generated cover · clearance recorded; canonical story gates still apply." : "Generated cover draft · unreviewed and not publication-cleared.")
+      ? coverCleared ? "Cover artwork" : "Draft cover"
+      : "Placeholder artwork";
+  const coverDetails = experience
+    ? "Pilot scene art · see the experience credits and review status in Details."
+    : generatedCover
+      ? coverCleared ? "Generated cover · clearance recorded; canonical story gates still apply." : "Generated cover draft · unreviewed and not publication-cleared."
       : "Placeholder cover · generated artwork is not yet available.";
 
-  return (
-    <section className={`section story-page ${mode}-mode`}>
-      <div className="shell">
-        {mode === "read" && <p className="story-breadcrumb"><Link to="/stories">← All stories</Link></p>}
+  const details = (
+    <div className="story-detail-sections">
+      {!demo && (
+        <>
+          {!editoriallyApproved && (
+            <Notice kind="warn">
+              <strong>{isSourcingCandidate ? "Provisional sourcing candidate." : isOcr ? "Unverified OCR draft." : "Imported source text."}</strong>{" "}
+              {isSourcingCandidate
+                ? "Literary quality, cultural suitability, age appropriateness, sensitivity, accessibility, and asset-specific rights have not been approved. Historical wording is preserved for review, not silently sanitized or recommended as child-ready."
+                : isOcr
+                  ? "The transcription has not been proofread; editorial, rights, and age review are pending."
+                  : "Editorial, rights, and age review are pending for this source preview."}
+              {isSourcingCandidate && story.languageNote && <div className="small">{story.languageNote}</div>}
+            </Notice>
+          )}
+          {editoriallyApproved && !published && (
+            <Notice kind="info"><strong>Editorially approved text.</strong> Rights, media, accessibility, or release gates are still pending.</Notice>
+          )}
 
-        <div className="reader-layout">
-          <div className="reader-panel">
-            <StoryGarden story={story} demo={demo} experience={experience} coverCaption={coverCaption} statusLabel={statusLabel} />
-            {!demo && (
-              <>
-                {!editoriallyApproved && (
-                  <Notice kind="warn">
-                    <strong>{isSourcingCandidate ? "Provisional sourcing candidate." : isOcr ? "Unverified OCR draft." : "Imported source text."}</strong>{" "}
-                    {isSourcingCandidate
-                      ? "Literary quality, cultural suitability, age appropriateness, sensitivity, accessibility, and asset-specific rights have not been approved. Historical wording is preserved for review, not silently sanitized or recommended as child-ready."
-                      : isOcr
-                        ? "The transcription has not been proofread; editorial, rights, and age review are pending."
-                        : "Editorial, rights, and age review are pending for this source preview."}
-                    {isSourcingCandidate && story.languageNote && <div className="small">{story.languageNote}</div>}
-                  </Notice>
-                )}
-                {editoriallyApproved && !published && (
-                  <Notice kind="info"><strong>Editorially approved text.</strong> Rights, media, accessibility, or release gates are still pending.</Notice>
-                )}
+          {(isOcr || editoriallyApproved) && (
+            <details className="source-details">
+              <summary>{isOcr && !editoriallyApproved ? "Show full OCR source" : "View preserved source text"}</summary>
+              <div className="notice ocr-disclaimer">
+                <strong>Preserved source, separate from editorial approval.</strong> Text: {story.text.status.replace(/_/g, " ")} · Editorial: {story.editorial.status} · Rights: {story.rights.status}.
+              </div>
+              <div className="ocr-text" lang={story.language}>{story.text.sourceText}</div>
+            </details>
+          )}
+        </>
+      )}
 
-                {(isOcr || editoriallyApproved) && (
-                  <details className="source-details">
-                    <summary>{isOcr && !editoriallyApproved ? "Show full OCR source" : "View preserved source text"}</summary>
-                    <div className="notice ocr-disclaimer">
-                      <strong>Preserved source, separate from editorial approval.</strong> Text: {story.text.status.replace(/_/g, " ")} · Editorial: {story.editorial.status} · Rights: {story.rights.status}.
-                    </div>
-                    <div className="ocr-text" lang={story.language}>{story.text.sourceText}</div>
-                  </details>
-                )}
-              </>
-            )}
-          </div>
-
-          <aside className="card story-details" aria-label="Story details">
-            <h2>Source &amp; release status</h2>
-            <ul className="meta-list">
-              <li><strong>ID</strong>{story.id}</li>
-              <li><strong>Author / credit</strong>{story.author}</li>
-              <li><strong>Collection</strong>{story.collection}</li>
-              {(story.region || story.tradition) && <li><strong>Region / tradition</strong>{[story.region, story.tradition].filter(Boolean).join(" · ")}</li>}
-              <li><strong>Language</strong>{languageLabel(story.language)} ({story.language}){story.languageNote ? ` · ${story.languageNote}` : ""}</li>
-              <li><strong>Suggested theme</strong>{story.theme}</li>
-              <li>
-                <strong>Source</strong>
-                <code>{story.source.file}</code>
-                {story.source.origin && <><br /><a href={story.source.origin} target="_blank" rel="noreferrer">Exact digital source{story.source.commit ? ` at ${story.source.commit.slice(0, 7)}` : ""}</a></>}
-                {story.source.printedPageStart ? ` · printed p. ${story.source.printedPageStart}${story.source.printedPageEnd !== story.source.printedPageStart ? `–${story.source.printedPageEnd}` : ""}` : ""}
-                {story.source.pdfPages.length ? ` · PDF p. ${story.source.pdfPages.join(", ")}` : ""}
-                {story.source.licenseOrigin && <><br /><a href={story.source.licenseOrigin} target="_blank" rel="noreferrer">Preserved license terms</a>{story.source.licenseNote ? ` · ${story.source.licenseNote}` : ""}</>}
-              </li>
-              <li><strong>Text status</strong>{story.text.sourceType.replace(/_/g, " ")} · {story.text.status.replace(/_/g, " ")}</li>
-              <li><strong>Editorial status</strong>{story.editorial.status}</li>
-              {story.editorial.literaryReviewRequired === true && <li><strong>Literary-quality review</strong>{hasLiteraryApproval(story) ? "Named evidence recorded; manual verification still applies" : "Required · pending; no ‘Tolstoy level’ claim is made"}</li>}
-              {story.editorial.culturalReviewRequired === true && <li><strong>Cultural review</strong>{hasCulturalApproval(story) ? "Named evidence recorded; community/manual verification still applies" : "Required · pending; relevant community or cultural expertise is needed"}</li>}
-              <li><strong>Rights status</strong>{story.rights.status} · {rightsCleared ? `clearance evidence recorded (${story.rights.clearanceBasis})` : "not cleared"}</li>
-              <li><strong>Publication</strong>{published ? "Published" : editoriallyApproved ? "Editorially approved; release gates pending" : "Not approved / not published"}</li>
-              <li><strong>Age &amp; sensitivity guidance</strong>
-                {story.ageRange ? `${story.ageRange.min}–${story.ageRange.max} · ` : "No numeric age range assessed · "}
-                {story.editorial.ageGuidanceApproved ? "approved" : "review pending"}. {story.ageRange?.note || story.editorial.reviewNote}
-              </li>
-              {experience && <li><strong>{experienceCleared ? "Illustrated experience" : "Prototype experience"}</strong>{experience.scenes.length} scenes · {experienceCleared ? "experience clearance recorded; story and demo gates still apply" : "not publication-cleared"}</li>}
-              <li><strong>Cover preview</strong>{generatedCover ? (coverCleared ? "Generated raster cover; clearance recorded; story gates still apply" : "Generated raster draft; review and clearance pending") : experience ? "Pilot artwork; see experience credits" : "Placeholder; generated cover pending"}</li>
-              <li><strong>Publication audio</strong>{story.media.audio.status.replace(/_/g, " ")} — {story.media.audio.note}</li>
-              <li><strong>Publication illustrations</strong>{story.media.illustrations.status.replace(/_/g, " ")} — {story.media.illustrations.note}</li>
-            </ul>
-            <div className="notice notice-warn story-rights-note">
-              Clearance applies to the exact text, translation, artwork, and recording—not only the original tale. Named editorial, rights, sensitivity, media, and accessibility reviews remain separate gates.
-            </div>
-          </aside>
+      <aside className="card story-details" aria-label="Story details">
+        <h2>Story details</h2>
+        <p className="small">{coverDetails}</p>
+        <ul className="meta-list">
+          <li><strong>ID</strong>{story.id}</li>
+          <li><strong>Author / credit</strong>{story.author}</li>
+          <li><strong>Collection</strong>{story.collection}</li>
+          {(story.region || story.tradition) && <li><strong>Region / tradition</strong>{[story.region, story.tradition].filter(Boolean).join(" · ")}</li>}
+          <li><strong>Language</strong>{languageLabel(story.language)} ({story.language}){story.languageNote ? ` · ${story.languageNote}` : ""}</li>
+          <li><strong>Suggested theme</strong>{story.theme}</li>
+          <li>
+            <strong>Source</strong>
+            <code>{story.source.file}</code>
+            {story.source.origin && <><br /><a href={story.source.origin} target="_blank" rel="noreferrer">Exact digital source{story.source.commit ? ` at ${story.source.commit.slice(0, 7)}` : ""}</a></>}
+            {story.source.printedPageStart ? ` · printed p. ${story.source.printedPageStart}${story.source.printedPageEnd !== story.source.printedPageStart ? `–${story.source.printedPageEnd}` : ""}` : ""}
+            {story.source.pdfPages.length ? ` · PDF p. ${story.source.pdfPages.join(", ")}` : ""}
+            {story.source.licenseOrigin && <><br /><a href={story.source.licenseOrigin} target="_blank" rel="noreferrer">Preserved license terms</a>{story.source.licenseNote ? ` · ${story.source.licenseNote}` : ""}</>}
+          </li>
+          <li><strong>Text status</strong>{story.text.sourceType.replace(/_/g, " ")} · {story.text.status.replace(/_/g, " ")}</li>
+          <li><strong>Editorial status</strong>{story.editorial.status}</li>
+          {story.editorial.literaryReviewRequired === true && <li><strong>Literary-quality review</strong>{hasLiteraryApproval(story) ? "Named evidence recorded; manual verification still applies" : "Required · pending; no ‘Tolstoy level’ claim is made"}</li>}
+          {story.editorial.culturalReviewRequired === true && <li><strong>Cultural review</strong>{hasCulturalApproval(story) ? "Named evidence recorded; community/manual verification still applies" : "Required · pending; relevant community or cultural expertise is needed"}</li>}
+          <li><strong>Rights status</strong>{story.rights.status} · {rightsCleared ? `clearance evidence recorded (${story.rights.clearanceBasis})` : "not cleared"}</li>
+          <li><strong>Publication</strong>{published ? "Published" : editoriallyApproved ? "Editorially approved; release gates pending" : "Not approved / not published"}</li>
+          <li><strong>Age &amp; sensitivity guidance</strong>
+            {story.ageRange ? `${story.ageRange.min}–${story.ageRange.max} · ` : "No numeric age range assessed · "}
+            {story.editorial.ageGuidanceApproved ? "approved" : "review pending"}. {story.ageRange?.note || story.editorial.reviewNote}
+          </li>
+          {experience && <li><strong>{experienceCleared ? "Illustrated experience" : "Prototype experience"}</strong>{experience.scenes.length} scenes · {experienceCleared ? "experience clearance recorded; story and demo gates still apply" : "not publication-cleared"}</li>}
+          <li><strong>Cover preview</strong>{generatedCover ? (coverCleared ? "Generated raster cover; clearance recorded; story gates still apply" : "Generated raster draft; review and clearance pending") : experience ? "Pilot artwork; see experience credits" : "Placeholder; generated cover pending"}</li>
+          <li><strong>Publication audio</strong>{story.media.audio.status.replace(/_/g, " ")} — {story.media.audio.note}</li>
+          <li><strong>Publication illustrations</strong>{story.media.illustrations.status.replace(/_/g, " ")} — {story.media.illustrations.note}</li>
+        </ul>
+        <div className="notice notice-warn story-rights-note">
+          Clearance applies to the exact text, translation, artwork, and recording—not only the original tale. Named editorial, rights, sensitivity, media, and accessibility reviews remain separate gates.
         </div>
-      </div>
+      </aside>
+    </div>
+  );
+
+  return (
+    <section className={`story-page ${mode}-mode`}>
+      <StoryGarden story={story} demo={demo} experience={experience} coverCaption={coverCaption} statusLabel={statusLabel} details={details} />
     </section>
   );
 }

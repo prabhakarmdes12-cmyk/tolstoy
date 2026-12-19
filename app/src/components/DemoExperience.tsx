@@ -3,9 +3,13 @@ import type { DemoRetelling, StoryExperience } from "../lib/types";
 import { getStory, hasDemoClearance, hasExperienceClearance } from "../lib/content";
 import { SceneAudio } from "./SceneAudio";
 import { ImaginationStudio, NoticeWonder, PictureSequence } from "./ExperienceExtras";
+import { usePlaybackQueue } from "../lib/playbackQueueContext";
 
 export function DemoExperience({ demo, experience, mode = "listen" }: { demo: DemoRetelling; experience?: StoryExperience; mode?: "listen" | "read" }) {
-  const [scene, setScene] = useState(0);
+  const [localScene, setLocalScene] = useState(0);
+  const queue = usePlaybackQueue();
+  const queueOwnsScene = Boolean(queue && queue.status !== "idle" && queue.storyId === demo.storyId);
+  const scene = queue && queueOwnsScene ? Math.min(queue.sceneIndex, demo.scenes.length - 1) : localScene;
   const [selected, setSelected] = useState<number | null>(null);
   const [answered, setAnswered] = useState(false);
   const pageRefs = useRef<(HTMLElement | null)[]>([]);
@@ -16,6 +20,12 @@ export function DemoExperience({ demo, experience, mode = "listen" }: { demo: De
   const language = experience?.language || getStory(demo.storyId)?.language || "en";
   const demoCleared = hasDemoClearance(demo);
   const experienceCleared = hasExperienceClearance(experience);
+  const queueSceneKey = queue && queueOwnsScene ? `${demo.storyId}:${scene}` : "";
+  const [previousQueueSceneKey, setPreviousQueueSceneKey] = useState("");
+  if (previousQueueSceneKey !== queueSceneKey) {
+    setPreviousQueueSceneKey(queueSceneKey);
+    if (queueSceneKey) setLocalScene(scene);
+  }
 
   const scrollToScene = useCallback((index: number) => {
     const element = pageRefs.current[index];
@@ -31,9 +41,10 @@ export function DemoExperience({ demo, experience, mode = "listen" }: { demo: De
 
   const goToScene = useCallback((index: number, scroll = false) => {
     const next = Math.max(0, Math.min(index, demo.scenes.length - 1));
-    setScene(next);
+    setLocalScene(next);
+    if (queueOwnsScene && queue) queue.selectScene(demo.storyId, next);
     if (scroll && isRead) scheduleScroll(next);
-  }, [demo.scenes.length, isRead, scheduleScroll]);
+  }, [demo.scenes.length, demo.storyId, isRead, queue, queueOwnsScene, scheduleScroll]);
 
   // Mode changes are presentation-only. In particular, do not reset scene or
   // remount SceneAudio: its currentTime and playback rate are story position.
@@ -65,7 +76,7 @@ export function DemoExperience({ demo, experience, mode = "listen" }: { demo: De
     return (
       <figure className="illustrated-scene">
         <img src={media.image.src} alt={media.image.alt} loading={eager ? "eager" : "lazy"} decoding="async" />
-        <figcaption><span>Scene {index + 1}</span><span>{experienceCleared ? "Experience art" : "AI-generated draft art"}</span></figcaption>
+        <figcaption><span>Scene {index + 1}</span><span>{experienceCleared ? "Experience art" : "Draft art"}</span></figcaption>
       </figure>
     );
   };
@@ -91,10 +102,9 @@ export function DemoExperience({ demo, experience, mode = "listen" }: { demo: De
         </div>
       )}
       <div className="demo-content">
-        <div className={`notice ${demoCleared ? "notice-info" : "notice-warn"} demo-status`}>
-          <strong>{demoCleared ? "Adaptation clearance recorded." : "Editorial draft · not publication-cleared."}</strong>{" "}
-          {demoCleared ? "Check the story’s current release status and credits." : "This is not a verified translation or an approved children’s edition."}{" "}
-          {experience && (experienceCleared ? "Experience clearance is recorded; story release gates still apply." : "AI artwork and synthetic narration are unreviewed drafts.")}
+        <div className={`demo-status ${demoCleared ? "is-cleared" : "is-draft"}`}>
+          <strong>{demoCleared ? "Adaptation preview" : "Draft adaptation"}</strong>
+          {experience && !experienceCleared && <span>Draft art · synthetic narration</span>}
         </div>
 
         <div className="progress-bar" role="progressbar" aria-label="Scene progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={progress}><div className="progress-fill" style={{ width: `${progress}%` }} /></div>
@@ -152,6 +162,8 @@ export function DemoExperience({ demo, experience, mode = "listen" }: { demo: De
             narratorLabel={experience.narrator.label}
             narratorNote={experience.narrator.note}
             followAlong={mode === "listen"}
+            storyId={demo.storyId}
+            sceneIndex={scene}
           />
         )}
         <div className="scene-nav" role="group" aria-label="Scene navigation">
@@ -159,7 +171,10 @@ export function DemoExperience({ demo, experience, mode = "listen" }: { demo: De
           <button type="button" className="btn" onClick={() => goToScene(scene + 1, isRead)} disabled={scene === demo.scenes.length - 1}>Next scene</button>
           <span className="counter">{scene + 1} / {demo.scenes.length}</span>
         </div>
-        <p className="small scene-keyboard-help">Keyboard: <kbd>Space</kbd> / <kbd>K</kbd> play or pause · <kbd>R</kbd> replay · <kbd>PageUp</kbd> / <kbd>PageDown</kbd> or <kbd>[</kbd> / <kbd>]</kbd> to step scenes · <kbd>M</kbd> switch mode.</p>
+        <details className="small scene-keyboard-help">
+          <summary>Keyboard shortcuts</summary>
+          <p><kbd>Space</kbd> / <kbd>K</kbd> play or pause · <kbd>R</kbd> replay · <kbd>PageUp</kbd> / <kbd>PageDown</kbd> or <kbd>[</kbd> / <kbd>]</kbd> to step scenes · <kbd>M</kbd> switch mode.</p>
+        </details>
 
         <div className="demo-extras">
           <div className="card demo-question">
@@ -205,7 +220,9 @@ export function DemoExperience({ demo, experience, mode = "listen" }: { demo: De
           )}
 
           <details className="notice prototype-credit">
-            <summary>{experienceCleared ? "Experience credits & clearance" : "Draft credits & review status"}</summary>
+            <summary>Credits &amp; details</summary>
+            {!demoCleared && <p>This adaptation is an editorial draft, not a verified translation or an approved children’s edition.</p>}
+            {experience && !experienceCleared && <p>Artwork and synthetic narration are unreviewed drafts.</p>}
             {experience && <p>{experience.artCredit}</p>}
             {experience && <p>Narration: {experience.narrator.note}</p>}
             <p>Adaptation review: {demo.reviewedBy || "none recorded"} · Clearance: {demoCleared ? "recorded" : "not recorded"}.</p>

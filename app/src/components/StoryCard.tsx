@@ -1,10 +1,9 @@
-import { Link } from "react-router-dom";
 import type { Story } from "../lib/types";
+import { StoryLink } from "./StoryLink";
 import {
-  getDemo,
+  getCoverArtwork,
   getExperience,
-  hasDemoClearance,
-  hasEditorialApproval,
+  hasCoverClearance,
   hasExperienceClearance,
   isPublished,
   languageLabel,
@@ -12,48 +11,37 @@ import {
 import { StoryArtwork } from "./StoryCover";
 
 export function StoryCard({ story }: { story: Story }) {
-  const demo = getDemo(story.id);
   const experience = getExperience(story.id);
-  const published = isPublished(story);
-  const approved = hasEditorialApproval(story);
-  const demoCleared = hasDemoClearance(demo);
   const experienceCleared = hasExperienceClearance(experience);
-  const sourceLabel = story.source.commit
-    ? `Digital edition · ${story.source.commit.slice(0, 7)}`
-    : story.source.printedPageStart
-      ? `Source: p. ${story.source.printedPageStart}${story.source.printedPageEnd !== story.source.printedPageStart ? `–${story.source.printedPageEnd}` : ""}`
-      : `Source: ${story.source.file}`;
-
-  let statusLabel = approved
-    ? "Approved · release pending"
-    : story.editorial.literaryReviewRequired || story.editorial.culturalReviewRequired
-      ? "Sourcing candidate · review pending"
-      : "Catalog preview";
-  if (published) {
-    statusLabel = "Published";
-  } else if (experience) {
-    statusLabel = experienceCleared ? "Experience cleared" : "Illustrated draft";
-  } else if (demo) {
-    statusLabel = demoCleared ? "Adaptation cleared" : "Adaptation draft";
-  }
+  const generatedCover = getCoverArtwork(story.id);
+  const coverCleared = hasCoverClearance(generatedCover);
+  const published = isPublished(story);
+  const artLabel = experience
+    ? experienceCleared ? "Experience art" : "Draft art"
+    : generatedCover
+      ? coverCleared ? "Cover art" : "Draft cover"
+      : "Placeholder art";
 
   return (
-    <Link to={`/stories/${story.id}`} className="card card-link story-card">
-      <StoryArtwork story={story} decorative />
+    <StoryLink storyId={story.id} className="card card-link story-card" aria-label={`${story.title.display} — ${languageLabel(story.language)}`}>
+      <div className="story-card-art">
+        <StoryArtwork story={story} decorative />
+        <span className="story-art-label">{artLabel}</span>
+      </div>
       <div className="story-card-body">
         <div className="card-meta">
-          <span className="pill">{languageLabel(story.language)}</span>
-          <span className="pill">~{story.readingMinutesEstimate} min</span>
-          <span className={`pill ${published ? "pill-forest" : "pill-gold"}`}>{statusLabel}</span>
+          <span>{languageLabel(story.language)}</span>
+          <span aria-hidden="true">·</span>
+          <span>{story.readingMinutesEstimate} min</span>
         </div>
-        <div className="theme">{story.theme}</div>
         <h3 lang={story.language}>{story.title.display}</h3>
-        <p>{story.author.startsWith("Leo Tolstoy") ? "From the Tolstoy collection" : story.author}</p>
-        <div className="meta-row">
-          <span className="small">{sourceLabel}</span>
+        <p className="story-card-author">{story.author}</p>
+        <div className="story-card-footer">
+          <span>{story.theme}</span>
+          <span className={`preview-label${published ? " is-published" : ""}`}>{published ? "Published" : "Preview"}</span>
         </div>
       </div>
-    </Link>
+    </StoryLink>
   );
 }
 

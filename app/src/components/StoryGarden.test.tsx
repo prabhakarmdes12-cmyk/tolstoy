@@ -248,11 +248,14 @@ describe("Story Garden interaction acceptance", () => {
     const title = getStory("YAV-001")?.title.display;
     if (!title) throw new Error("Missing mini-player story title");
     await user.click(screen.getByRole("link", { name: title }));
-    await user.click(screen.getByRole("button", { name: "Resume" }));
     expect(synth.speak).toHaveBeenCalledTimes(1);
+    await finishIntro();
+    expect(synth.speak).toHaveBeenCalledTimes(1);
+    await user.click(screen.getByRole("button", { name: "Resume" }));
+    expect(synth.speak).toHaveBeenCalledTimes(2);
     await user.click(screen.getByRole("button", { name: "Stop" }));
     fireEvent.ended(screen.getByTestId("dramatic-intro-audio"));
-    expect(synth.speak).toHaveBeenCalledTimes(1);
+    expect(synth.speak).toHaveBeenCalledTimes(2);
     expect(screen.getByRole("button", { name: "Play" })).toBeInTheDocument();
   });
 
@@ -268,12 +271,14 @@ describe("Story Garden interaction acceptance", () => {
     expect(screen.getByTestId("location")).toHaveTextContent("/stories/WLD-002");
     expect(screen.getByTestId("player-story")).toHaveTextContent("none");
     expect(synth.cancel).toHaveBeenCalled();
-    await user.click(screen.getByRole("button", { name: "Play" }));
     expect(synth.speak).toHaveBeenCalledTimes(1);
     await finishIntro();
+    expect(synth.speak).toHaveBeenCalledTimes(1);
+    await user.click(screen.getByRole("button", { name: "Play" }));
     expect(synth.speak).toHaveBeenCalledTimes(2);
     await user.click(screen.getByTestId("previous-story"));
     expect(screen.getByTestId("location")).toHaveTextContent("/stories/WLD-001");
     expect(screen.getByTestId("player-story")).toHaveTextContent("none");
+    await finishIntro();
   });
 });

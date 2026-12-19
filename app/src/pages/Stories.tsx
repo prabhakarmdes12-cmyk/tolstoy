@@ -1,10 +1,9 @@
 import { useMemo, useState, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
-import { stories, stats, THEMES, COLLECTIONS, LANGUAGES, getDemo, getDisplayText, languageLabel } from "../lib/content";
+import { stories, THEMES, COLLECTIONS, LANGUAGES, getDemo, getDisplayText, languageLabel } from "../lib/content";
 import { StoryCard } from "../components/StoryCard";
 
 export function Stories() {
-  const current = stats();
   const [params, setParams] = useSearchParams();
   const [q, setQ] = useState(params.get("q") || "");
   const [lang, setLang] = useState(params.get("lang") || "all");
@@ -38,56 +37,58 @@ export function Stories() {
   }, [q, lang, collection, theme, demoOnly]);
 
   return (
-    <section className="section">
+    <section className="section catalog-page">
       <div className="shell">
-        <div className="section-head">
-          <div>
-            <span className="eyebrow">The collection</span>
-            <h1 className="story-title">Stories</h1>
-            <p>Explore {stories.length} records from the Tolstoy, Averenkov, world-fable, and provisional world-story collections. Search titles, themes, regions, or preserved text; each record keeps its source and review status attached. New global candidates are not editorially finalized or publication-ready.</p>
-            <p className="small">{current.approved} editorially approved · {current.rightsCleared} rights-cleared · {current.published} published</p>
+        <header className="catalog-hero">
+          <span className="eyebrow">The collection</span>
+          <h1>Find your next story.</h1>
+          <p>Read, listen, and follow your curiosity.</p>
+        </header>
+
+        <div className="catalog-search" role="search" aria-label="Filter stories">
+          <div className="field search-field">
+            <label htmlFor="q">Search stories</label>
+            <input id="q" value={q} onChange={e => setQ(e.target.value)} placeholder="Title, theme, or a few words…" />
           </div>
+          <details className="catalog-filters">
+            <summary>Filters</summary>
+            <div className="toolbar">
+              <div className="field">
+                <label htmlFor="collection">Collection</label>
+                <select id="collection" value={collection} onChange={e => setCollection(e.target.value)}>
+                  <option value="all">All collections</option>
+                  {COLLECTIONS.map(c => <option key={c} value={c}>{c}</option>)}
+                </select>
+              </div>
+              <div className="field">
+                <label htmlFor="lang">Language</label>
+                <select id="lang" value={lang} onChange={e => setLang(e.target.value)}>
+                  <option value="all">All languages</option>
+                  {LANGUAGES.map(language => <option key={language} value={language}>{languageLabel(language)}</option>)}
+                </select>
+              </div>
+              <div className="field">
+                <label htmlFor="theme">Theme</label>
+                <select id="theme" value={theme} onChange={e => setTheme(e.target.value)}>
+                  <option value="all">All themes</option>
+                  {THEMES.map(t => <option key={t} value={t}>{t}</option>)}
+                </select>
+              </div>
+              <div className="field">
+                <label htmlFor="demo">Show</label>
+                <select id="demo" value={demoOnly ? "demo" : "all"} onChange={e => setDemoOnly(e.target.value === "demo")}>
+                  <option value="all">All stories</option>
+                  <option value="demo">Illustrated only</option>
+                </select>
+              </div>
+            </div>
+          </details>
         </div>
 
-        <div className="toolbar" role="search" aria-label="Filter stories">
-          <div className="field" style={{flex:2}}>
-            <label htmlFor="q">Search</label>
-            <input id="q" value={q} onChange={e=>setQ(e.target.value)} placeholder="Search title, theme, or words…" />
-          </div>
-          <div className="field">
-            <label htmlFor="collection">Collection</label>
-            <select id="collection" value={collection} onChange={e=>setCollection(e.target.value)}>
-              <option value="all">All collections</option>
-              {COLLECTIONS.map(c => <option key={c} value={c}>{c}</option>)}
-            </select>
-          </div>
-          <div className="field">
-            <label htmlFor="lang">Language</label>
-            <select id="lang" value={lang} onChange={e=>setLang(e.target.value)}>
-              <option value="all">All languages</option>
-              {LANGUAGES.map(language => <option key={language} value={language}>{languageLabel(language)}</option>)}
-            </select>
-          </div>
-          <div className="field">
-            <label htmlFor="theme">Theme</label>
-            <select id="theme" value={theme} onChange={e=>setTheme(e.target.value)}>
-              <option value="all">All themes</option>
-              {THEMES.map(t => <option key={t} value={t}>{t}</option>)}
-            </select>
-          </div>
-          <div className="field" style={{minWidth:160, flex:"0 0 auto"}}>
-            <label htmlFor="demo">Show</label>
-            <select id="demo" value={demoOnly?"demo":"all"} onChange={e=>setDemoOnly(e.target.value==="demo")}>
-              <option value="all">All stories</option>
-              <option value="demo">Demo adaptations</option>
-            </select>
-          </div>
-        </div>
-
-        <div className="results-count" aria-live="polite">{filtered.length} {filtered.length===1?"story":"stories"}</div>
+        <div className="results-count" aria-live="polite">{filtered.length} {filtered.length === 1 ? "story" : "stories"}</div>
 
         {filtered.length === 0 ? (
-          <div className="empty">No stories match these filters. Try clearing the search or choosing a different theme.</div>
+          <div className="empty">No stories match these filters. Try another search or clear a filter.</div>
         ) : (
           <div className="story-list">
             {filtered.map(s => <StoryCard key={s.id} story={s} />)}

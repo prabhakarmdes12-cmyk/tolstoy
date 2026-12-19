@@ -4,6 +4,11 @@
 The output is a short mono PCM WAV so the browser can play it with an ordinary
 HTMLAudioElement after a user gesture. No external recordings or samples are
 used. This is a synthetic prototype asset, not a rights-cleared music master.
+
+This asset is a one-shot transition cue: the app plays it once and ends the
+transition on the audio element's ended event, so the fade in/out here are
+intentional. Only the five media/music story-mood beds loop, and those must
+stay seamless (see scripts/generate-story-music.py).
 """
 from pathlib import Path
 import math

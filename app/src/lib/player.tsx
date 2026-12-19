@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { stories } from "./content";
-import { announceDeviceSpeechStart, INTRO_MUSIC_START_EVENT, SCENE_AUDIO_START_EVENT } from "./audioEvents";
+import { announceDeviceSpeechPause, announceDeviceSpeechStart, INTRO_MUSIC_START_EVENT, SCENE_AUDIO_START_EVENT } from "./audioEvents";
 import { hasKeyboardModifier, isInteractiveTarget } from "./keyboard";
 import { useIntroMusic } from "./introMusicContext";
 import { getNarrationLanguage, getNarrationText, splitNarrationText } from "./narrationText";
@@ -15,7 +15,6 @@ type SavedSettings = {
   voiceURI: string;
   rate: number;
   highlight: boolean;
-  autoNext: boolean;
   sleepMinutes: number;
 };
 
@@ -42,7 +41,6 @@ function readSettings(): Partial<SavedSettings> {
       ...(typeof value.voiceURI === "string" ? { voiceURI: value.voiceURI } : {}),
       ...(validRate(value.rate) ? { rate: value.rate } : {}),
       ...(typeof value.highlight === "boolean" ? { highlight: value.highlight } : {}),
-      ...(typeof value.autoNext === "boolean" ? { autoNext: value.autoNext } : {}),
       ...(validSleepMinutes(value.sleepMinutes) ? { sleepMinutes: Math.round(value.sleepMinutes) } : {}),
     };
   } catch {
@@ -63,7 +61,6 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const [rate, setRate] = useState(DEFAULT_RATE);
   const [mode, setMode] = useState<ReaderMode>("listen");
   const [highlight, setHighlight] = useState(true);
-  const [autoNext, setAutoNext] = useState(false);
   const [sleepMinutes, setSleepMinutes] = useState(0);
   const [sleepRemaining, setSleepRemaining] = useState<number | null>(null);
   const [settingsReady, setSettingsReady] = useState(false);
@@ -84,12 +81,10 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const voicesRef = useRef<SpeechSynthesisVoice[]>([]);
   const voiceURIRef = useRef("");
   const rateRef = useRef(DEFAULT_RATE);
-  const autoNextRef = useRef(false);
   const sleepMinutesRef = useRef(0);
   const sleepRemainingRef = useRef<number | null>(null);
   const sleepEndsAtRef = useRef<number | null>(null);
-  const autoNextTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const pauseRef = useRef<() => void>(() => {});
+  const pauseRef = useRef<(message?: string) => void>(() => {});
   const actionsRef = useRef<PlayerActions | null>(null);
 
   function changeState(next: PlayerState) {
@@ -121,18 +116,6 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     if (!validRate(value)) return;
     rateRef.current = value;
     setRate(value);
-  }
-
-  function updateAutoNext(value: boolean) {
-    autoNextRef.current = value;
-    setAutoNext(value);
-  }
-
-  function clearAutoNextTimer() {
-    if (autoNextTimerRef.current !== null) {
-      clearTimeout(autoNextTimerRef.current);
-      autoNextTimerRef.current = null;
-    }
   }
 
   function clearSleepTimer() {
@@ -172,7 +155,6 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       if (saved.voiceURI !== undefined) updateVoiceURI(saved.voiceURI);
       if (saved.rate !== undefined) updateRate(saved.rate);
       if (saved.highlight !== undefined) setHighlight(saved.highlight);
-      if (saved.autoNext !== undefined) updateAutoNext(saved.autoNext);
       if (saved.sleepMinutes !== undefined) {
         sleepMinutesRef.current = saved.sleepMinutes;
         setSleepMinutes(saved.sleepMinutes);
@@ -184,13 +166,13 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     if (!settingsReady || typeof window === "undefined") return;
-    const settings: SavedSettings = { voiceURI, rate, highlight, autoNext, sleepMinutes };
+    const settings: SavedSettings = { voiceURI, rate, highlight, sleepMinutes };
     try {
       window.localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
     } catch {
       // Privacy modes can disable storage; playback still works without it.
     }
-  }, [settingsReady, voiceURI, rate, highlight, autoNext, sleepMinutes]);
+  }, [settingsReady, voiceURI, rate, highlight, sleepMinutes]);
 
   useEffect(() => { introRef.current = intro; });
   useEffect(() => { storyIdRef.current = storyId; }, [storyId]);
@@ -201,7 +183,6 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => { voicesRef.current = voices; }, [voices]);
   useEffect(() => { voiceURIRef.current = voiceURI; }, [voiceURI]);
   useEffect(() => { rateRef.current = rate; }, [rate]);
-  useEffect(() => { autoNextRef.current = autoNext; }, [autoNext]);
   useEffect(() => { sleepMinutesRef.current = sleepMinutes; }, [sleepMinutes]);
   useEffect(() => { sleepRemainingRef.current = sleepRemaining; }, [sleepRemaining]);
 
@@ -217,7 +198,6 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     if (!synth) return;
     const stopForSceneAudio = () => {
       gen.current++;
-      clearAutoNextTimer();
       clearSleepTimer();
       synth.cancel();
       changeState("idle");
@@ -228,7 +208,6 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     const pauseForIntro = () => {
       if (stateRef.current !== "playing") return;
       gen.current++;
-      clearAutoNextTimer();
       synth.cancel();
       changeState("paused");
       setMessage("Narration paused while the dramatic intro plays.");
@@ -243,7 +222,6 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => () => {
     gen.current++;
-    if (autoNextTimerRef.current !== null) clearTimeout(autoNextTimerRef.current);
     synth?.cancel();
   }, [synth]);
 
@@ -262,15 +240,14 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       sleepMinutesRef.current = 0;
       setSleepRemaining(null);
       setSleepMinutes(0);
-      pauseRef.current();
-      setMessage("Sleep timer ended. Narration paused.");
+      pauseRef.current("Sleep timer ended. Narration paused.");
     };
     tick();
     const timer = window.setInterval(tick, 1000);
     return () => window.clearInterval(timer);
   }, [sleepTimerActive]);
 
-  useEffect(() => { pauseRef.current = pause; });
+  useEffect(() => { pauseRef.current = pauseWithMessage; });
   useEffect(() => {
     actionsRef.current = { playStory, pause, replaySentence, nextSentence, previousSentence };
   });
@@ -314,25 +291,18 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     ) || matching[0];
   }
 
-  function finishStory(id: string, ch: NarrationChunk[], token: number) {
+  function finishStory(ch: NarrationChunk[], token: number) {
     if (token !== gen.current) return;
     changeState("ended");
     changeCursor(ch.length);
+    introRef.current?.pauseBackground();
     setMessage("Finished reading.");
-    if (!autoNextRef.current) return;
-    const index = stories.findIndex((story) => story.id === id);
-    const next = stories[index + 1];
-    if (!next) return;
-    autoNextTimerRef.current = setTimeout(() => {
-      autoNextTimerRef.current = null;
-      if (gen.current === token) playStory(next.id, { restart: true, skipIntro: true });
-    }, 350);
   }
 
   function speakFrom(id: string, ch: NarrationChunk[], index: number, token: number) {
     if (!synth || token !== gen.current) return;
     if (index >= ch.length) {
-      finishStory(id, ch, token);
+      finishStory(ch, token);
       return;
     }
     const lang = getNarrationLanguage(id);
@@ -359,13 +329,15 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       const next = index + 1;
       changeCursor(next);
       changeWordCursor(null);
-      if (next >= ch.length) finishStory(id, ch, token);
+      if (next >= ch.length) finishStory(ch, token);
       else speakFrom(id, ch, next, token);
     };
     utterance.onerror = (event) => {
       if (token !== gen.current) return;
+      const message = `Audio could not continue (${event.error || "error"}). Resume to retry this sentence.`;
       changeState("paused");
-      setMessage(`Audio could not continue (${event.error || "error"}). Resume to retry this sentence.`);
+      setMessage(message);
+      announceDeviceSpeechPause(message);
     };
     changeCursor(index);
     try {
@@ -391,10 +363,10 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     }
     const requested = opts?.startAt ?? (opts?.restart ? 0 : same && stateRef.current !== "ended" ? cursorRef.current : 0);
     const startAt = Math.max(0, Math.min(requested, nextChunks.length - 1));
-    clearAutoNextTimer();
     gen.current++;
     synth.cancel();
     announceDeviceSpeechStart();
+    introRef.current?.startBackground(id);
     storyIdRef.current = id;
     setStoryId(id);
     changeChunks(nextChunks);
@@ -428,19 +400,25 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
   function cancelPendingIntro(id: string | null) {
     const currentIntro = introRef.current;
-    if (id && currentIntro?.storyId === id && currentIntro.isPlaying) {
+    if (id && currentIntro?.isPlaying && (currentIntro.storyId === id || currentIntro.transitionStoryId === id)) {
       currentIntro.cancelIntro();
     }
   }
 
-  function pause() {
+  function pauseWithMessage(note?: string) {
     cancelPendingIntro(storyIdRef.current);
+    introRef.current?.pauseBackground();
     if (!synth) return;
     gen.current++;
-    clearAutoNextTimer();
     synth.cancel();
     changeState("paused");
-    setMessage("Paused. Resume restarts this sentence.");
+    const message = note || "Paused. Resume restarts this sentence.";
+    setMessage(message);
+    announceDeviceSpeechPause(message);
+  }
+
+  function pause() {
+    pauseWithMessage();
   }
 
   function resume() {
@@ -450,8 +428,8 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
   function stop() {
     cancelPendingIntro(storyIdRef.current);
+    introRef.current?.stopMusic();
     gen.current++;
-    clearAutoNextTimer();
     clearSleepTimer();
     synth?.cancel();
     changeState("idle");
@@ -475,7 +453,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     changeCursor(next);
     changeWordCursor(null);
     if (wasPlaying) {
-      playStory(id, { startAt: next });
+      playStory(id, { startAt: next, skipIntro: true });
     } else {
       gen.current++;
       synth?.cancel();
@@ -487,8 +465,8 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   /** Leave a story route without letting its device voice follow the user. */
   function clearStory() {
     cancelPendingIntro(storyIdRef.current);
+    introRef.current?.stopMusic();
     gen.current++;
-    clearAutoNextTimer();
     clearSleepTimer();
     synth?.cancel();
     storyIdRef.current = null;
@@ -510,21 +488,21 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     const currentChunks = chunksRef.current;
     if (!id || !currentChunks.length) return;
     const index = Math.max(0, Math.min(cursorRef.current, currentChunks.length - 1));
-    playStory(id, { startAt: index });
+    playStory(id, { startAt: index, skipIntro: true });
   }
 
   function nextSentence() {
     const id = storyIdRef.current;
     const currentChunks = chunksRef.current;
     if (!id || !currentChunks.length || cursorRef.current >= currentChunks.length - 1) return;
-    playStory(id, { startAt: cursorRef.current + 1 });
+    playStory(id, { startAt: cursorRef.current + 1, skipIntro: true });
   }
 
   function previousSentence() {
     const id = storyIdRef.current;
     const currentChunks = chunksRef.current;
     if (!id || !currentChunks.length) return;
-    playStory(id, { startAt: Math.max(0, cursorRef.current - 1) });
+    playStory(id, { startAt: Math.max(0, cursorRef.current - 1), skipIntro: true });
   }
 
   function nextStory() {
@@ -548,7 +526,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     : 0;
   const value: PlayerContextValue = {
     supported, storyId, state, mode, setMode, cursor, wordCursor, chunks, voices, voiceURI, setVoiceURI: updateVoiceURI,
-    rate, setRate: updateRate, highlight, setHighlight, autoNext, setAutoNext: updateAutoNext,
+    rate, setRate: updateRate, highlight, setHighlight,
     sleepMinutes, sleepRemaining, setSleepMinutes: updateSleepMinutes, message,
     playStory, seekStory, clearStory, pause, resume, stop, restart, replaySentence, nextSentence, previousSentence,
     nextStory, prevStory, percent,

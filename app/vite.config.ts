@@ -6,7 +6,10 @@ export default defineConfig({
   plugins: [react()],
   server: {
     host: "0.0.0.0",
-    allowedHosts: ["5173-ifqsr8mbxfbcw5rvu6jb8.e2b.app"],
+    allowedHosts: [
+      "5173-ifqsr8mbxfbcw5rvu6jb8.e2b.app",
+      "5173-impc458m6m1bfhv1wuhvf.e2b.app",
+    ],
   },
   build: {
     rolldownOptions: {

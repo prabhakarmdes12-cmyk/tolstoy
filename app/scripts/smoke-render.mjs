@@ -25,6 +25,7 @@ try {
   const { Home } = await vite.ssrLoadModule("/src/pages/Home.tsx");
   const { PlayerProvider } = await vite.ssrLoadModule("/src/lib/player.tsx");
   const { StoryIntroProvider } = await vite.ssrLoadModule("/src/components/StoryIntroProvider.tsx");
+  const { PlaybackQueueProvider } = await vite.ssrLoadModule("/src/components/PlaybackQueueProvider.tsx");
   const demos = readJson("content/canonical/demo-retellings.canonical.json").items;
   const experiences = readJson("content/experiences/pilots.json").items;
   const stories = readJson("content/canonical/stories.canonical.json").stories;
@@ -41,8 +42,9 @@ try {
       "<audio",
       'type="range"',
       "Transcript &amp; narration note",
-      "Draft estimated follow-along",
+      "Estimated follow-along",
       "not word-aligned",
+      "Draft art",
       "Picture detective",
       "Imagine another ending",
       "What do you notice?",
@@ -64,14 +66,19 @@ try {
       h(MemoryRouter, { initialEntries: [`/stories/${story.id}`] },
         h(StoryIntroProvider, null,
           h(PlayerProvider, null,
-            h(Routes, null, h(Route, { path: "/stories/:id", element: h(StoryPage) }))
+            h(PlaybackQueueProvider, null,
+              h(Routes, null, h(Route, { path: "/stories/:id", element: h(StoryPage) }))
+            )
           )
         )
       )
     );
     assert.ok(page.includes(story.title.display), `${story.id} page title missing`);
     assert.ok(page.includes('data-testid="dramatic-intro-audio"'), `${story.id} intro asset element missing`);
+    assert.ok(page.includes('data-testid="story-background-audio"'), `${story.id} background audio element missing`);
+    assert.ok(page.includes('Background music off') && page.includes('synthesized draft'), `${story.id} optional draft-music controls missing`);
     assert.ok(page.includes('aria-label="Reading mode"'), `${story.id} mode controls missing`);
+    assert.ok(page.includes('aria-label="Story information"') && page.includes('garden-details-panel'), `${story.id} information drawer missing`);
     assert.ok(page.includes('Previous story') && page.includes('Next story'), `${story.id} story navigation missing`);
     if (story.id !== pilot.id) {
       assert.ok(page.includes("Replay sentence"), `${story.id} reader replay control missing`);
@@ -79,7 +86,7 @@ try {
       assert.ok(page.includes("Keyboard shortcuts"), `${story.id} reader shortcuts missing`);
     }
     if (story.id.startsWith("GLB-")) {
-      assert.ok(page.includes("Sourcing candidate"), `${story.id} provisional status missing`);
+      assert.ok(page.includes("Sourcing preview") && page.includes("Provisional sourcing candidate"), `${story.id} provisional status missing`);
       assert.ok(page.includes("No numeric age range assessed"), `${story.id} invented age guidance`);
       assert.ok(page.includes("Cultural review") && page.includes("Literary-quality review"), `${story.id} specialist review gates missing`);
       assert.ok(page.includes("Preserved license terms") && page.includes("Exact digital source"), `${story.id} source/license links missing`);
@@ -91,9 +98,19 @@ try {
     console.log(`RENDER OK ${story.id}: card and story route`);
   }
 
-  const home = renderToStaticMarkup(h(MemoryRouter, null, h(Home)));
-  assert.ok(home.includes("Illustrated pilots"), "Home illustrated-pilot section missing");
-  console.log("RENDER OK Home: illustrated hero and pilot cards");
+  const home = renderToStaticMarkup(
+    h(MemoryRouter, null,
+      h(StoryIntroProvider, null,
+        h(PlayerProvider, null,
+          h(PlaybackQueueProvider, null, h(Home))
+        )
+      )
+    )
+  );
+  assert.ok(home.includes("Illustrated stories"), "Home illustrated-story section missing");
+  assert.ok(home.includes("Play all") && home.includes("home-hero"), "Home cinematic Play all hero missing");
+  assert.ok(!home.includes("Collection summary") && !home.includes("Story records"), "Home production metrics were not removed");
+  console.log("RENDER OK Home: cinematic hero, Play all, and illustrated story cards");
 } finally {
   await vite.close();
 }
