@@ -50,6 +50,7 @@ function fullyClearedCanonicalStory(id: string) {
   return {
     ...source,
     availability: "published" as const,
+    ageRange: { min: 5, max: 10, note: "Test range only" },
     text: { ...source.text, status: "approved" as const, approvedText: "Approved test text" },
     editorial: {
       ...source.editorial,
@@ -93,6 +94,32 @@ describe("publication gates", () => {
     expect(isPublished({ ...story, media: { ...story.media, audio: { ...story.media.audio, src: " " } } })).toBe(false);
     expect(isPublished({ ...story, media: { ...story.media, illustrations: { ...story.media.illustrations, items: [] } } })).toBe(false);
     expect(isPublished({ ...story, media: { ...story.media, illustrations: { ...story.media.illustrations, items: ["/media/test.webp", " "] } } })).toBe(false);
+  });
+
+  it("enforces specialist reviews and assessed age guidance flagged by global candidates", () => {
+    const story = fullyClearedCanonicalStory("GLB-001");
+    expect(isPublished(story)).toBe(false);
+
+    const literaryReviewed = {
+      ...story,
+      editorial: {
+        ...story.editorial,
+        literaryReviewedBy: "Test literary reviewer",
+        literaryReviewedAt: "2026-12-19",
+      },
+    };
+    expect(isPublished(literaryReviewed)).toBe(false);
+
+    const fullyReviewed = {
+      ...literaryReviewed,
+      editorial: {
+        ...literaryReviewed.editorial,
+        culturalReviewedBy: "Test cultural reviewer",
+        culturalReviewedAt: "2026-12-19",
+      },
+    };
+    expect(isPublished(fullyReviewed)).toBe(true);
+    expect(isPublished({ ...fullyReviewed, ageRange: null })).toBe(false);
   });
 
   it("requires clearance for each selected adaptation independently", () => {

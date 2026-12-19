@@ -34,10 +34,11 @@ As validated on 2026-12-19, this repository is a **prototype and editorial-prepa
 | --- | ---: | --- |
 | Supplied source-package records | 104 | 103 Hindi Tolstoy-collection records plus `YAV-001`, separately credited to Yuri Averenkov |
 | World-fable import previews | 120 | 120 of 147 records in the preserved local Aesop source file; specific wording and edition rights are unverified |
-| Total catalog records | 224 | Imported/cataloged material, not completed experiences |
+| Provisional global-story candidates | 10 | First sourcing increment toward 100 additions; titles, literary quality, cultural/age suitability, native-language representation, and rights are unapproved; 90 remain unsourced |
+| Total catalog records | 234 | Imported/cataloged material, not completed experiences |
 | Demo adaptation drafts | 3 | `TOL-027`, `TOL-034`, `TOL-076`; prototype only |
 | Illustrated listening prototypes | 3 | Nine draft WebP scene images and nine revised synthetic MP3 clips; all uncleared |
-| Generated cover drafts | 224 / 224 | Generated-draft coverage complete; preserved sources and WebPs, all human review and clearance pending |
+| Generated cover drafts | 224 / 234 | Ten global candidates use labeled placeholders and blocked commissions; all existing drafts still require human review and clearance |
 | Editorially approved records | 0 | No named editorial and sensitivity approval is recorded |
 | Rights-cleared records | 0 | No named rights reviewer, jurisdiction, and clearance basis is recorded |
 | Published stories | 0 | No record passes every release gate |
@@ -45,9 +46,10 @@ As validated on 2026-12-19, this repository is a **prototype and editorial-prepa
 Additional facts that must not be obscured:
 
 - The original Tolstoy PDFs/scans are not present in this workspace. The supplied OCR is unverified and may contain substitutions, omissions, and punctuation or line-break errors.
-- Three pilots contain AI-generated draft illustrations and revised synthetic scene narration with matching transcripts and playback controls. These are not human-reviewed or rights-cleared production assets. All 224 records have generated cover drafts with preserved sources and optimized WebPs. Generated-draft coverage is complete, but human artistic, editorial, cultural, accessibility, alt-text, and rights review remains pending. The browser reader has distinct Listen/Read views with shared position, sentence/scene controls, shortcuts, transcripts, highlighting, a sleep timer, and locally saved settings. A synthetic dramatic-intro draft starts only on user interaction and has separate music controls; recorded follow-along is labeled estimated rather than word-aligned. Real-device listening, exact recorded-clip alignment, visual review, and accessibility conformance remain unverified.
-- Traditional or historical authorship does not by itself clear a particular translation, transcription, edition, imported wording, illustration, or recording.
-- Numeric age ranges are suggestions until named editorial and sensitivity reviewers approve them.
+- Three pilots contain AI-generated draft illustrations and revised synthetic scene narration with matching transcripts and playback controls. These are not human-reviewed or rights-cleared production assets. Existing records have 224 generated cover drafts with preserved sources and optimized WebPs; ten global candidates have labeled placeholders and blocked commissions. Coverage is incomplete at 224/234, and human artistic, editorial, cultural, accessibility, alt-text, and rights review remains pending for every draft. The browser reader has distinct Listen/Read views with shared position, sentence/scene controls, shortcuts, transcripts, highlighting, a sleep timer, and locally saved settings. A synthetic dramatic-intro draft starts only on user interaction and has separate music controls; recorded follow-along is labeled estimated rather than word-aligned. Real-device listening, exact recorded-clip alignment, visual review, and accessibility conformance remain unverified.
+- Traditional or historical authorship does not by itself clear a particular translation, transcription, edition, imported wording, illustration, or recording. Standard Ebooks’ believed-US-public-domain/CC0-contributor license statements are preserved for the global candidates but are not named clearance for this project, every jurisdiction, or new media.
+- The ten global candidates are provisional English digital editions, not finalized native-language literature or an approved “Tolstoy level” pilot. Specific violence, abuse, colonial, religious, gender/caste/class, and cultural warnings are recorded in `docs/GLOBAL_STORY_PILOT.md`; relevant community review is required.
+- Existing numeric age ranges are suggestions until named editorial and sensitivity reviewers approve them. Global candidates have no numeric range until assessment; flagged literary/cultural reviews and approved age guidance fail closed without complete named evidence.
 - Offline reading, a formal accessibility audit, multilingual editorial workflows, and scalable media pipelines remain future work.
 - The live app is an editorial development preview. Clear labeling does not make public deployment of unverified source material rights-safe.
 
@@ -184,7 +186,7 @@ Move through the complete supplied collection in reviewed batches. Preserve the 
 
 ### Milestone 4 — Beyond Tolstoy
 
-Extend to other authors and traditions with community involvement, appropriate attribution, local-language expertise, and the same release gates. The 120 world-fable imports are preparation material, not evidence that this milestone is complete.
+Extend to other authors and traditions with community involvement, appropriate attribution, local-language expertise, and the same release gates. The 120 world-fable imports and ten provisional global candidates are preparation material, not evidence that this milestone is complete. The current global increment supplies 10 of the requested 100 additions; 90 remain, and further expansion waits for a repeatable reviewed pilot and production standard.
 
 ## 12. Sustainability
 

@@ -8,6 +8,15 @@ export interface StorySource {
   printedPageStart: number | null;
   printedPageEnd: number | null;
   pdfPages: number[];
+  /** Immutable digital-edition provenance, when supplied by the importer. */
+  repository?: string;
+  commit?: string;
+  path?: string;
+  sha256?: string;
+  licenseFile?: string;
+  licenseOrigin?: string;
+  licenseSha256?: string;
+  licenseNote?: string;
 }
 
 export interface StoryText {
@@ -37,6 +46,14 @@ export interface StoryEditorial {
   sensitivityReviewedBy: string | null;
   sensitivityReviewedAt: string | null;
   ageGuidanceApproved: boolean;
+  literaryReviewRequired?: boolean;
+  literaryReviewedBy?: string | null;
+  literaryReviewedAt?: string | null;
+  culturalReviewRequired?: boolean;
+  culturalReviewedBy?: string | null;
+  culturalReviewedAt?: string | null;
+  reviewNote?: string;
+  reviewFlags?: string[];
 }
 
 export interface Story {
@@ -44,11 +61,15 @@ export interface Story {
   title: { native: string; display: string };
   author: string;
   language: "hi" | "en" | string;
+  languageNote?: string;
   collection: string;
+  region?: string;
+  tradition?: string;
   source: StorySource;
   theme: string;
   summary: string | null;
-  ageRange: { min: number; max: number; note: string };
+  /** Null means no numeric age range has been assessed or approved. */
+  ageRange: { min: number; max: number; note: string } | null;
   readingMinutesEstimate: number;
   text: StoryText;
   media: {

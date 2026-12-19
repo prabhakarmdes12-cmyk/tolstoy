@@ -1,3 +1,16 @@
+const {
+  hasTextApproval,
+  hasSensitivityApproval,
+  hasLiteraryApproval,
+  hasCulturalApproval,
+  hasEditorialApproval,
+  hasRightsClearance,
+  hasClearedAudio,
+  hasClearedIllustrations,
+  hasDemoClearance,
+  hasExperienceClearance,
+} = require("./release-gates.cjs");
+
 const columns = [
   "id", "title", "language", "collection", "source_file", "priority", "availability",
   "imported", "source_text_present", "source_type", "text_approved", "adaptation_written",
@@ -44,4 +57,19 @@ function serializeManifestCsv(records) {
     .join("\n") + "\n";
 }
 
-module.exports = { columns, csvValue, csvCell, manifestCsvRow, serializeManifestCsv };
+function deriveManifestBlockers(story, demo, experience) {
+  const blockers = [];
+  if (!hasRightsClearance(story)) blockers.push(story.rights.status);
+  if (!hasTextApproval(story)) blockers.push("approved_text_missing");
+  if (!hasEditorialApproval(story)) blockers.push(story.editorial.status);
+  if (!hasSensitivityApproval(story)) blockers.push("sensitivity_and_age_review_required");
+  if (story.editorial.literaryReviewRequired === true && !hasLiteraryApproval(story)) blockers.push("literary_quality_review_required");
+  if (story.editorial.culturalReviewRequired === true && !hasCulturalApproval(story)) blockers.push("cultural_review_required");
+  if (!hasClearedAudio(story)) blockers.push("narration_not_cleared");
+  if (!hasClearedIllustrations(story)) blockers.push("illustrations_not_cleared");
+  if (demo && !hasDemoClearance(demo)) blockers.push("selected_adaptation_not_cleared");
+  if (experience && !hasExperienceClearance(experience)) blockers.push("selected_experience_not_cleared");
+  return [...new Set(blockers.filter(Boolean))];
+}
+
+module.exports = { columns, csvValue, csvCell, manifestCsvRow, serializeManifestCsv, deriveManifestBlockers };

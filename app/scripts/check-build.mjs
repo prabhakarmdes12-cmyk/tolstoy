@@ -24,7 +24,7 @@ for (const filename of javascriptChunks) {
   assert.ok(size <= warningThreshold, `${filename} is ${size} bytes; Vite's default chunk warning threshold is ${warningThreshold}`);
 }
 
-for (const prefix of ["index-", "react-vendor-", "vendor-", "catalog-tolstoy-", "catalog-world-", "catalog-pilots-"]) {
+for (const prefix of ["index-", "react-vendor-", "vendor-", "catalog-tolstoy-", "catalog-world-", "catalog-global-", "catalog-pilots-"]) {
   assert.ok(javascriptChunks.some((filename) => filename.startsWith(prefix)), `Missing expected build chunk: ${prefix}*`);
 }
 

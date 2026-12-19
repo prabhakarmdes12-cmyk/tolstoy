@@ -19,15 +19,15 @@ const {
   hasExperienceClearance,
   isPublished: hasPublicationClearance,
 } = require("./release-gates.cjs");
-const { serializeManifestCsv } = require("./production-manifest-utils.cjs");
+const { serializeManifestCsv, deriveManifestBlockers } = require("./production-manifest-utils.cjs");
+const { readCanonicalCollections, allCanonicalStories } = require("./canonical-collections.cjs");
 
-const tolstoy = readJson(path.join(canonicalDir, "stories.canonical.json"));
-const world = readJson(path.join(canonicalDir, "world-fables.canonical.json"));
+const collections = readCanonicalCollections(root);
+const stories = allCanonicalStories(collections);
 const demos = readJson(path.join(canonicalDir, "demo-retellings.canonical.json"));
 const experienceData = readJson(path.join(root, "content/experiences/pilots.json"));
 const demoByStoryId = new Map(demos.items.map((demo) => [demo.storyId, demo]));
 const experienceByStoryId = new Map(experienceData.items.map((experience) => [experience.storyId, experience]));
-const stories = [...tolstoy.stories, ...world.stories];
 
 const isPublished = (story) => hasPublicationClearance(
   story,
@@ -62,15 +62,7 @@ const records = stories.map((story) => {
     throw new Error(`${story.id} is marked published without every release gate`);
   }
 
-  const blockers = [];
-  if (!rightsCleared) blockers.push(story.rights.status);
-  if (!textApproved) blockers.push("approved_text_missing");
-  if (!editorialApproved) blockers.push(story.editorial.status);
-  if (!sensitivityReviewed) blockers.push("sensitivity_and_age_review_required");
-  if (!audioCleared) blockers.push("narration_not_cleared");
-  if (!illustrationsCleared) blockers.push("illustrations_not_cleared");
-  if (demo && !demoCleared) blockers.push("selected_adaptation_not_cleared");
-  if (experience && !experienceCleared) blockers.push("selected_experience_not_cleared");
+  const blockers = deriveManifestBlockers(story, demo, experience);
 
   return {
     id: story.id,

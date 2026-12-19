@@ -95,6 +95,7 @@ p{margin:0 0 1em}
 .meta-list li{padding:10px 0;border-bottom:1px solid #EAE1D1;font-size:.92rem}
 .meta-list li:last-child{border-bottom:0}
 .meta-list strong{display:block;font-size:.78rem;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}
+.meta-list code,.meta-list a{overflow-wrap:anywhere}
 .scene-card{padding:24px;border-radius:var(--radius);border:1px solid var(--line);background:#FFFDF8;margin-bottom:16px}
 .scene-num{font-size:.78rem;font-weight:700;color:var(--forest);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
 .scene-text{font-family:var(--font-display);font-size:1.2rem;line-height:1.85;margin:0}

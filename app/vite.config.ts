@@ -26,13 +26,19 @@ export default defineConfig({
             },
             {
               name: 'catalog-tolstoy',
-              test: /stories\.canonical\.json$/,
+              test: /(?:^|[\\/])stories\.canonical\.json$/,
               priority: 20,
               includeDependenciesRecursively: false,
             },
             {
               name: 'catalog-world',
               test: /world-fables\.canonical\.json$/,
+              priority: 20,
+              includeDependenciesRecursively: false,
+            },
+            {
+              name: 'catalog-global',
+              test: /global-stories\.canonical\.json$/,
               priority: 20,
               includeDependenciesRecursively: false,
             },

@@ -11,6 +11,12 @@ const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
 const byId = new Map(manifest.items.map((item) => [item.storyId, item]));
 const registered = [];
 const skipped = [];
+const allowProvisionalDraft = process.argv.includes("--allow-provisional-draft");
+for (const commission of batch.items) {
+  if (commission.status === "blocked_pending_reviews" && !allowProvisionalDraft) {
+    throw new Error(`${commission.storyId} cover commission is blocked pending literary, cultural, age, sensitivity, accessibility, and rights review. Do not register it without an explicit --allow-provisional-draft decision; that flag still creates only an uncleared draft.`);
+  }
+}
 
 for (const commission of batch.items) {
   const id = commission.storyId;

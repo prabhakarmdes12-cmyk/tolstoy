@@ -29,6 +29,9 @@ try {
   const experiences = readJson("content/experiences/pilots.json").items;
   const stories = readJson("content/canonical/stories.canonical.json").stories;
   const world = readJson("content/canonical/world-fables.canonical.json").stories;
+  const globalCandidates = readJson("content/canonical/global-stories.canonical.json").stories;
+  const zuniCandidate = globalCandidates.find((story) => story.id === "GLB-007");
+  assert.ok(zuniCandidate, "GLB-007 language-review candidate is missing");
 
   for (const experience of experiences) {
     const demo = demos.find((item) => item.storyId === experience.storyId);
@@ -53,7 +56,7 @@ try {
 
   const pilot = stories.find((item) => item.id === "TOL-027");
   assert.ok(pilot, "TOL-027 pilot is missing");
-  for (const story of [pilot, world[0]]) {
+  for (const story of [pilot, world[0], globalCandidates[0], zuniCandidate]) {
     assert.ok(story, "Smoke-test story is missing");
     const card = renderToStaticMarkup(h(MemoryRouter, null, h(StoryCard, { story })));
     assert.ok(card.includes("story-cover"), `${story.id} card has no artwork`);
@@ -74,6 +77,16 @@ try {
       assert.ok(page.includes("Replay sentence"), `${story.id} reader replay control missing`);
       assert.ok(page.includes("Sleep timer"), `${story.id} reader sleep timer missing`);
       assert.ok(page.includes("Keyboard shortcuts"), `${story.id} reader shortcuts missing`);
+    }
+    if (story.id.startsWith("GLB-")) {
+      assert.ok(page.includes("Sourcing candidate"), `${story.id} provisional status missing`);
+      assert.ok(page.includes("No numeric age range assessed"), `${story.id} invented age guidance`);
+      assert.ok(page.includes("Cultural review") && page.includes("Literary-quality review"), `${story.id} specialist review gates missing`);
+      assert.ok(page.includes("Preserved license terms") && page.includes("Exact digital source"), `${story.id} source/license links missing`);
+      assert.ok(page.includes("Placeholder cover"), `${story.id} placeholder is not honestly labeled`);
+    }
+    if (story.id === "GLB-007") {
+      assert.ok(page.includes("Zuni-language songs preserved without verified inline language markup"), "GLB-007 inline-language warning missing");
     }
     console.log(`RENDER OK ${story.id}: card and story route`);
   }

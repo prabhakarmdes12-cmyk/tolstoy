@@ -4,8 +4,9 @@ import { stories, stats, experiences, coverArtwork, hasExperienceClearance } fro
 export function About() {
   const current = stats();
   const tolstoyCollectionCount = stories.filter((story) => story.id.startsWith("TOL-")).length;
-  const sourcePackageCount = stories.filter((story) => !story.id.startsWith("WLD-")).length;
-  const worldCount = stories.filter((story) => story.id.startsWith("WLD-")).length;
+  const worldCount = stories.filter((story) => story.collection === "World Fables").length;
+  const globalCandidateCount = stories.filter((story) => story.collection === "World Story Pilot").length;
+  const sourcePackageCount = current.total - worldCount - globalCandidateCount;
   const clearedExperienceCount = experiences.filter(hasExperienceClearance).length;
   const draftExperienceCount = experiences.length - clearedExperienceCount;
   const coverCoverageComplete = coverArtwork.length === current.total;
@@ -16,11 +17,11 @@ export function About() {
       <div className="shell prose">
         <span className="eyebrow">About the project</span>
         <h1 className="story-title">A careful digital library</h1>
-        <p>Story Garden is a development preview for reading classic fables in Hindi and English. Source preservation, editorial review, rights clearance, and publication are separate steps.</p>
+        <p>Story Garden is a development preview for reading classic fables and provisional world-story candidates in Hindi and English. Source preservation, literary and cultural review, rights clearance, and publication are separate steps.</p>
 
         <h2>What is here</h2>
         <ul>
-          <li><strong>{current.total} story records:</strong> {sourcePackageCount} from the supplied package ({tolstoyCollectionCount} Hindi Tolstoy-collection records and Yuri Averenkov’s <strong>YAV-001</strong>), plus {worldCount} world-fable imports.</li>
+          <li><strong>{current.total} story records:</strong> {sourcePackageCount} from the supplied package ({tolstoyCollectionCount} Hindi Tolstoy-collection records and Yuri Averenkov’s <strong>YAV-001</strong>), {worldCount} world-fable imports, and {globalCandidateCount} provisional global-story sourcing candidates. The candidates are not finalized as a literary pilot and are not represented as native-language editions.</li>
           <li><strong>{current.demo} demo adaptations</strong> and {current.illustratedPrototypes} illustrated listening pilots. {draftExperienceCount} experiences remain uncleared drafts; {clearedExperienceCount} have recorded experience-clearance evidence.</li>
           <li><strong>{coverArtwork.length} generated cover drafts</strong> registered across {current.total} records, with source backups and separate review metadata. {coverCoverageComplete ? "Technical file coverage is complete" : `${uncoveredCoverCount} records still need registered artwork`}; human art, alt-text, and rights review remains pending.</li>
           <li><strong>{current.approved} approved, {current.rightsCleared} rights-cleared, and {current.published} published stories.</strong> Catalog and artwork counts are not publication metrics.</li>
@@ -33,11 +34,11 @@ export function About() {
         <h2>Source and rights</h2>
         <p>Preserved source material is stored as <code>sourceText</code>. Approved editorial text is separate and requires named human review. OCR can contain substitutions, missing words, and punctuation errors. Demo adaptations and imagined endings are new editorial drafts, not verified translations or original fable text.</p>
         <div className="notice notice-warn">
-          <p><strong>Rights review is still required.</strong> Historical or traditional authorship does not clear a particular translation, transcription, edition, illustration, or recording. The supplied Hindi edition, the English translation’s copyright notice, and each import’s wording and origin need provenance, license, and jurisdiction review. This is not legal advice; do not publicly deploy previews until the applicable gates are complete.</p>
+          <p><strong>Rights review is still required.</strong> Historical or traditional authorship does not clear a particular translation, transcription, edition, illustration, or recording. The supplied Hindi edition, the English translation’s copyright notice, and each import’s wording and origin need provenance, license, and jurisdiction review. Standard Ebooks license files are preserved for the global candidates, including their believed-US-public-domain and CC0-contributor statements; those statements are not named clearance for this project, every jurisdiction, or new media. This is not legal advice; do not publicly deploy previews until the applicable gates are complete.</p>
         </div>
 
         <h2>Children, access, and quality review</h2>
-        <p>Some tales depict cruelty, death, or despair. Numeric age ranges are suggestions until named editorial and sensitivity reviewers approve them. Keyboard focus, semantic labels, mobile layouts, transcripts, and reduced-motion styles are starting points—not a claim of accessibility conformance. Real-browser listening, pronunciation, visual quality, and recorded-narration review remain pending.</p>
+        <p>Some tales depict cruelty, death, or despair. Numeric age ranges are suggestions until named editorial and sensitivity reviewers approve them; the new global candidates have no numeric range until assessment. Their literary quality, cultural suitability, historical wording, religious material, and age appropriateness require named specialist and relevant community review. A catalog count or a “free stories” sourcing lead is not evidence of quality or clearance. Keyboard focus, semantic labels, mobile layouts, transcripts, and reduced-motion styles are starting points—not a claim of accessibility conformance. Real-browser listening, pronunciation, visual quality, and recorded-narration review remain pending.</p>
         <p><Link to="/stories">Browse the collection</Link> · <Link to="/stories?demo=1">Open the illustrated pilots</Link></p>
       </div>
     </section>

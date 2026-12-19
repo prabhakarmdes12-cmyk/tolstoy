@@ -10,15 +10,44 @@ function hasTextApproval(story) {
 }
 
 function hasSensitivityApproval(story) {
+  const ageRange = story?.ageRange;
+  const validAgeRange = Number.isInteger(ageRange?.min) && Number.isInteger(ageRange?.max) && ageRange.min > 0 && ageRange.max >= ageRange.min;
   return Boolean(
     story?.editorial?.ageGuidanceApproved === true &&
+    validAgeRange &&
     nonEmpty(story.editorial.sensitivityReviewedBy) &&
     nonEmpty(story.editorial.sensitivityReviewedAt)
   );
 }
 
+function hasLiteraryApproval(story) {
+  return Boolean(
+    nonEmpty(story?.editorial?.literaryReviewedBy) &&
+    nonEmpty(story.editorial.literaryReviewedAt)
+  );
+}
+
+function hasCulturalApproval(story) {
+  return Boolean(
+    nonEmpty(story?.editorial?.culturalReviewedBy) &&
+    nonEmpty(story.editorial.culturalReviewedAt)
+  );
+}
+
+function hasRequiredSpecialistReviews(story) {
+  return Boolean(
+    (story?.editorial?.literaryReviewRequired !== true || hasLiteraryApproval(story)) &&
+    (story?.editorial?.culturalReviewRequired !== true || hasCulturalApproval(story))
+  );
+}
+
 function hasEditorialApproval(story) {
-  return Boolean(story?.editorial?.publishReady === true && hasTextApproval(story) && hasSensitivityApproval(story));
+  return Boolean(
+    story?.editorial?.publishReady === true &&
+    hasTextApproval(story) &&
+    hasSensitivityApproval(story) &&
+    hasRequiredSpecialistReviews(story)
+  );
 }
 
 function hasRightsClearance(story) {
@@ -86,6 +115,9 @@ module.exports = {
   nonEmpty,
   hasTextApproval,
   hasSensitivityApproval,
+  hasLiteraryApproval,
+  hasCulturalApproval,
+  hasRequiredSpecialistReviews,
   hasEditorialApproval,
   hasRightsClearance,
   hasClearedAudio,

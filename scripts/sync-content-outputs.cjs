@@ -5,10 +5,10 @@ const root = path.resolve(__dirname, "..");
 const canonicalDir = path.join(root, "content/canonical");
 const appContentDir = path.join(root, "app/src/content");
 const individualDir = path.join(canonicalDir, "stories");
+const { CANONICAL_COLLECTIONS } = require("./canonical-collections.cjs");
 
 const copies = [
-  ["content/canonical/stories.canonical.json", "app/src/content/stories.canonical.json"],
-  ["content/canonical/world-fables.canonical.json", "app/src/content/world-fables.canonical.json"],
+  ...CANONICAL_COLLECTIONS.map(({ file }) => [`content/canonical/${file}`, `app/src/content/${file}`]),
   ["content/canonical/demo-retellings.canonical.json", "app/src/content/demo-retellings.canonical.json"],
   ["content/experiences/pilots.json", "app/src/content/experience-pilots.json"],
   ["content/experiences/covers.json", "app/src/content/experience-covers.json"],

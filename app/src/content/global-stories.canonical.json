@@ -1,0 +1,869 @@
+{
+  "schemaVersion": "2.0.0",
+  "generatedAt": "2026-12-19T16:48:50.897Z",
+  "project": "World Story Pilot — provisional sourcing candidates",
+  "sourceNote": "10 provisional multi-source digital-import candidates pinned to immutable source commits, with raw XHTML, license files, and SHA-256 hashes preserved. Titles are not editorially finalized and no ‘Tolstoy level’, cultural suitability, age appropriateness, accessibility, or rights clearance is claimed. Digital-edition language tags do not establish native-language representation or approved translation. Every record remains unapproved, rights-unverified, and unpublished.",
+  "count": 10,
+  "stories": [
+    {
+      "id": "GLB-001",
+      "title": {
+        "native": "The Lion and the Crane",
+        "display": "The Lion and the Crane"
+      },
+      "author": "Traditional Indian tale; collected by Joseph Jacobs",
+      "language": "en",
+      "languageNote": "English-language digital edition; not represented as a native-language edition of the featured tradition or an approved translation.",
+      "collection": "World Story Pilot",
+      "region": "South Asia",
+      "tradition": "Indian",
+      "source": {
+        "file": "content/sources/global/raw/joseph-jacobs_indian-fairy-tales__the-lion-and-the-crane.xhtml",
+        "origin": "https://github.com/standardebooks/joseph-jacobs_indian-fairy-tales/blob/8c10f7580ef7d94217afb98acde3212af56d406c/src/epub/text/the-lion-and-the-crane.xhtml",
+        "repository": "standardebooks/joseph-jacobs_indian-fairy-tales",
+        "commit": "8c10f7580ef7d94217afb98acde3212af56d406c",
+        "path": "src/epub/text/the-lion-and-the-crane.xhtml",
+        "sha256": "a2888b397a23ebf25f7a14ca3dc28380377088d332b4dd6fa54ecbb292e2751a",
+        "licenseFile": "content/sources/global/licenses/joseph-jacobs_indian-fairy-tales__LICENSE.md",
+        "licenseOrigin": "https://github.com/standardebooks/joseph-jacobs_indian-fairy-tales/blob/8c10f7580ef7d94217afb98acde3212af56d406c/LICENSE.md",
+        "licenseSha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "licenseNote": "Standard Ebooks states that the source text/artwork is believed to be in the United States public domain and dedicates contributors’ contributions under CC0 1.0. Other jurisdictions require separate review; this is not a clearance determination.",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "pdfPages": []
+      },
+      "theme": "Helping others and gratitude (suggested)",
+      "summary": null,
+      "ageRange": null,
+      "readingMinutesEstimate": 3,
+      "text": {
+        "sourceText": "The Bodhisatta was at one time born in the region of Himavanta as a white crane; now Brahmadatta was at that time reigning in Benares. Now it chanced that as a lion was eating meat a bone stuck in his throat. The throat became swollen, he could not take food, his suffering was terrible. The crane seeing him, as he was perched on a tree looking for food, asked, “What ails thee, friend?” He told him why. “I could free thee from that bone, friend, but dare not enter thy mouth for fear thou mightest eat me.” “Don’t be afraid, friend, I’ll not eat thee; only save my life.” “Very well,” says he, and caused him to lie down on his left side. But thinking to himself, “Who knows what this fellow will do,” he placed a small stick upright between his two jaws that he could not close his mouth, and inserting his head inside his mouth struck one end of the bone with his beak. Whereupon the bone dropped and fell out. As soon as he had caused the bone to fall, he got out of the lion’s mouth, striking the stick with his beak so that it fell out, and then settled on a branch. The lion gets well, and one day was eating a buffalo he had killed. The crane thinking “I will sound him,” settled on a branch just over him, and in conversation spoke this first verse:\n\n“A service have we done thee To the best of our ability, King of the Beasts! Your Majesty! What return shall we get from thee?”\n\nIn reply the Lion spoke the second verse:\n\n“As I feed on blood, And always hunt for prey, ’Tis much that thou art still alive Having once been between my teeth.”\n\nThen in reply the crane said the two other verses:\n\n“Ungrateful, doing no good, Not doing as he would be done by, In him there is no gratitude, To serve him is useless.\n\n“His friendship is not won By the clearest good deed. Better softly withdraw from him, Neither envying nor abusing.”\n\nAnd having thus spoken the crane flew away.\n\nAnd when the great Teacher, Gautama the Buddha, told this tale, he used to add: “Now at that time the lion was Devadatta the Traitor, but the white crane was I myself.”",
+        "sourceType": "digital_import",
+        "status": "imported_text_unreviewed",
+        "approvedText": null
+      },
+      "media": {
+        "audio": {
+          "status": "not_available",
+          "note": "No recorded narration provided; browser speech synthesis is an unreviewed prototype aid, not cleared narration."
+        },
+        "illustrations": {
+          "status": "not_available",
+          "note": "No original or cleared illustrations provided; any catalog placeholder is not story-specific art."
+        }
+      },
+      "rights": {
+        "status": "source_license_preserved_rights_unverified",
+        "publishCleared": false,
+        "note": "The preserved Standard Ebooks license records believed US public-domain source material and a CC0 contributor dedication. It is not named legal clearance for this project, every jurisdiction, or any new translation, artwork, or narration. Asset- and jurisdiction-specific review remains required.",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "jurisdiction": null,
+        "clearanceBasis": null
+      },
+      "editorial": {
+        "status": "sourcing_candidate_needs_literary_cultural_age_and_sensitivity_review",
+        "publishReady": false,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "sensitivityReviewedBy": null,
+        "sensitivityReviewedAt": null,
+        "ageGuidanceApproved": false,
+        "literaryReviewRequired": true,
+        "literaryReviewedBy": null,
+        "literaryReviewedAt": null,
+        "culturalReviewRequired": true,
+        "culturalReviewedBy": null,
+        "culturalReviewedAt": null,
+        "reviewNote": "Provisional only; animal peril, blood/prey imagery, gratitude, and Buddhist attribution require editorial age, sensitivity, and cultural review. This is not approved age guidance.",
+        "reviewFlags": [
+          "literary_quality_pending",
+          "cultural_review_pending",
+          "age_review_pending",
+          "sensitivity_review_pending",
+          "rights_review_pending",
+          "accessibility_review_pending"
+        ]
+      },
+      "interactive": {
+        "status": "not_started",
+        "template": null
+      },
+      "availability": "catalog_only"
+    },
+    {
+      "id": "GLB-002",
+      "title": {
+        "native": "The Broken Pot",
+        "display": "The Broken Pot"
+      },
+      "author": "Traditional Indian tale; collected by Joseph Jacobs",
+      "language": "en",
+      "languageNote": "English-language digital edition; not represented as a native-language edition of the featured tradition or an approved translation.",
+      "collection": "World Story Pilot",
+      "region": "South Asia",
+      "tradition": "Indian",
+      "source": {
+        "file": "content/sources/global/raw/joseph-jacobs_indian-fairy-tales__the-broken-pot.xhtml",
+        "origin": "https://github.com/standardebooks/joseph-jacobs_indian-fairy-tales/blob/8c10f7580ef7d94217afb98acde3212af56d406c/src/epub/text/the-broken-pot.xhtml",
+        "repository": "standardebooks/joseph-jacobs_indian-fairy-tales",
+        "commit": "8c10f7580ef7d94217afb98acde3212af56d406c",
+        "path": "src/epub/text/the-broken-pot.xhtml",
+        "sha256": "fbb2747110700b78835d0aaf6c202cc433e92ca6f94c0572ef4942678c4d6f43",
+        "licenseFile": "content/sources/global/licenses/joseph-jacobs_indian-fairy-tales__LICENSE.md",
+        "licenseOrigin": "https://github.com/standardebooks/joseph-jacobs_indian-fairy-tales/blob/8c10f7580ef7d94217afb98acde3212af56d406c/LICENSE.md",
+        "licenseSha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "licenseNote": "Standard Ebooks states that the source text/artwork is believed to be in the United States public domain and dedicates contributors’ contributions under CC0 1.0. Other jurisdictions require separate review; this is not a clearance determination.",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "pdfPages": []
+      },
+      "theme": "Miserliness and imagination (suggested)",
+      "summary": null,
+      "ageRange": null,
+      "readingMinutesEstimate": 3,
+      "text": {
+        "sourceText": "There lived in a certain place a Brahman, whose name was Svabhavakripana, which means “a born miser.” He had collected a quantity of rice by begging, and after having dined off it, he filled a pot with what was left over. He hung the pot on a peg on the wall, placed his couch beneath, and looking intently at it all the night, he thought, “Ah, that pot is indeed brimful of rice. Now, if there should be a famine, I should certainly make a hundred rupees by it. With this I shall buy a couple of goats. They will have young ones every six months, and thus I shall have a whole herd of goats. Then, with the goats, I shall buy cows. As soon as they have calved, I shall sell the calves. Then, with the calves, I shall buy buffaloes; with the buffaloes, mares. When the mares have foaled, I shall have plenty of horses; and when I sell them, plenty of gold. With that gold I shall get a house with four wings. And then a Brahman will come to my house, and will give me his beautiful daughter, with a large dowry. She will have a son, and I shall call him Somasarman.\n\n“When he is old enough to be danced on his father’s knee, I shall sit with a book at the back of the stable, and while I am reading, the boy will see me, jump from his mother’s lap, and run towards me to be danced on my knee. He will come too near the horse’s hoof, and, full of anger, I shall call to my wife, ‘Take the baby; take him!’ But she, distracted by some domestic work, does not hear me. Then I get up, and give her such a kick with my foot.” While he thought this, he gave a kick with his foot, and broke the pot. All the rice fell over him, and made him quite white. Therefore, I say, “He who makes foolish plans for the future will be white all over, like the father of Somasarman.”",
+        "sourceType": "digital_import",
+        "status": "imported_text_unreviewed",
+        "approvedText": null
+      },
+      "media": {
+        "audio": {
+          "status": "not_available",
+          "note": "No recorded narration provided; browser speech synthesis is an unreviewed prototype aid, not cleared narration."
+        },
+        "illustrations": {
+          "status": "not_available",
+          "note": "No original or cleared illustrations provided; any catalog placeholder is not story-specific art."
+        }
+      },
+      "rights": {
+        "status": "source_license_preserved_rights_unverified",
+        "publishCleared": false,
+        "note": "The preserved Standard Ebooks license records believed US public-domain source material and a CC0 contributor dedication. It is not named legal clearance for this project, every jurisdiction, or any new translation, artwork, or narration. Asset- and jurisdiction-specific review remains required.",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "jurisdiction": null,
+        "clearanceBasis": null
+      },
+      "editorial": {
+        "status": "sourcing_candidate_needs_literary_cultural_age_and_sensitivity_review",
+        "publishReady": false,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "sensitivityReviewedBy": null,
+        "sensitivityReviewedAt": null,
+        "ageGuidanceApproved": false,
+        "literaryReviewRequired": true,
+        "literaryReviewedBy": null,
+        "literaryReviewedAt": null,
+        "culturalReviewRequired": true,
+        "culturalReviewedBy": null,
+        "culturalReviewedAt": null,
+        "reviewNote": "Provisional only; a domestic kick, dowry/marriage assumptions, religious/caste context, and miserliness require editorial age, sensitivity, and cultural review. This is not approved age guidance.",
+        "reviewFlags": [
+          "literary_quality_pending",
+          "cultural_review_pending",
+          "age_review_pending",
+          "sensitivity_review_pending",
+          "rights_review_pending",
+          "accessibility_review_pending"
+        ]
+      },
+      "interactive": {
+        "status": "not_started",
+        "template": null
+      },
+      "availability": "catalog_only"
+    },
+    {
+      "id": "GLB-003",
+      "title": {
+        "native": "The Bremen Town-Musicians",
+        "display": "The Bremen Town-Musicians"
+      },
+      "author": "Jacob and Wilhelm Grimm; translated by Margaret Hunt",
+      "language": "en",
+      "languageNote": "English-language digital edition; not represented as a native-language edition of the featured tradition or an approved translation.",
+      "collection": "World Story Pilot",
+      "region": "Europe",
+      "tradition": "German",
+      "source": {
+        "file": "content/sources/global/raw/jacob-grimm_wilhelm-grimm_household-tales_margaret-hunt__the-bremen-town-musicians.xhtml",
+        "origin": "https://github.com/standardebooks/jacob-grimm_wilhelm-grimm_household-tales_margaret-hunt/blob/82b612de35a3b8886d5cfb86cb4b11c115caa3bf/src/epub/text/the-bremen-town-musicians.xhtml",
+        "repository": "standardebooks/jacob-grimm_wilhelm-grimm_household-tales_margaret-hunt",
+        "commit": "82b612de35a3b8886d5cfb86cb4b11c115caa3bf",
+        "path": "src/epub/text/the-bremen-town-musicians.xhtml",
+        "sha256": "6c010705b89eddf99dd0fae923eec0270661ad0bf7957259165189b8b270d3c8",
+        "licenseFile": "content/sources/global/licenses/jacob-grimm_wilhelm-grimm_household-tales_margaret-hunt__LICENSE.md",
+        "licenseOrigin": "https://github.com/standardebooks/jacob-grimm_wilhelm-grimm_household-tales_margaret-hunt/blob/82b612de35a3b8886d5cfb86cb4b11c115caa3bf/LICENSE.md",
+        "licenseSha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "licenseNote": "Standard Ebooks states that the source text/artwork is believed to be in the United States public domain and dedicates contributors’ contributions under CC0 1.0. Other jurisdictions require separate review; this is not a clearance determination.",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "pdfPages": []
+      },
+      "theme": "Friendship and second chances (suggested)",
+      "summary": null,
+      "ageRange": null,
+      "readingMinutesEstimate": 11,
+      "text": {
+        "sourceText": "A certain man had a donkey, which had carried the corn-sacks to the mill indefatigably for many a long year; but his strength was going, and he was growing more and more unfit for work. Then his master began to consider how he might best save his keep; but the donkey, seeing that no good wind was blowing, ran away and set out on the road to Bremen. “There,” he thought, “I can surely be town-musician.” When he had walked some distance, he found a hound lying on the road, gasping like one who had run till he was tired. “What are you gasping so for, you big fellow?” asked the donkey.\n\n“Ah,” replied the hound, “as I am old, and daily grow weaker, and no longer can hunt, my master wanted to kill me, so I took to flight; but now how am I to earn my bread?”\n\n“I tell you what,” said the donkey, “I am going to Bremen, and shall be town-musician there; go with me and engage yourself also as a musician. I will play the lute, and you shall beat the kettledrum.”\n\nThe hound agreed, and on they went.\n\nBefore long they came to a cat, sitting on the path, with a face like three rainy days! “Now then, old shaver, what has gone askew with you?” asked the donkey.\n\n“Who can be merry when his neck is in danger?” answered the cat. “Because I am now getting old, and my teeth are worn to stumps, and I prefer to sit by the fire and spin, rather than hunt about after mice, my mistress wanted to drown me, so I ran away. But now good advice is scarce. Where am I to go?”\n\n“Go with us to Bremen. You understand night-music, you can be a town-musician.”\n\nThe cat thought well of it, and went with them. After this the three fugitives came to a farmyard, where the cock was sitting upon the gate, crowing with all his might. “Your crow goes through and through one,” said the donkey. “What is the matter?”\n\n“I have been foretelling fine weather, because it is the day on which Our Lady washes the Christ-child’s little shirts, and wants to dry them,” said the cock; “but guests are coming for Sunday, so the housewife has no pity, and has told the cook that she intends to eat me in the soup tomorrow, and this evening I am to have my head cut off. Now I am crowing at full pitch while I can.”\n\n“Ah, but red-comb,” said the donkey, “you had better come away with us. We are going to Bremen; you can find something better than death everywhere: you have a good voice, and if we make music together it must have some quality!”\n\nThe cock agreed to this plan, and all four went on together. They could not, however, reach the city of Bremen in one day, and in the evening they came to a forest where they meant to pass the night. The donkey and the hound laid themselves down under a large tree, the cat and the cock settled themselves in the branches; but the cock flew right to the top, where he was most safe. Before he went to sleep he looked round on all four sides, and thought he saw in the distance a little spark burning; so he called out to his companions that there must be a house not far off, for he saw a light. The donkey said, “If so, we had better get up and go on, for the shelter here is bad.” The hound thought that a few bones with some meat on would do him good too!\n\nSo they made their way to the place where the light was, and soon saw it shine brighter and grow larger, until they came to a well-lighted robber’s house. The donkey, as the biggest, went to the window and looked in.\n\n“What do you see, my grey-horse?” asked the cock.\n\n“What do I see?” answered the donkey; “a table covered with good things to eat and drink, and robbers sitting at it enjoying themselves.”\n\n“That would be the sort of thing for us,” said the cock.\n\n“Yes, yes; ah, how I wish we were there!” said the donkey.\n\nThen the animals took counsel together how they should manage to drive away the robbers, and at last they thought of a plan. The donkey was to place himself with his forefeet upon the window-ledge, the hound was to jump on the donkey’s back, the cat was to climb upon the dog, and lastly the cock was to fly up and perch upon the head of the cat.\n\nWhen this was done, at a given signal, they began to perform their music together: the donkey brayed, the hound barked, the cat mewed, and the cock crowed; then they burst through the window into the room, so that the glass clattered! At this horrible din, the robbers sprang up, thinking no otherwise than that a ghost had come in, and fled in a great fright out into the forest. The four companions now sat down at the table, well content with what was left, and ate as if they were going to fast for a month.\n\nAs soon as the four minstrels had done, they put out the light, and each sought for himself a sleeping-place according to his nature and to what suited him. The donkey laid himself down upon some straw in the yard, the hound behind the door, the cat upon the hearth near the warm ashes, and the cock perched himself upon a beam of the roof; and being tired from their long walk, they soon went to sleep.\n\nWhen it was past midnight, and the robbers saw from afar that the light was no longer burning in their house, and all appeared quiet, the captain said, “We ought not to have let ourselves be frightened out of our wits;” and ordered one of them to go and examine the house.\n\nThe messenger finding all still, went into the kitchen to light a candle, and, taking the glistening fiery eyes of the cat for live coals, he held a lucifer-match to them to light it. But the cat did not understand the joke, and flew in his face, spitting and scratching. He was dreadfully frightened, and ran to the backdoor, but the dog, who lay there sprang up and bit his leg; and as he ran across the yard by the straw-heap, the donkey gave him a smart kick with its hind foot. The cock, too, who had been awakened by the noise, and had become lively, cried down from the beam, “Cock-a-doodle-doo!”\n\nThen the robber ran back as fast as he could to his captain, and said, “Ah, there is a horrible witch sitting in the house, who spat on me and scratched my face with her long claws; and by the door stands a man with a knife, who stabbed me in the leg; and in the yard there lies a black monster, who beat me with a wooden club; and above, upon the roof, sits the judge, who called out, ‘Bring the rogue here to me!’ so I got away as well as I could.”\n\nAfter this the robbers did not trust themselves in the house again; but it suited the four musicians of Bremen so well that they did not care to leave it any more. And the mouth of him who last told this story is still warm.",
+        "sourceType": "digital_import",
+        "status": "imported_text_unreviewed",
+        "approvedText": null
+      },
+      "media": {
+        "audio": {
+          "status": "not_available",
+          "note": "No recorded narration provided; browser speech synthesis is an unreviewed prototype aid, not cleared narration."
+        },
+        "illustrations": {
+          "status": "not_available",
+          "note": "No original or cleared illustrations provided; any catalog placeholder is not story-specific art."
+        }
+      },
+      "rights": {
+        "status": "source_license_preserved_rights_unverified",
+        "publishCleared": false,
+        "note": "The preserved Standard Ebooks license records believed US public-domain source material and a CC0 contributor dedication. It is not named legal clearance for this project, every jurisdiction, or any new translation, artwork, or narration. Asset- and jurisdiction-specific review remains required.",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "jurisdiction": null,
+        "clearanceBasis": null
+      },
+      "editorial": {
+        "status": "sourcing_candidate_needs_literary_cultural_age_and_sensitivity_review",
+        "publishReady": false,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "sensitivityReviewedBy": null,
+        "sensitivityReviewedAt": null,
+        "ageGuidanceApproved": false,
+        "literaryReviewRequired": true,
+        "literaryReviewedBy": null,
+        "literaryReviewedAt": null,
+        "culturalReviewRequired": true,
+        "culturalReviewedBy": null,
+        "culturalReviewedAt": null,
+        "reviewNote": "Provisional only; animal abandonment, threats of killing/drowning/beheading/eating, and scratching/biting/kicking require editorial age and sensitivity review. This is not approved age guidance.",
+        "reviewFlags": [
+          "literary_quality_pending",
+          "cultural_review_pending",
+          "age_review_pending",
+          "sensitivity_review_pending",
+          "rights_review_pending",
+          "accessibility_review_pending"
+        ]
+      },
+      "interactive": {
+        "status": "not_started",
+        "template": null
+      },
+      "availability": "catalog_only"
+    },
+    {
+      "id": "GLB-004",
+      "title": {
+        "native": "The Enchanted Cave of Cesh Corran",
+        "display": "The Enchanted Cave of Cesh Corran"
+      },
+      "author": "James Stephens",
+      "language": "en",
+      "languageNote": "English-language digital edition; not represented as a native-language edition of the featured tradition or an approved translation.",
+      "collection": "World Story Pilot",
+      "region": "Europe",
+      "tradition": "Irish",
+      "source": {
+        "file": "content/sources/global/raw/james-stephens_irish-fairy-tales__the-enchanted-cave-of-cesh-corran.xhtml",
+        "origin": "https://github.com/standardebooks/james-stephens_irish-fairy-tales/blob/17370b722651d590cc8efcd205601de3a4f749ff/src/epub/text/the-enchanted-cave-of-cesh-corran.xhtml",
+        "repository": "standardebooks/james-stephens_irish-fairy-tales",
+        "commit": "17370b722651d590cc8efcd205601de3a4f749ff",
+        "path": "src/epub/text/the-enchanted-cave-of-cesh-corran.xhtml",
+        "sha256": "ff21ef672c62a16e859d53c33ac2ac2fafb764c29d4098a21e574a7e7e8b81b8",
+        "licenseFile": "content/sources/global/licenses/james-stephens_irish-fairy-tales__LICENSE.md",
+        "licenseOrigin": "https://github.com/standardebooks/james-stephens_irish-fairy-tales/blob/17370b722651d590cc8efcd205601de3a4f749ff/LICENSE.md",
+        "licenseSha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "licenseNote": "Standard Ebooks states that the source text/artwork is believed to be in the United States public domain and dedicates contributors’ contributions under CC0 1.0. Other jurisdictions require separate review; this is not a clearance determination.",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "pdfPages": []
+      },
+      "theme": "Courage and consequence (suggested)",
+      "summary": null,
+      "ageRange": null,
+      "readingMinutesEstimate": 30,
+      "text": {
+        "sourceText": "Fionn mac Uail was the most prudent chief of an army in the world, but he was not always prudent on his own account. Discipline sometimes irked him, and he would then take any opportunity that presented for an adventure; for he was not only a soldier, he was a poet also, that is, a man of science, and whatever was strange or unusual had an irresistible attraction for him.\n\nSuch a soldier was he that, single-handed, he could take the Fianna out of any hole they got into, but such an inveterate poet was he that all the Fianna together could scarcely retrieve him from the abysses into which he tumbled. It took him to keep the Fianna safe, but it took all the Fianna to keep their captain out of danger. They did not complain of this, for they loved every hair of Fionn’s head more than they loved their wives and children, and that was reasonable for there was never in the world a person more worthy of love than Fionn was.\n\nGoll mac Morna did not admit so much in words, but he admitted it in all his actions, for although he never lost an opportunity of killing a member of Fionn’s family (there was deadly feud between clann-Baiscne and clann-Morna), yet a call from Fionn brought Goll raging to his assistance like a lion that rages tenderly by his mate. Not even a call was necessary, for Goll felt in his heart when Fionn was threatened, and he would leave Fionn’s own brother only half-killed to fly where his arm was wanted. He was never thanked, of course, for although Fionn loved Goll he did not like him, and that was how Goll felt towards Fionn.\n\nFionn, with Conán the Swearer and the dogs Bran and Sceólan, was sitting on the hunting-mound at the top of Cesh Corran. Below and around on every side the Fianna were beating the coverts in Legney and Brefny, ranging the fastnesses of Glen Dallan, creeping in the nut and beech forests of Carbury, spying among the woods of Kyle Conor, and ranging the wide plain of Moy Conal.\n\nThe great captain was happy: his eyes were resting on the sights he liked best⁠—the sunlight of a clear day, the waving trees, the pure sky, and the lovely movement of the earth; and his ears were filled with delectable sounds⁠—the baying of eager dogs, the clear calling of young men, the shrill whistling that came from every side, and each sound of which told a definite thing about the hunt. There was also the plunge and scurry of the deer, the yapping of badgers, and the whirr of birds driven into reluctant flight.\n\nNow the king of the Shí of Cesh Corran, Conaran, son of Imidel, was also watching the hunt, but Fionn did not see him, for we cannot see the people of Faery until we enter their realm, and Fionn was not thinking of Faery at that moment. Conaran did not like Fionn, and, seeing that the great champion was alone, save for Conán and the two hounds Bran and Sceólan, he thought the time had come to get Fionn into his power. We do not know what Fionn had done to Conaran, but it must have been bad enough, for the king of the Shí of Cesh Cotran was filled with joy at the sight of Fionn thus close to him, thus unprotected, thus unsuspicious.\n\nThis Conaran had four daughters. He was fond of them and proud of them, but if one were to search the Shís of Ireland or the land of Ireland, the equal of these four would not be found for ugliness and bad humour and twisted temperaments.\n\nTheir hair was black as ink and tough as wire: it stuck up and poked out and hung down about their heads in bushes and spikes and tangles. Their eyes were bleary and red. Their mouths were black and twisted, and in each of these mouths there was a hedge of curved yellow fangs. They had long scraggy necks that could turn all the way round like the neck of a hen. Their arms were long and skinny and muscular, and at the end of each finger they had a spiked nail that was as hard as horn and as sharp as a briar. Their bodies were covered with a bristle of hair and fur and fluff, so that they looked like dogs in some parts and like cats in others, and in other parts again they looked like chickens. They had moustaches poking under their noses and woolly wads growing out of their ears, so that when you looked at them the first time you never wanted to look at them again, and if you had to look at them a second time you were likely to die of the sight.\n\nThey were called Caevóg, Cuillen, and Iaran. The fourth daughter, Iarnach, was not present at that moment, so nothing need be said of her yet.\n\nConaran called these three to him.\n\n“Fionn is alone,” said he. “Fionn is alone, my treasures.”\n\n“Ah!” said Caevóg, and her jaw crunched upwards and stuck outwards, as was usual with her when she was satisfied.\n\n“When the chance comes take it,” Conaran continued, and he smiled a black, beetle-browed, unbenevolent smile.\n\n“It’s a good word,” quoth Cuillen, and she swung her jaw loose and made it waggle up and down, for that was the way she smiled.\n\n“And here is the chance,” her father added.\n\n“The chance is here,” Iaran echoed, with a smile that was very like her sister’s, only that it was worse, and the wen that grew on her nose joggled to and fro and did not get its balance again for a long time.\n\nThen they smiled a smile that was agreeable to their own eyes, but which would have been a deadly thing for anybody else to see.\n\n“But Fionn cannot see us,” Caevóg objected, and her brow set downwards and her chin set upwards and her mouth squeezed sidewards, so that her face looked like a badly disappointed nut.\n\n“And we are worth seeing,” Cuillen continued, and the disappointment that was set in her sister’s face got carved and twisted into hers, but it was worse in her case.\n\n“That is the truth,” said Iaran in a voice of lamentation, and her face took on a gnarl and a writhe and a solidity of ugly woe that beat the other two and made even her father marvel.\n\n“He cannot see us now,” Conaran replied, “but he will see us in a minute.”\n\n“Won’t Fionn be glad when he sees us!” said the three sisters.\n\nAnd then they joined hands and danced joyfully around their father, and they sang a song, the first line of which is:\n\n“Fionn thinks he is safe. But who knows when the sky will fall?”\n\nLots of the people in the Shí learned that song by heart, and they applied it to every kind of circumstance.\n\nBy his arts Conaran changed the sight of Fionn’s eyes, and he did the same for Conán.\n\nIn a few minutes Fionn stood up from his place on the mound. Everything was about him as before, and he did not know that he had gone into Faery. He walked for a minute up and down the hillock. Then, as by chance, he stepped down the sloping end of the mound and stood with his mouth open, staring. He cried out:\n\n“Come down here, Conán, my darling.”\n\nConán stepped down to him.\n\n“Am I dreaming?” Fionn demanded, and he stretched out his finger before him.\n\n“If you are dreaming,” said Conán, “I’m dreaming too. They weren’t here a minute ago,” he stammered.\n\nFionn looked up at the sky and found that it was still there. He stared to one side and saw the trees of Kyle Conor waving in the distance. He bent his ear to the wind and heard the shouting of hunters, the yapping of dogs, and the clear whistles, which told how the hunt was going.\n\n“Well!” said Fionn to himself.\n\n“By my hand!” quoth Conán to his own soul.\n\nAnd the two men stared into the hillside as though what they were looking at was too wonderful to be looked away from.\n\n“Who are they?” said Fionn.\n\n“What are they?” Conán gasped.\n\nAnd they stared again.\n\nFor there was a great hole like a doorway in the side of the mound, and in that doorway the daughters of Conaran sat spinning. They had three crooked sticks of holly set up before the cave, and they were reeling yarn off these. But it was enchantment they were weaving.\n\n“One could not call them handsome,” said Conán.\n\n“One could,” Fionn replied, “but it would not be true.”\n\n“I cannot see them properly,” Fionn complained. “They are hiding behind the holly.”\n\n“I would be contented if I could not see them at all,” his companion grumbled.\n\nBut the Chief insisted.\n\n“I want to make sure that it is whiskers they are wearing.”\n\n“Let them wear whiskers or not wear them,” Conán counselled. “But let us have nothing to do with them.”\n\n“One must not be frightened of anything,” Fionn stated.\n\n“I am not frightened,” Conán explained. “I only want to keep my good opinion of women, and if the three yonder are women, then I feel sure I shall begin to dislike females from this minute out.”\n\n“Come on, my love,” said Fionn, “for I must find out if these whiskers are true.”\n\nHe strode resolutely into the cave. He pushed the branches of holly aside and marched up to Conaran’s daughters, with Conán behind him.\n\nThe instant they passed the holly a strange weakness came over the heroes. Their fists seemed to grow heavy as lead, and went dingle-dangle at the ends of their arms; their legs became as light as straws and began to bend in and out; their necks became too delicate to hold anything up, so that their heads wibbled and wobbled from side to side.\n\n“What’s wrong at all?” said Conán, as he tumbled to the ground.\n\n“Everything is,” Fionn replied, and he tumbled beside him.\n\nThe three sisters then tied the heroes with every kind of loop and twist and knot that could be thought of.\n\n“Those are whiskers!” said Fionn.\n\n“Alas!” said Conán.\n\n“What a place you must hunt whiskers in!” he mumbled savagely. “Who wants whiskers?” he groaned.\n\nBut Fionn was thinking of other things.\n\n“If there was any way of warning the Fianna not to come here,” Fionn murmured.\n\n“There is no way, my darling,” said Caevóg, and she smiled a smile that would have killed Fionn, only that he shut his eyes in time.\n\nAfter a moment he murmured again:\n\n“Conán, my dear love, give the warning whistle so that the Fianna will keep out of this place.”\n\nA little whoof, like the sound that would be made by a baby and it asleep, came from Conán.\n\n“Fionn,” said he, “there isn’t a whistle in me. We are done for,” said he.\n\n“You are done for, indeed,” said Cuillen, and she smiled a hairy and twisty and fangy smile that almost finished Conán.\n\nBy that time some of the Fianna had returned to the mound to see why Bran and Sceólan were barking so outrageously. They saw the cave and went into it, but no sooner had they passed the holly branches than their strength went from them, and they were seized and bound by the vicious hags. Little by little all the members of the Fianna returned to the hill, and each of them was drawn into the cave, and each was bound by the sisters.\n\nOisín and Oscar and mac Lugac came, with the nobles of clann-Baiscne, and with those of clann-Corcoran and clann-Smól; they all came, and they were all bound.\n\nIt was a wonderful sight and a great deed this binding of the Fianna, and the three sisters laughed with a joy that was terrible to hear and was almost death to see. As the men were captured they were carried by the hags into dark mysterious holes and black perplexing labyrinths.\n\n“Here is another one,” cried Caevóg as she bundled a trussed champion along.\n\n“This one is fat,” said Cuillen, and she rolled a bulky Fenian along like a wheel.\n\n“Here,” said Iaran, “is a love of a man. One could eat this kind of man,” she murmured, and she licked a lip that had whiskers growing inside as well as out.\n\nAnd the corded champion whimpered in her arms, for he did not know but eating might indeed be his fate, and he would have preferred to be coffined anywhere in the world rather than to be coffined inside of that face.\n\nSo far for them.\n\nWithin the cave there was silence except for the voices of the hags and the scarcely audible moaning of the Fianna-Finn, but without there was a dreadful uproar, for as each man returned from the chase his dogs came with him, and although the men went into the cave the dogs did not.\n\nThey were too wise.\n\nThey stood outside, filled with savagery and terror, for they could scent their masters and their masters’ danger, and perhaps they could get from the cave smells till then unknown and full of alarm.\n\nFrom the troop of dogs there arose a baying and barking, a snarling and howling and growling, a yelping and squealing and bawling for which no words can be found. Now and again a dog nosed among a thousand smells and scented his master; the ruff of his neck stood up like a hog’s bristles and a netty ridge prickled along his spine. Then with red eyes, with bared fangs, with a hoarse, deep snort and growl he rushed at the cave, and then he halted and sneaked back again with all his ruffles smoothed, his tail between his legs, his eyes screwed sideways in miserable apology and alarm, and a long thin whine of woe dribbling out of his nose.\n\nThe three sisters took their wide-channelled, hard-tempered swords in their hands, and prepared to slay the Fianna, but before doing so they gave one more look from the door of the cave to see if there might be a straggler of the Fianna who was escaping death by straggling, and they saw one coming towards them with Bran and Sceólan leaping beside him, while all the other dogs began to burst their throats with barks and split their noses with snorts and wag their tails off at sight of the tall, valiant, white-toothed champion, Goll mor mac Morna.\n\n“We will kill that one first,” said Caevóg.\n\n“There is only one of him,” said Cuillen.\n\n“And each of us three is the match for an hundred,” said Iaran.\n\nThe uncanny, misbehaved, and outrageous harridans advanced then to meet the son of Morna, and when he saw these three Goll whipped the sword from his thigh, swung his buckler round, and got to them in ten great leaps.\n\nSilence fell on the world during that conflict. The wind went down; the clouds stood still; the old hill itself held its breath; the warriors within ceased to be men and became each an ear; and the dogs sat in a vast circle round the combatants, with their heads all to one side, their noses poked forward, their mouths half open, and their tails forgotten. Now and again a dog whined in a whisper and snapped a little snap on the air, but except for that there was neither sound nor movement.\n\nIt was a long fight. It was a hard and a tricky fight, and Goll won it by bravery and strategy and great good luck; for with one shrewd slice of his blade he carved two of these mighty termagants into equal halves, so that there were noses and whiskers to his right hand and knees and toes to his left: and that stroke was known afterwards as one of the three great sword-strokes of Ireland. The third hag, however, had managed to get behind Goll, and she leaped on to his back with the bound of a panther, and hung there with the skilful, many-legged, tight-twisted clutching of a spider. But the great champion gave a twist of his hips and a swing of his shoulders that whirled her around him like a sack. He got her on the ground and tied her hands with the straps of a shield, and he was going to give her the last blow when she appealed to his honour and bravery.\n\n“I put my life under your protection,” said she. “And if you let me go free I will lift the enchantment from the Fianna-Finn and will give them all back to you again.”\n\n“I agree to that,” said Goll, and he untied her straps.\n\nThe harridan did as she had promised, and in a short time Fionn and Oisín and Oscar and Conán were released, and after that all the Fianna were released.\n\nAs each man came out of the cave he gave a jump and a shout; the courage of the world went into him and he felt that he could fight twenty. But while they were talking over the adventure and explaining how it had happened, a vast figure strode over the side of the hill and descended among them.\n\nIt was Conaran’s fourth daughter.\n\nIf the other three had been terrible to look on, this one was more terrible than the three together. She was clad in iron plate, and she had a wicked sword by her side and a knobby club in her hand She halted by the bodies of her sisters, and bitter tears streamed down into her beard.\n\n“Alas, my sweet ones,” said she, “I am too late.”\n\nAnd then she stared fiercely at Fionn.\n\n“I demand a combat,” she roared.\n\n“It is your right,” said Fionn.\n\nHe turned to his son.\n\n“Oisín, my heart, kill me this honourable hag.”\n\nBut for the only time in his life Oisín shrank from a combat.\n\n“I cannot do it,” he said, “I feel too weak.”\n\nFionn was astounded.\n\n“Oscar,” he said, “will you kill me this great hag?”\n\nOscar stammered miserably. “I would not be able to,” he said.\n\nConán also refused, and so did Caelte mac Ronán and mac Lugac, for there was no man there but was terrified by the sight of that mighty and valiant harridan.\n\nFionn rose to his feet. “I will take this combat myself,” he said sternly.\n\nAnd he swung his buckler forward and stretched his right hand to the sword. But at that terrible sight Goll mor mac Morna blushed deeply and leaped from the ground.\n\n“No, no,” he cried; “no, my soul, Fionn, this would not be a proper combat for you. I take this fight.”\n\n“You have done your share, Goll,” said the captain.\n\n“I should finish the fight I began,” Goll continued, “for it was I who killed the two sisters of this valiant hag, and it is against me the feud lies.”\n\n“That will do for me,” said the horrible daughter of Conaran. “I will kill Goll mor mac Morna first, and after that I will kill Fionn, and after that I will kill every Fenian of the Fianna-Finn.”\n\n“You may begin, Goll,” said Fionn, “and I give you my blessing.”\n\nGoll then strode forward to the fight, and the hag moved against him with equal alacrity. In a moment the heavens rang to the clash of swords on bucklers. It was hard to withstand the terrific blows of that mighty female, for her sword played with the quickness of lightning and smote like the heavy crashing of a storm. But into that din and encirclement Goll pressed and ventured, steady as a rock in water, agile as a creature of the sea, and when one of the combatants retreated it was the hag that gave backwards. As her foot moved a great shout of joy rose from the Fianna. A snarl went over the huge face of the monster and she leaped forward again, but she met Goll’s point in the road; it went through her, and in another moment Goll took her head from its shoulders and swung it on high before Fionn.\n\nAs the Fianna turned homewards Fionn spoke to his great champion and enemy.\n\n“Goll,” he said, “I have a daughter.”\n\n“A lovely girl, a blossom of the dawn,” said Goll.\n\n“Would she please you as a wife?” the chief demanded.\n\n“She would please me,” said Goll.\n\n“She is your wife,” said Fionn.\n\nBut that did not prevent Goll from killing Fionn’s brother Cairell later on, nor did it prevent Fionn from killing Goll later on again, and the last did not prevent Goll from rescuing Fionn out of hell when the Fianna-Finn were sent there under the new God. Nor is there any reason to complain or to be astonished at these things, for it is a mutual world we llve in, a give-and-take world, and there is no great harm in it.",
+        "sourceType": "digital_import",
+        "status": "imported_text_unreviewed",
+        "approvedText": null
+      },
+      "media": {
+        "audio": {
+          "status": "not_available",
+          "note": "No recorded narration provided; browser speech synthesis is an unreviewed prototype aid, not cleared narration."
+        },
+        "illustrations": {
+          "status": "not_available",
+          "note": "No original or cleared illustrations provided; any catalog placeholder is not story-specific art."
+        }
+      },
+      "rights": {
+        "status": "source_license_preserved_rights_unverified",
+        "publishCleared": false,
+        "note": "The preserved Standard Ebooks license records believed US public-domain source material and a CC0 contributor dedication. It is not named legal clearance for this project, every jurisdiction, or any new translation, artwork, or narration. Asset- and jurisdiction-specific review remains required.",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "jurisdiction": null,
+        "clearanceBasis": null
+      },
+      "editorial": {
+        "status": "sourcing_candidate_needs_literary_cultural_age_and_sensitivity_review",
+        "publishReady": false,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "sensitivityReviewedBy": null,
+        "sensitivityReviewedAt": null,
+        "ageGuidanceApproved": false,
+        "literaryReviewRequired": true,
+        "literaryReviewedBy": null,
+        "literaryReviewedAt": null,
+        "culturalReviewRequired": true,
+        "culturalReviewedBy": null,
+        "culturalReviewedAt": null,
+        "reviewNote": "Provisional only; feuds, killing and decapitation, gendered caricature, historical wording, and length require literary, editorial age, sensitivity, and Irish cultural review. This is not approved age guidance.",
+        "reviewFlags": [
+          "literary_quality_pending",
+          "cultural_review_pending",
+          "age_review_pending",
+          "sensitivity_review_pending",
+          "rights_review_pending",
+          "accessibility_review_pending"
+        ]
+      },
+      "interactive": {
+        "status": "not_started",
+        "template": null
+      },
+      "availability": "catalog_only"
+    },
+    {
+      "id": "GLB-005",
+      "title": {
+        "native": "The Potter",
+        "display": "The Potter"
+      },
+      "author": "A. N. Afanasyev; translated by Leonard A. Magnus",
+      "language": "en",
+      "languageNote": "English-language digital edition; not represented as a native-language edition of the featured tradition or an approved translation.",
+      "collection": "World Story Pilot",
+      "region": "Europe",
+      "tradition": "Russian",
+      "source": {
+        "file": "content/sources/global/raw/a-n-afanasyev_russian-folktales_leonard-a-magnus__the-potter.xhtml",
+        "origin": "https://github.com/standardebooks/a-n-afanasyev_russian-folktales_leonard-a-magnus/blob/de36d637195f7facb622cbff54410c7064b09a01/src/epub/text/the-potter.xhtml",
+        "repository": "standardebooks/a-n-afanasyev_russian-folktales_leonard-a-magnus",
+        "commit": "de36d637195f7facb622cbff54410c7064b09a01",
+        "path": "src/epub/text/the-potter.xhtml",
+        "sha256": "492dd5d034af2fe4d94e426aa3a8e052d187510c6ea75b1f2051fe8d982ef15b",
+        "licenseFile": "content/sources/global/licenses/a-n-afanasyev_russian-folktales_leonard-a-magnus__LICENSE.md",
+        "licenseOrigin": "https://github.com/standardebooks/a-n-afanasyev_russian-folktales_leonard-a-magnus/blob/de36d637195f7facb622cbff54410c7064b09a01/LICENSE.md",
+        "licenseSha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "licenseNote": "Standard Ebooks states that the source text/artwork is believed to be in the United States public domain and dedicates contributors’ contributions under CC0 1.0. Other jurisdictions require separate review; this is not a clearance determination.",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "pdfPages": []
+      },
+      "theme": "Trickery and social hierarchy (suggested)",
+      "summary": null,
+      "ageRange": null,
+      "readingMinutesEstimate": 7,
+      "text": {
+        "sourceText": "Once a potter was journeying on his road with his goods and dozed off. The Tsar Iván Vasílyevich came driving by in his carriage and said, “Peace be to you!”\n\nThe potter looked up and said, “I thank you very much and wish you the same.”\n\n“Have you been asleep?”\n\n“Yes, my lord. Do not fear a man who sings songs; but fear a man who slumbers!”\n\n“You are a bold fellow, potter: I have seen very few such, and I like them. Coachman, slower! Potter, tell me, have you been long at your trade?”\n\n“Ever since my youth, and I am now middle-aged.”\n\n“Can you keep your children with it?”\n\n“Yes, I do not sow, nor plough, nor mow, nor reap, and no frosts can do me any harm.”\n\n“Right, potter; but there are still misfortunes left in the world.”\n\n“Yes, I know three of them.”\n\n“What are the three?”\n\n“The first is an evil neighbour, the second an evil wife, and the third a weak understanding.”\n\n“Yet now, tell me which is the worst of these evils?”\n\n“The evil neighbour can be escaped; so can the evil wife if one has children enough, but the weak intellect can never be got rid of.”\n\n“Yes, that is true, potter; you are a sensible fellow. Listen! You suit me and I suit you. When there are geese flying over Russia, will you pluck a feather out of them or let them fly by in peace?”\n\n“If it suit me, I should let them fly by as they should; otherwise I should pluck them bald.”\n\n“Potter, hold in your horse a little while I look at your stock.”\n\nThe potter stopped and displayed his goods.\n\n“Can you make any such for me?”\n\n“How many?”\n\n“Ten cartloads.”\n\n“How long will you require?”\n\n“One month.”\n\n“In a fortnight I can bring them into the town. I suit you and you suit me.”\n\n“Thank you, potter.”\n\n“Will you be in the city when I bring the goods?”\n\n“Yes, I shall be there as the merchant’s guest.”\n\nSo the Tsar drove into the city and ordered that at all his feasts the plates should be neither of silver nor of pewter, nor of copper nor of wood, but only of clay. The potter carried out the Tsar’s orders and brought his goods into the city. A boyár rode up to the potter and said to him: “God be with you, potter.”\n\n“Thank you, your honour.”\n\n“Sell me all your goods.”\n\n“I cannot; they are already sold.”\n\n“What does that matter? Take my money for it; you will be doing no wrong, as long as you have received no orders for the work. What do you want?”\n\n“I want every plate filled with money.”\n\n“Listen, potter⁠—that is too much.”\n\n“Very well, then: one filled with money and two empty. Do you agree?”\n\nSo they agreed at that: “You suit me and I suit you.”\n\nThey filled up the plates and again emptied them, and they went on filling plates until there was not any money left: but there were ever so many plates over. The boyár saw he was getting the worst of the bargain and sent for more money from the house. So they piled the plates higher still, but all the money vanished, and still all the goods had not been used up.\n\n“What is to be done, potter? Why are you so greedy?”\n\n“There is nothing to be done.”\n\n“I have a very high esteem for you, potter, but do you know what?”\n\n“Do you carry me in to the courtyard, and I will give you the goods and the money back as well.”\n\nSo the boyár hesitated: he was very sorry to lose his money and for himself, but he could not help himself, and so they agreed. They unharnessed the horse, and the peasant sat in the carriage and the boyár walked on. The potter sang a song, and the boyár drew it along, drew it along. “How far must I take you in front of that courtyard?”\n\nThe potter went on singing joyously and said, “In front of the house, at the very top of the carriage.”\n\nWhen he reached the palace he stood up erect and sang, joyously.\n\nThe Tsar heard him singing and ran to the flight of steps, and recognised the potter. “Ha! welcome, potter!”\n\n“Thank you, your honour.”\n\n“What are you travelling with?”\n\n“With folly.”\n\n“Now, you fine potter, you have known how to sell your goods; boyár, take off your gay costume and your boots; and you, potter, take off your kaftán and your bast shoes. Put the peasant’s smock on, boyár, and you, potter, put on the boyár’s robes. You have sold your goods very finely, potter; you have done very little, and you have won much. But as for you, boyár, you were not able to keep your rank. Now, potter, were there any geese flying over Russia? Did you pluck a feather out of them, or did you leave them in peace?”\n\n“No, I plucked them bald.”",
+        "sourceType": "digital_import",
+        "status": "imported_text_unreviewed",
+        "approvedText": null
+      },
+      "media": {
+        "audio": {
+          "status": "not_available",
+          "note": "No recorded narration provided; browser speech synthesis is an unreviewed prototype aid, not cleared narration."
+        },
+        "illustrations": {
+          "status": "not_available",
+          "note": "No original or cleared illustrations provided; any catalog placeholder is not story-specific art."
+        }
+      },
+      "rights": {
+        "status": "source_license_preserved_rights_unverified",
+        "publishCleared": false,
+        "note": "The preserved Standard Ebooks license records believed US public-domain source material and a CC0 contributor dedication. It is not named legal clearance for this project, every jurisdiction, or any new translation, artwork, or narration. Asset- and jurisdiction-specific review remains required.",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "jurisdiction": null,
+        "clearanceBasis": null
+      },
+      "editorial": {
+        "status": "sourcing_candidate_needs_literary_cultural_age_and_sensitivity_review",
+        "publishReady": false,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "sensitivityReviewedBy": null,
+        "sensitivityReviewedAt": null,
+        "ageGuidanceApproved": false,
+        "literaryReviewRequired": true,
+        "literaryReviewedBy": null,
+        "literaryReviewedAt": null,
+        "culturalReviewRequired": true,
+        "culturalReviewedBy": null,
+        "culturalReviewedAt": null,
+        "reviewNote": "Provisional only; misogynistic “evil wife” wording, greed, class humiliation, and social hierarchy require literary, editorial age, sensitivity, and Russian cultural review. This is not approved age guidance.",
+        "reviewFlags": [
+          "literary_quality_pending",
+          "cultural_review_pending",
+          "age_review_pending",
+          "sensitivity_review_pending",
+          "rights_review_pending",
+          "accessibility_review_pending"
+        ]
+      },
+      "interactive": {
+        "status": "not_started",
+        "template": null
+      },
+      "availability": "catalog_only"
+    },
+    {
+      "id": "GLB-006",
+      "title": {
+        "native": "The Art of Netting Learned by Kāhukura from the Fairies",
+        "display": "The Art of Netting Learned by Kāhukura from the Fairies"
+      },
+      "author": "Traditional Polynesian account; collected by George Grey",
+      "language": "en",
+      "languageNote": "English-language digital edition; not represented as a native-language edition of the featured tradition or an approved translation.",
+      "collection": "World Story Pilot",
+      "region": "Polynesia / Aotearoa New Zealand",
+      "tradition": "Māori / Polynesian",
+      "source": {
+        "file": "content/sources/global/raw/george-grey_polynesian-mythology__chapter-19.xhtml",
+        "origin": "https://github.com/standardebooks/george-grey_polynesian-mythology/blob/14b2f52dbb2b3e6e33977fe46dbe39e145604c7d/src/epub/text/chapter-19.xhtml",
+        "repository": "standardebooks/george-grey_polynesian-mythology",
+        "commit": "14b2f52dbb2b3e6e33977fe46dbe39e145604c7d",
+        "path": "src/epub/text/chapter-19.xhtml",
+        "sha256": "49a4a5ee9fe4282ec66b3e6d4601c8ced26050612540de8a1f706d5d51a6550f",
+        "licenseFile": "content/sources/global/licenses/george-grey_polynesian-mythology__LICENSE.md",
+        "licenseOrigin": "https://github.com/standardebooks/george-grey_polynesian-mythology/blob/14b2f52dbb2b3e6e33977fe46dbe39e145604c7d/LICENSE.md",
+        "licenseSha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "licenseNote": "Standard Ebooks states that the source text/artwork is believed to be in the United States public domain and dedicates contributors’ contributions under CC0 1.0. Other jurisdictions require separate review; this is not a clearance determination.",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "pdfPages": []
+      },
+      "theme": "Learning and shared knowledge (suggested)",
+      "summary": null,
+      "ageRange": null,
+      "readingMinutesEstimate": 8,
+      "text": {
+        "sourceText": "Once upon a time, a man of the name of Kāhukura wished to pay a visit to Rangiaowhia, a place lying far to the northward, near the country of the tribe called Te Rarawa. Whilst he lived at his own village, he was continually haunted by a desire to visit that place. At length he started on his journey, and reached Rangiaowhia, and as he was on his road, he passed a place where some people had been cleaning mackerel, and he saw the inside of the fish lying all about the sand on the seashore: surprised at this, he looked about at the marks, and said to himself, “Oh, this must have been done by some of the people of the district.” But when he came to look a little more narrowly at the footmarks, he saw that the people who had been fishing had made them in the nighttime, not that morning, nor in the day; and he said to himself. “These are no mortals who have been fishing here⁠—spirits must have done this; had they been men, some of the reeds and grass which they sat on in their canoe would have been lying about.” He felt quite sure from several circumstances, that spirits or fairies had been there; and after observing everything well, he returned to the house where he was stopping. He, however, held fast in his heart what he had seen, as something very striking to tell all his friends in every direction, and as likely to be the means of gaining knowledge which might enable him to find out something new.\n\nSo that night he returned to the place where he had observed all these things, and just as he reached the spot, back had come the fairies too, to haul their net for mackerel; and some of them were shouting out, “The net here! the net here!” Then a canoe paddled off to fetch the other one in which the net was laid, and as they dropped the net into the water, they began to cry out, “Drop the net in the sea at Rangiaowhia, and haul it at Mamaku.” These words were sung out by the fairies, as an encouragement in their work, and from the joy of their hearts at their sport in fishing.\n\nAs the fairies were dragging the net to the shore Kāhukura managed to mix amongst them, and hauled away at the rope; he happened to be a very fair man, so that his skin was almost as white as that of these fairies, and from that cause he was not observed by them. As the net came close into the shore, the fairies began to cheer and shout, “Go out into the sea some of you, in front of the rocks, lest the nets should be entangled in Tawata-wauia-a-Teweteweuia,” for that was the name of a rugged rock standing out from the sandy shore; the main body of the fairies kept hauling at the net, and Kāhukura pulled away in the midst of them.\n\nWhen the first fish reached the shore, thrown up in the ripples driven before the net as they hauled it in, the fairies had not yet remarked Kāhukura, for he was almost as fair as they were. It was just at the very first peep of dawn that the fish were all landed, and the fairies ran hastily to pick them up from the sand, and to haul the net up on the beach. They did not act with their fish as men do, dividing them into separate loads for each, but every one took up what fish he liked, and ran a twig through their gills, and as they strung the fish, they continued calling out, “Make haste, run here, all of you, and finish the work before the sun rises.”\n\nKāhukura kept on stringing his fish with the rest of them. He had only a very short string, and, making a slipknot at the end of it, when he had covered the string with fish, he lifted them up, but had hardly raised them from the ground when the slipknot gave way from the weight of the fish, and off they fell; then some of the fairies ran good-naturedly to help him to string his fish again, and one of them tied the knot at the end of the string for him, but the fairy had hardly gone after knotting it, before Kāhukura had unfastened it, and again tied a slipknot at the end; then he began stringing his fish again, and when he had got a great many on, up he lifted them, and off they slipped as before. This trick he repeated several times, and delayed the fairies in their work by getting them to knot his string for him, and put his fish on it. At last full daylight broke, so that there was light enough to distinguish a man’s face, and the fairies saw that Kāhukura was a man; then they dispersed in confusion, leaving their fish and their net, and abandoning their canoes, which were nothing but stems of flax. In a moment the fairies started for their own abodes; in their hurry, as has just been said, they abandoned their net which was made of rushes; and off the good people fled as fast as they could go. Now was first discovered the stitch for netting a net, for they left theirs with Kāhukura, and it became a pattern for him. He thus taught his children to make nets, and by them the Māori race were made acquainted with that art, which they have now known from very remote times.",
+        "sourceType": "digital_import",
+        "status": "imported_text_unreviewed",
+        "approvedText": null
+      },
+      "media": {
+        "audio": {
+          "status": "not_available",
+          "note": "No recorded narration provided; browser speech synthesis is an unreviewed prototype aid, not cleared narration."
+        },
+        "illustrations": {
+          "status": "not_available",
+          "note": "No original or cleared illustrations provided; any catalog placeholder is not story-specific art."
+        }
+      },
+      "rights": {
+        "status": "source_license_preserved_rights_unverified",
+        "publishCleared": false,
+        "note": "The preserved Standard Ebooks license records believed US public-domain source material and a CC0 contributor dedication. It is not named legal clearance for this project, every jurisdiction, or any new translation, artwork, or narration. Asset- and jurisdiction-specific review remains required.",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "jurisdiction": null,
+        "clearanceBasis": null
+      },
+      "editorial": {
+        "status": "sourcing_candidate_needs_literary_cultural_age_and_sensitivity_review",
+        "publishReady": false,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "sensitivityReviewedBy": null,
+        "sensitivityReviewedAt": null,
+        "ageGuidanceApproved": false,
+        "literaryReviewRequired": true,
+        "literaryReviewedBy": null,
+        "literaryReviewedAt": null,
+        "culturalReviewRequired": true,
+        "culturalReviewedBy": null,
+        "culturalReviewedAt": null,
+        "reviewNote": "Provisional only; colonial-era “fairies”, spiritual representation, and a plot device based on skin color require Māori cultural, literary, editorial age, and sensitivity review. This is not approved age guidance.",
+        "reviewFlags": [
+          "literary_quality_pending",
+          "cultural_review_pending",
+          "age_review_pending",
+          "sensitivity_review_pending",
+          "rights_review_pending",
+          "accessibility_review_pending"
+        ]
+      },
+      "interactive": {
+        "status": "not_started",
+        "template": null
+      },
+      "availability": "catalog_only"
+    },
+    {
+      "id": "GLB-007",
+      "title": {
+        "native": "Jackrabbit and Cottontail",
+        "display": "Jackrabbit and Cottontail"
+      },
+      "author": "Traditional Zuni account; recorded and translated by Frank Hamilton Cushing",
+      "language": "en",
+      "languageNote": "English digital edition with Zuni-language songs preserved without verified inline language markup; pronunciation and translation are unreviewed. Not a native-language edition or approved translation.",
+      "collection": "World Story Pilot",
+      "region": "North America / Zuni",
+      "tradition": "Zuni",
+      "source": {
+        "file": "content/sources/global/raw/frank-hamilton-cushing_zuni-folktales__jackrabbit-and-cottontail.xhtml",
+        "origin": "https://github.com/standardebooks/frank-hamilton-cushing_zuni-folktales/blob/7d4b20d783fb4ebdba6a3f726eb3e02b959ae5cd/src/epub/text/jackrabbit-and-cottontail.xhtml",
+        "repository": "standardebooks/frank-hamilton-cushing_zuni-folktales",
+        "commit": "7d4b20d783fb4ebdba6a3f726eb3e02b959ae5cd",
+        "path": "src/epub/text/jackrabbit-and-cottontail.xhtml",
+        "sha256": "ebf9a659753330b757fdd75b71924f896ee2f678f2fb61d2a51f504d57d945fe",
+        "licenseFile": "content/sources/global/licenses/frank-hamilton-cushing_zuni-folktales__LICENSE.md",
+        "licenseOrigin": "https://github.com/standardebooks/frank-hamilton-cushing_zuni-folktales/blob/7d4b20d783fb4ebdba6a3f726eb3e02b959ae5cd/LICENSE.md",
+        "licenseSha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "licenseNote": "Standard Ebooks states that the source text/artwork is believed to be in the United States public domain and dedicates contributors’ contributions under CC0 1.0. Other jurisdictions require separate review; this is not a clearance determination.",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "pdfPages": []
+      },
+      "theme": "Neighborly differences (suggested)",
+      "summary": null,
+      "ageRange": null,
+      "readingMinutesEstimate": 1,
+      "text": {
+        "sourceText": "Anciently the Jackrabbit lived in a sage plain, and the Cottontail rabbit lived in a cliff hard by. They saw the clouds gather, so they went out to sing. The long-legged Jackrabbit sang for snow, thus:\n\n“U pi na wi sho, U pi na wi sho, U kuk uku u kuk!”\n\nBut the short-legged Cottontail sang for rain, like this:\n\n“Hatchi ethla ho na an saia.”\n\nThat’s what they sung⁠—one asking for snow, the other for rain; hence to this day the Pókʻia (Jackrabbit) runs when it snows, the Âʻkshiko (Cottontail) when it rains.\n\nThus shortens my story.",
+        "sourceType": "digital_import",
+        "status": "imported_text_unreviewed",
+        "approvedText": null
+      },
+      "media": {
+        "audio": {
+          "status": "not_available",
+          "note": "No recorded narration provided; browser speech synthesis is an unreviewed prototype aid, not cleared narration."
+        },
+        "illustrations": {
+          "status": "not_available",
+          "note": "No original or cleared illustrations provided; any catalog placeholder is not story-specific art."
+        }
+      },
+      "rights": {
+        "status": "source_license_preserved_rights_unverified",
+        "publishCleared": false,
+        "note": "The preserved Standard Ebooks license records believed US public-domain source material and a CC0 contributor dedication. It is not named legal clearance for this project, every jurisdiction, or any new translation, artwork, or narration. Asset- and jurisdiction-specific review remains required.",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "jurisdiction": null,
+        "clearanceBasis": null
+      },
+      "editorial": {
+        "status": "sourcing_candidate_needs_literary_cultural_age_and_sensitivity_review",
+        "publishReady": false,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "sensitivityReviewedBy": null,
+        "sensitivityReviewedAt": null,
+        "ageGuidanceApproved": false,
+        "literaryReviewRequired": true,
+        "literaryReviewedBy": null,
+        "literaryReviewedAt": null,
+        "culturalReviewRequired": true,
+        "culturalReviewedBy": null,
+        "culturalReviewedAt": null,
+        "reviewNote": "Provisional only; Zuni-language songs, cultural attribution, and the very short format require Zuni community/cultural and literary/age review. This is not approved age guidance.",
+        "reviewFlags": [
+          "literary_quality_pending",
+          "cultural_review_pending",
+          "age_review_pending",
+          "sensitivity_review_pending",
+          "rights_review_pending",
+          "accessibility_review_pending"
+        ]
+      },
+      "interactive": {
+        "status": "not_started",
+        "template": null
+      },
+      "availability": "catalog_only"
+    },
+    {
+      "id": "GLB-008",
+      "title": {
+        "native": "The Coyote and the Beetle",
+        "display": "The Coyote and the Beetle"
+      },
+      "author": "Traditional Zuni account; recorded and translated by Frank Hamilton Cushing",
+      "language": "en",
+      "languageNote": "English-language digital edition; not represented as a native-language edition of the featured tradition or an approved translation.",
+      "collection": "World Story Pilot",
+      "region": "North America / Zuni",
+      "tradition": "Zuni",
+      "source": {
+        "file": "content/sources/global/raw/frank-hamilton-cushing_zuni-folktales__the-coyote-and-the-beetle.xhtml",
+        "origin": "https://github.com/standardebooks/frank-hamilton-cushing_zuni-folktales/blob/7d4b20d783fb4ebdba6a3f726eb3e02b959ae5cd/src/epub/text/the-coyote-and-the-beetle.xhtml",
+        "repository": "standardebooks/frank-hamilton-cushing_zuni-folktales",
+        "commit": "7d4b20d783fb4ebdba6a3f726eb3e02b959ae5cd",
+        "path": "src/epub/text/the-coyote-and-the-beetle.xhtml",
+        "sha256": "4684b62f83741947a9d26391a107c7d1fd2769244776025c1f411bb758d6d0b5",
+        "licenseFile": "content/sources/global/licenses/frank-hamilton-cushing_zuni-folktales__LICENSE.md",
+        "licenseOrigin": "https://github.com/standardebooks/frank-hamilton-cushing_zuni-folktales/blob/7d4b20d783fb4ebdba6a3f726eb3e02b959ae5cd/LICENSE.md",
+        "licenseSha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "licenseNote": "Standard Ebooks states that the source text/artwork is believed to be in the United States public domain and dedicates contributors’ contributions under CC0 1.0. Other jurisdictions require separate review; this is not a clearance determination.",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "pdfPages": []
+      },
+      "theme": "Trickster behavior and consequences (suggested)",
+      "summary": null,
+      "ageRange": null,
+      "readingMinutesEstimate": 3,
+      "text": {
+        "sourceText": "In remote times, after our ancients were settled at Middle Ant Hill, a little thing occurred which will explain a great deal.\n\nMy children, you have doubtless seen Tip-beetles. They run around on smooth, hard patches of ground in spring time and early summer, kicking their heels into the air and thrusting their heads into any crack or hole they find.\n\nWell, in ancient times, on the pathway leading around to Fat Mountain, there was one of these Beetles running about in all directions in the sunshine, when a Coyote came trotting along. He pricked up his ears, lowered his nose, arched his neck, and stuck out his paw toward the Beetle. “Ha!” said he, “I shall bite you!”\n\nThe Beetle immediately stuck his head down close to the ground, and, lifting one of his antennae deprecatingly, exclaimed: “Hold on! Hold on, friend! Wait a bit, for the love of mercy! I hear something very strange down below here!”\n\n“Humph!” replied the Coyote. “What do you hear?”\n\n“Hush! hush!” cried the Beetle, with his head still to the ground. “Listen!”\n\nSo the Coyote drew back and listened most attentively. By-and-by the Beetle lifted himself with a long sigh of relief.\n\n“Okwe!” exclaimed the Coyote. “What was going on?”\n\n“The Good Soul save us!” exclaimed the Beetle, with a shake of his head. “I heard them saying down there that tomorrow they would chase away and thoroughly chastise everybody who defiled the public trails of this country, and they are making ready as fast as they can!”\n\n“Souls of my ancestors!” cried the Coyote. “I have been loitering along this trail this very morning, and have defiled it repeatedly. I’ll cut!” And away he ran as fast as he could go.\n\nThe Beetle, in pure exuberance of spirits, turned somersaults and stuck his head in the sand until it was quite turned.\n\nThus did the Beetle in the days of the ancients save himself from being bitten. Consequently the Tip-beetle has that strange habit of kicking his heels into the air and sticking his head in the sand.\n\nThus shortens my story.",
+        "sourceType": "digital_import",
+        "status": "imported_text_unreviewed",
+        "approvedText": null
+      },
+      "media": {
+        "audio": {
+          "status": "not_available",
+          "note": "No recorded narration provided; browser speech synthesis is an unreviewed prototype aid, not cleared narration."
+        },
+        "illustrations": {
+          "status": "not_available",
+          "note": "No original or cleared illustrations provided; any catalog placeholder is not story-specific art."
+        }
+      },
+      "rights": {
+        "status": "source_license_preserved_rights_unverified",
+        "publishCleared": false,
+        "note": "The preserved Standard Ebooks license records believed US public-domain source material and a CC0 contributor dedication. It is not named legal clearance for this project, every jurisdiction, or any new translation, artwork, or narration. Asset- and jurisdiction-specific review remains required.",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "jurisdiction": null,
+        "clearanceBasis": null
+      },
+      "editorial": {
+        "status": "sourcing_candidate_needs_literary_cultural_age_and_sensitivity_review",
+        "publishReady": false,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "sensitivityReviewedBy": null,
+        "sensitivityReviewedAt": null,
+        "ageGuidanceApproved": false,
+        "literaryReviewRequired": true,
+        "literaryReviewedBy": null,
+        "literaryReviewedAt": null,
+        "culturalReviewRequired": true,
+        "culturalReviewedBy": null,
+        "culturalReviewedAt": null,
+        "reviewNote": "Provisional only; Zuni attribution, religious exclamations, trickster deception, and threatening language require Zuni community/cultural, literary, age, and sensitivity review. This is not approved age guidance.",
+        "reviewFlags": [
+          "literary_quality_pending",
+          "cultural_review_pending",
+          "age_review_pending",
+          "sensitivity_review_pending",
+          "rights_review_pending",
+          "accessibility_review_pending"
+        ]
+      },
+      "interactive": {
+        "status": "not_started",
+        "template": null
+      },
+      "availability": "catalog_only"
+    },
+    {
+      "id": "GLB-009",
+      "title": {
+        "native": "Point Grey",
+        "display": "Point Grey"
+      },
+      "author": "E. Pauline Johnson",
+      "language": "en",
+      "languageNote": "English-language digital edition; not represented as a native-language edition of the featured tradition or an approved translation.",
+      "collection": "World Story Pilot",
+      "region": "North America / Vancouver",
+      "tradition": "Coast Salish / Vancouver-region",
+      "source": {
+        "file": "content/sources/global/raw/e-pauline-johnson_legends-of-vancouver__point-grey.xhtml",
+        "origin": "https://github.com/standardebooks/e-pauline-johnson_legends-of-vancouver/blob/a6413fc391bf36ac30858966c5e99cc87f262e2a/src/epub/text/point-grey.xhtml",
+        "repository": "standardebooks/e-pauline-johnson_legends-of-vancouver",
+        "commit": "a6413fc391bf36ac30858966c5e99cc87f262e2a",
+        "path": "src/epub/text/point-grey.xhtml",
+        "sha256": "dc134454efed3f42ac8e59788bc74b21130530fe9bf15ecc514549ae4b8f296b",
+        "licenseFile": "content/sources/global/licenses/e-pauline-johnson_legends-of-vancouver__LICENSE.md",
+        "licenseOrigin": "https://github.com/standardebooks/e-pauline-johnson_legends-of-vancouver/blob/a6413fc391bf36ac30858966c5e99cc87f262e2a/LICENSE.md",
+        "licenseSha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "licenseNote": "Standard Ebooks states that the source text/artwork is believed to be in the United States public domain and dedicates contributors’ contributions under CC0 1.0. Other jurisdictions require separate review; this is not a clearance determination.",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "pdfPages": []
+      },
+      "theme": "Place, memory, and belonging (suggested)",
+      "summary": null,
+      "ageRange": null,
+      "readingMinutesEstimate": 11,
+      "text": {
+        "sourceText": "“Have you ever sailed around Point Grey?” asked a young Squamish tillicum of mine who often comes to see me, to share a cup of tea and a taste of muck-a-muck that otherwise I should eat in solitude.\n\n“No,” I admitted, I had not had that pleasure, for I did not know the uncertain waters of English Bay sufficiently well to venture about its headlands in my frail canoe.\n\n“Some day, perhaps next summer, I’ll take you there in a sailboat, and show you the big rock at the southwest of the Point. It is a strange rock; we Indian people call it Homolsom.”\n\n“What an odd name!” I commented. “Is it a Squamish word?⁠—it does not sound to me like one.”\n\n“It is not altogether Squamish, but half Fraser River language. The Point was the dividing-line between the grounds and waters of the two tribes; so they agreed to make the name ‘Homolsom’ from the two languages.”\n\nI suggested more tea, and, as he sipped it, he told me the legend that few of the younger Indians know. That he believes the story himself is beyond question, for many times he admitted having tested the virtues of this rock, and it had never once failed him. All people that have to do with watercraft are superstitious about some things, and I freely acknowledge that times innumerable I have “whistled up” a wind when dead calm threatened, or stuck a jackknife in the mast, and afterwards watched with great contentment the idle sail fill, and the canoe pull out to a light breeze. So, perhaps, I am prejudiced in favour of this legend of Homolsom Rock, for it strikes a very responsive chord in that portion of my heart that has always throbbed for the sea.\n\n“You know,” began my young tillicum, “that only waters unspoiled by human hands can be of any benefit. One gains no strength by swimming in any waters heated or boiled by fires that men build. To grow strong and wise one must swim in the natural rivers, the mountain torrents, the sea, just as the Sagalie Tyee made them. Their virtues die when human beings try to improve them by heating or distilling, or placing even tea in them, and so⁠—what makes Homolsom Rock so full of ‘good medicine’ is that the waters that wash up about it are straight from the sea, made by the hand of the Great Tyee, and unspoiled by the hand of man.\n\n“It was not always there, that great rock, drawing its strength and its wonderful power from the seas, for it, too, was once a Great Tyee, who ruled a mighty tract of waters. He was god of all the waters that wash the coast, of the Gulf of Georgia, of Puget Sound, of the Straits of Juan de Fuca, of the waters that beat against even the west coast of Vancouver Island, and of all the channels that cut between the Charlotte Islands. He was Tyee of the West Wind, and his storms and tempests were so mighty that the Sagalie Tyee Himself could not control the havoc that he created. He warred upon all fishing craft, he demolished canoes, and sent men to graves in the sea. He uprooted forests and drove the surf on shore heavy with wreckage of despoiled trees and with beaten and bruised fish. He did all this to reveal his powers, for he was cruel and hard of heart, and he would laugh and defy the Sagalie Tyee, and, looking up to the sky, he would call, ‘See how powerful I am, how mighty, how strong; I am as great as you.’\n\n“It was at this time that the Sagalie Tyee in the persons of the Four Men came in the great canoe up over the rim of the Pacific, in that age thousands of years ago when they turned the evil into stone, and the kindly into trees.\n\n“ ‘Now,’ said the god of the West Wind, ‘I can show how great I am. I shall blow a tempest that these men may not land on my coast. They shall not ride my seas and sounds and channels in safety. I shall wreck them and send their bodies into the great deeps, and I shall be Sagalie Tyee in their place and ruler of all the world.’ So the god of the West Wind blew forth his tempests. The waves arose mountain high, the seas lashed and thundered along the shores. The roar of his mighty breath could be heard wrenching giant limbs from the forest trees, whistling down the canyons and dealing death and destruction for leagues and leagues along the coast. But the canoe containing the Four Men rode upright through all the heights and hollows of the seething ocean. No curling crest or sullen depth could wreck that magic craft, for the hearts it bore were filled with kindness for the human race, and kindness cannot die.\n\n“It was all rock and dense forest, and unpeopled; only wild animals and seabirds sought the shelter it provided from the terrors of the West Wind; but he drove them out in sullen anger, and made on this strip of land his last stand against the Four Men. The Paleface calls the place Point Grey, but the Indians yet speak of it as ‘The Battle Ground of the West Wind.’ All his mighty forces he now brought to bear against the oncoming canoe; he swept great hurricanes about the stony ledges; he caused the sea to beat and swirl in tempestuous fury along its narrow fastnesses; but the canoe came nearer and nearer, invincible as those shores, and stronger than death itself. As the bow touched the land the Four Men arose and commanded the West Wind to cease his war-cry, and, mighty though he had been, his voice trembled and sobbed itself into a gentle breeze, then fell to a whispering note, then faded into exquisite silence.\n\n“ ‘Oh, you evil one with the unkind heart,’ cried the Four Men, ‘you have been too great a god for even the Sagalie Tyee to obliterate you forever, but you shall live on, live now to serve, not to hinder mankind. You shall turn into stone where you now stand, and you shall rise only as men wish you to. Your life from this day shall be for the good of man, for when the fisherman’s sails are idle and his lodge is leagues away you shall fill those sails and blow his craft free, in whatever direction he desires. You shall stand where you are through all the thousands upon thousands of years to come, and he who touches you with his paddle-blade shall have his desire of a breeze to carry him home.’ ”\n\nMy young tillicum had finished his tradition, and his great, solemn eyes regarded me half-wistfully.\n\n“I wish you could see Homolsom Rock,” he said. “For that is he who was once the Tyee of the West Wind.”\n\n“Were you ever becalmed around Point Grey?” I asked irrelevantly.\n\n“Often,” he replied. “But I paddle up to the rock and touch it with the tip of my paddle-blade, and, no matter which way I want to go, the wind will blow free for me, if I wait a little while.”\n\n“I suppose your people all do this?” I replied.\n\n“Yes, all of them,” he answered. “They have done it for hundreds of years. You see the power in it is just as great now as at first, for the rock feeds every day on the unspoiled sea that the Sagalie Tyee made.”",
+        "sourceType": "digital_import",
+        "status": "imported_text_unreviewed",
+        "approvedText": null
+      },
+      "media": {
+        "audio": {
+          "status": "not_available",
+          "note": "No recorded narration provided; browser speech synthesis is an unreviewed prototype aid, not cleared narration."
+        },
+        "illustrations": {
+          "status": "not_available",
+          "note": "No original or cleared illustrations provided; any catalog placeholder is not story-specific art."
+        }
+      },
+      "rights": {
+        "status": "source_license_preserved_rights_unverified",
+        "publishCleared": false,
+        "note": "The preserved Standard Ebooks license records believed US public-domain source material and a CC0 contributor dedication. It is not named legal clearance for this project, every jurisdiction, or any new translation, artwork, or narration. Asset- and jurisdiction-specific review remains required.",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "jurisdiction": null,
+        "clearanceBasis": null
+      },
+      "editorial": {
+        "status": "sourcing_candidate_needs_literary_cultural_age_and_sensitivity_review",
+        "publishReady": false,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "sensitivityReviewedBy": null,
+        "sensitivityReviewedAt": null,
+        "ageGuidanceApproved": false,
+        "literaryReviewRequired": true,
+        "literaryReviewedBy": null,
+        "literaryReviewedAt": null,
+        "culturalReviewRequired": true,
+        "culturalReviewedBy": null,
+        "culturalReviewedAt": null,
+        "reviewNote": "Provisional only; colonial-era labels (“Indians”, “Paleface”), superstition framing, religious syncretism, storms and deaths require local Nation/community cultural, literary, age, and sensitivity review. This is not approved age guidance.",
+        "reviewFlags": [
+          "literary_quality_pending",
+          "cultural_review_pending",
+          "age_review_pending",
+          "sensitivity_review_pending",
+          "rights_review_pending",
+          "accessibility_review_pending"
+        ]
+      },
+      "interactive": {
+        "status": "not_started",
+        "template": null
+      },
+      "availability": "catalog_only"
+    },
+    {
+      "id": "GLB-010",
+      "title": {
+        "native": "Iktomi and the Muskrat",
+        "display": "Iktomi and the Muskrat"
+      },
+      "author": "Zitkala-Šá",
+      "language": "en",
+      "languageNote": "English-language digital edition; not represented as a native-language edition of the featured tradition or an approved translation.",
+      "collection": "World Story Pilot",
+      "region": "North America / Dakota",
+      "tradition": "Dakota / Native American",
+      "source": {
+        "file": "content/sources/global/raw/zitkala-sa_old-indian-legends__iktomi-and-the-muskrat.xhtml",
+        "origin": "https://github.com/standardebooks/zitkala-sa_old-indian-legends/blob/ec16e8dbc01e5d938dd7125ae639c7e289ab545c/src/epub/text/iktomi-and-the-muskrat.xhtml",
+        "repository": "standardebooks/zitkala-sa_old-indian-legends",
+        "commit": "ec16e8dbc01e5d938dd7125ae639c7e289ab545c",
+        "path": "src/epub/text/iktomi-and-the-muskrat.xhtml",
+        "sha256": "7a266134334626b0c3e778da985e457240aeb961fd94aa577bd96e4d6e742d30",
+        "licenseFile": "content/sources/global/licenses/zitkala-sa_old-indian-legends__LICENSE.md",
+        "licenseOrigin": "https://github.com/standardebooks/zitkala-sa_old-indian-legends/blob/ec16e8dbc01e5d938dd7125ae639c7e289ab545c/LICENSE.md",
+        "licenseSha256": "d43a48ec63e94be9703699b5725bf301d8890c72f3b2038142a55b834837fb19",
+        "licenseNote": "Standard Ebooks states that the source text/artwork is believed to be in the United States public domain and dedicates contributors’ contributions under CC0 1.0. Other jurisdictions require separate review; this is not a clearance determination.",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "pdfPages": []
+      },
+      "theme": "Cleverness and consequences (suggested)",
+      "summary": null,
+      "ageRange": null,
+      "readingMinutesEstimate": 8,
+      "text": {
+        "sourceText": "Beside a white lake, beneath a large grown willow tree, sat Iktomi on the bare ground. The heap of smouldering ashes told of a recent open fire. With ankles crossed together around a pot of soup, Iktomi bent over some delicious boiled fish.\n\nFast he dipped his black horn spoon into the soup, for he was ravenous. Iktomi had no regular meal times. Often when he was hungry he went without food.\n\nWell hid between the lake and the wild rice, he looked nowhere save into the pot of fish. Not knowing when the next meal would be, he meant to eat enough now to last some time.\n\n“How, how, my friend!” said a voice out of the wild rice. Iktomi started. He almost choked with his soup. He peered through the long reeds from where he sat with his long horn spoon in midair.\n\n“How, my friend!” said the voice again, this time close at his side. Iktomi turned and there stood a dripping muskrat who had just come out of the lake.\n\n“Oh, it is my friend who startled me. I wondered if among the wild rice some spirit voice was talking. How, how, my friend!” said Iktomi. The muskrat stood smiling. On his lips hung a ready “Yes, my friend,” when Iktomi would ask, “My friend, will you sit down beside me and share my food?”\n\nThat was the custom of the plains people. Yet Iktomi sat silent. He hummed an old dance-song and beat gently on the edge of the pot with his buffalo-horn spoon. The muskrat began to feel awkward before such lack of hospitality and wished himself under water.\n\nAfter many heart throbs Iktomi stopped drumming with his horn ladle, and looking upward into the muskrat’s face, he said:\n\n“My friend, let us run a race to see who shall win this pot of fish. If I win, I shall not need to share it with you. If you win, you shall have half of it.” Springing to his feet, Iktomi began at once to tighten the belt about his waist.\n\n“My friend Ikto, I cannot run a race with you! I am not a swift runner, and you are nimble as a deer. We shall not run any race together,” answered the hungry muskrat.\n\nFor a moment Iktomi stood with a hand on his long protruding chin. His eyes were fixed upon something in the air. The muskrat looked out of the corners of his eyes without moving his head. He watched the wily Iktomi concocting a plot.\n\n“Yes, yes,” said Iktomi, suddenly turning his gaze upon the unwelcome visitor; “I shall carry a large stone on my back. That will slacken my usual speed; and the race will be a fair one.”\n\nSaying this he laid a firm hand upon the muskrat’s shoulder and started off along the edge of the lake. When they reached the opposite side Iktomi pried about in search of a heavy stone.\n\nHe found one half-buried in the shallow water. Pulling it out upon dry land, he wrapped it in his blanket.\n\n“Now, my friend, you shall run on the left side of the lake, I on the other. The race is for the boiled fish in yonder kettle!” said Iktomi.\n\nThe muskrat helped to lift the heavy stone upon Iktomi’s back. Then they parted. Each took a narrow path through the tall reeds fringing the shore. Iktomi found his load a heavy one. Perspiration hung like beads on his brow. His chest heaved hard and fast.\n\nHe looked across the lake to see how far the muskrat had gone, but nowhere did he see any sign of him. “Well, he is running low under the wild rice!” said he. Yet as he scanned the tall grasses on the lake shore, he saw not one stir as if to make way for the runner. “Ah, has he gone so fast ahead that the disturbed grasses in his trail have quieted again?” exclaimed Iktomi. With that thought he quickly dropped the heavy stone. “No more of this!” said he, patting his chest with both hands.\n\nOff with a springing bound, he ran swiftly toward the goal. Tufts of reeds and grass fell flat under his feet. Hardly had they raised their heads when Iktomi was many paces gone.\n\nSoon he reached the heap of cold ashes. Iktomi halted stiff as if he had struck an invisible cliff. His black eyes showed a ring of white about them as he stared at the empty ground. There was no pot of boiled fish! There was no water-man in sight! “Oh, if only I had shared my food like a real Dakota, I would not have lost it all! Why did I not know the muskrat would run through the water? He swims faster than I could ever run! That is what he has done. He has laughed at me for carrying a weight on my back while he shot hither like an arrow!”\n\nCrying thus to himself, Iktomi stepped to the water’s brink. He stooped forward with a hand on each bent knee and peeped far into the deep water.\n\n“There!” he exclaimed, “I see you, my friend, sitting with your ankles wound around my little pot of fish! My friend, I am hungry. Give me a bone!”\n\n“Ha! ha! ha!” laughed the water-man, the muskrat. The sound did not rise up out of the lake, for it came down from overhead. With his hands still on his knees, Iktomi turned his face upward into the great willow tree. Opening wide his mouth he begged, “My friend, my friend, give me a bone to gnaw!”\n\n“Ha! ha!” laughed the muskrat, and leaning over the limb he sat upon, he let fall a small sharp bone which dropped right into Iktomi’s throat. Iktomi almost choked to death before he could get it out. In the tree the muskrat sat laughing loud. “Next time, say to a visiting friend, ‘Be seated beside me, my friend. Let me share with you my food.’ ”",
+        "sourceType": "digital_import",
+        "status": "imported_text_unreviewed",
+        "approvedText": null
+      },
+      "media": {
+        "audio": {
+          "status": "not_available",
+          "note": "No recorded narration provided; browser speech synthesis is an unreviewed prototype aid, not cleared narration."
+        },
+        "illustrations": {
+          "status": "not_available",
+          "note": "No original or cleared illustrations provided; any catalog placeholder is not story-specific art."
+        }
+      },
+      "rights": {
+        "status": "source_license_preserved_rights_unverified",
+        "publishCleared": false,
+        "note": "The preserved Standard Ebooks license records believed US public-domain source material and a CC0 contributor dedication. It is not named legal clearance for this project, every jurisdiction, or any new translation, artwork, or narration. Asset- and jurisdiction-specific review remains required.",
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "jurisdiction": null,
+        "clearanceBasis": null
+      },
+      "editorial": {
+        "status": "sourcing_candidate_needs_literary_cultural_age_and_sensitivity_review",
+        "publishReady": false,
+        "reviewedBy": null,
+        "reviewedAt": null,
+        "sensitivityReviewedBy": null,
+        "sensitivityReviewedAt": null,
+        "ageGuidanceApproved": false,
+        "literaryReviewRequired": true,
+        "literaryReviewedBy": null,
+        "literaryReviewedAt": null,
+        "culturalReviewRequired": true,
+        "culturalReviewedBy": null,
+        "culturalReviewedAt": null,
+        "reviewNote": "Provisional only; Dakota attribution, spiritual/cultural representation, trickery, and choking require Dakota community/cultural, literary, age, and sensitivity review. This is not approved age guidance.",
+        "reviewFlags": [
+          "literary_quality_pending",
+          "cultural_review_pending",
+          "age_review_pending",
+          "sensitivity_review_pending",
+          "rights_review_pending",
+          "accessibility_review_pending"
+        ]
+      },
+      "interactive": {
+        "status": "not_started",
+        "template": null
+      },
+      "availability": "catalog_only"
+    }
+  ]
+}

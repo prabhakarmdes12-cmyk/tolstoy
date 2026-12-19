@@ -4,7 +4,7 @@ Status: **plan only**. No human-recorded narration has been produced or cleared.
 
 ## Benchmark and scope
 
-Use Audible and Audible Kids as a product benchmark for clear narration, comfortable playback controls, transcripts, and predictable navigation—not as a claim that this prototype already matches their production quality. Start with one Hindi pilot, `TOL-027` (three scenes), then expand to `TOL-034` and `TOL-076` only after the first pilot passes review. Do not record the full 224-story catalog in the first production run.
+Use Audible and Audible Kids as a product benchmark for clear narration, comfortable playback controls, transcripts, and predictable navigation—not as a claim that this prototype already matches their production quality. Start with one Hindi pilot, `TOL-027` (three scenes), then expand to `TOL-034` and `TOL-076` only after the first pilot passes review. Do not record the full 234-record catalog in the first production run; the ten global candidates also lack approved scripts, cultural/age review, and narration rights.
 
 ## 1. Lock the script and rights before recording
 

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { stories, stats, experiences, getStory, hasExperienceClearance } from "../lib/content";
+import { stories, stats, experiences, getStory, hasExperienceClearance, LANGUAGES } from "../lib/content";
 import { StoryCard } from "../components/StoryCard";
 import { StoryArtwork } from "../components/StoryCover";
 
@@ -13,6 +13,7 @@ export function Home() {
   const heroExperience = experiences.find((experience) => experience.storyId === heroStory.id);
   const heroCleared = hasExperienceClearance(heroExperience);
   const draftExperienceCount = experiences.filter((experience) => !hasExperienceClearance(experience)).length;
+  const globalCandidateCount = stories.filter((story) => story.collection === "World Story Pilot").length;
 
   return (
     <>
@@ -28,10 +29,10 @@ export function Home() {
             </div>
             <div className="stat-row" role="group" aria-label="Collection summary">
               <div className="stat"><span className="stat-num">{current.total}</span><span className="stat-label">Story records</span></div>
-              <div className="stat"><span className="stat-num">2</span><span className="stat-label">Languages</span></div>
+              <div className="stat"><span className="stat-num">{LANGUAGES.length}</span><span className="stat-label">Languages</span></div>
               <div className="stat"><span className="stat-num">{current.illustratedPrototypes}</span><span className="stat-label">Illustrated pilots</span></div>
             </div>
-            <p className="small hero-status">Development preview · {current.approved} approved · {current.rightsCleared} rights-cleared · {current.published} published</p>
+            <p className="small hero-status">Development preview · {globalCandidateCount} provisional global sourcing candidates · {current.approved} approved · {current.rightsCleared} rights-cleared · {current.published} published</p>
           </div>
           <div className="hero-stack">
             <div className="hero-visual">

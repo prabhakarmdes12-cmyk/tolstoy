@@ -1,6 +1,9 @@
+const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
 const { isDeepStrictEqual } = require("node:util");
+const { extractXhtmlParagraphs, extractXhtmlTitle } = require("./xhtml-source.cjs");
+const { CANONICAL_COLLECTIONS, readCanonicalCollections, allCanonicalStories } = require("./canonical-collections.cjs");
 
 const root = path.resolve(__dirname, "..");
 const readJson = (relativePath) => JSON.parse(fs.readFileSync(path.join(root, relativePath), "utf8"));
@@ -10,6 +13,8 @@ const {
   nonEmpty,
   hasTextApproval,
   hasSensitivityApproval,
+  hasLiteraryApproval,
+  hasCulturalApproval,
   hasEditorialApproval,
   hasRightsClearance,
   hasClearedAudio,
@@ -18,7 +23,7 @@ const {
   hasExperienceClearance,
   isPublished: hasPublicationClearance,
 } = require("./release-gates.cjs");
-const { columns: manifestCsvColumns, csvValue, manifestCsvRow } = require("./production-manifest-utils.cjs");
+const { columns: manifestCsvColumns, csvValue, manifestCsvRow, deriveManifestBlockers } = require("./production-manifest-utils.cjs");
 const sameIds = (left, right) => {
   const leftIds = [...left];
   const rightIds = [...right];
@@ -49,14 +54,15 @@ function parseCsv(text) {
 
 const inventory = readJson("content/inventory.json");
 const rawTolstoy = readJson("stories.json");
-const tolstoy = readJson("content/canonical/stories.canonical.json");
-const world = readJson("content/canonical/world-fables.canonical.json");
+const collections = readCanonicalCollections(root);
+const { tolstoy, world, global: globalStories } = collections;
+const globalSource = readJson("content/sources/global/stories.json");
 const demoData = readJson("content/canonical/demo-retellings.canonical.json");
 const experienceData = readJson("content/experiences/pilots.json");
 const coverData = readJson("content/experiences/covers.json");
 const aesopSource = readJson("content/aesopFables.json");
 const manifest = readJson("content/production/manifest.json");
-const allStories = [...tolstoy.stories, ...world.stories];
+const allStories = allCanonicalStories(collections);
 const allIds = new Set();
 const storyById = new Map();
 const demoByStoryId = new Map(demoData.items.map((demo) => [demo.storyId, demo]));
@@ -69,6 +75,9 @@ const isPublished = (story) => hasPublicationClearance(
 
 check(tolstoy.schemaVersion === "2.0.0", "Tolstoy canonical schema must be 2.0.0");
 check(world.schemaVersion === "2.0.0", "World canonical schema must be 2.0.0");
+check(globalStories.schemaVersion === "2.0.0", "Global canonical schema must be 2.0.0");
+check(globalSource.schemaVersion === "1.0.0", "Global preserved-source schema must be 1.0.0");
+check(nonEmpty(globalStories.sourceNote) && nonEmpty(globalSource.note), "Global collections need explicit provisional-source notes");
 check(demoData.schemaVersion === "2.0.0", "Demo canonical schema must be 2.0.0");
 check(experienceData.schemaVersion === "1.0.0", "Experience manifest schema must be 1.0.0");
 check(nonEmpty(experienceData.status) && nonEmpty(experienceData.note), "Experience manifest needs status and provenance notes");
@@ -77,15 +86,19 @@ check(nonEmpty(coverData.status) && nonEmpty(coverData.note), "Cover manifest ne
 check(manifest.schemaVersion === "2.0.0", "Production manifest schema must be 2.0.0");
 check(tolstoy.count === tolstoy.stories.length, "Tolstoy count does not match its records");
 check(world.count === world.stories.length, "World count does not match its records");
+check(globalStories.count === globalStories.stories.length, "Global count does not match its records");
+check(globalSource.count === globalSource.stories.length, "Global preserved-source count does not match its records");
 check(manifest.count === manifest.stories.length, "Manifest count does not match its records");
 check(manifest.experienceCount === experienceData.items.length, "Manifest experience count does not match the experience manifest");
 check(inventory.total === inventory.stories.length, "Inventory total does not match its records");
 check(rawTolstoy.count === rawTolstoy.stories.length, "Raw Tolstoy count does not match its records");
 check(tolstoy.stories.length === inventory.total, "Canonical Tolstoy records must match the source inventory");
 check(world.stories.length > 0 && world.stories.length <= aesopSource.stories.length, "World import count is outside the preserved source range");
+check(globalStories.stories.length > 0, "Global candidate collection must not be empty");
+check(sameIds(globalStories.stories.map((story) => story.id), globalSource.stories.map((story) => story.id)), "Global canonical IDs differ from preserved-source IDs");
 check(manifest.stories.length === allStories.length, "Production manifest must cover every canonical story");
 
-for (const filename of ["stories.canonical.json", "world-fables.canonical.json", "demo-retellings.canonical.json"]) {
+for (const filename of [...CANONICAL_COLLECTIONS.map(({ file }) => file), "demo-retellings.canonical.json"]) {
   const canonical = fs.readFileSync(path.join(root, "content/canonical", filename), "utf8");
   const appCopy = fs.readFileSync(path.join(root, "app/src/content", filename), "utf8");
   check(canonical === appCopy, `App content copy is stale: ${filename}; run scripts/sync-content-outputs.cjs`);
@@ -125,6 +138,71 @@ for (const [index, story] of world.stories.entries()) {
   check(story.text.sourceType === "digital_import", `${story.id} must be typed as a digital import`);
 }
 
+function preservedSourcePath(relativePath, directory, label) {
+  if (!nonEmpty(relativePath)) {
+    check(false, `${label} is missing a preserved file path`);
+    return null;
+  }
+  const base = path.join(root, directory);
+  const filename = path.resolve(root, relativePath);
+  const relative = path.relative(base, filename);
+  const inside = Boolean(relative) && !relative.startsWith("..") && !path.isAbsolute(relative);
+  check(inside, `${label} escapes ${directory}`);
+  return inside ? filename : null;
+}
+
+const globalSourceById = new Map(globalSource.stories.map((story) => [story.id, story]));
+for (const story of globalStories.stories) {
+  const curated = globalSourceById.get(story.id);
+  check(Boolean(curated), `${story.id} is missing from the preserved global-source manifest`);
+  if (!curated) continue;
+
+  check(isDeepStrictEqual(story.title, curated.title), `${story.id} title differs from its curation record`);
+  for (const key of ["author", "language", "collection", "region", "tradition", "theme"]) {
+    check(story[key] === curated[key] && nonEmpty(story[key]), `${story.id} ${key} differs from its curation record`);
+  }
+  check(nonEmpty(story.languageNote), `${story.id} must distinguish its digital-edition language from native-language representation or an approved translation`);
+  if (nonEmpty(curated.languageNote)) check(story.languageNote === curated.languageNote, `${story.id} language/inline-markup note differs from its curation record`);
+  check(story.editorial?.literaryReviewRequired === true, `${story.id} must require named literary-quality review`);
+  check(story.editorial?.culturalReviewRequired === true, `${story.id} must require named cultural review`);
+  check(nonEmpty(story.editorial?.reviewNote) && Array.isArray(story.editorial?.reviewFlags), `${story.id} needs explicit age/sensitivity review notes and flags`);
+  if (story.editorial?.ageGuidanceApproved) {
+    check(Boolean(story.ageRange) && hasSensitivityApproval(story), `${story.id} approved age guidance needs a range and named sensitivity evidence`);
+  } else {
+    check(story.ageRange === null, `${story.id} must not infer a numeric age range before approval`);
+  }
+
+  const curatedSource = curated.source || {};
+  const { printedPageStart, printedPageEnd, pdfPages, ...digitalSource } = story.source || {};
+  check(isDeepStrictEqual(digitalSource, curated.source), `${story.id} digital-source provenance differs from its curation record`);
+  check(printedPageStart === null && printedPageEnd === null && Array.isArray(pdfPages) && pdfPages.length === 0, `${story.id} digital import must not invent print/PDF pagination`);
+  check(/^[a-f0-9]{40}$/.test(curatedSource.commit || ""), `${story.id} source commit must be a full immutable SHA`);
+  check(nonEmpty(curatedSource.repository) && nonEmpty(curatedSource.path) && !curatedSource.path.includes(".."), `${story.id} source repository/path is invalid`);
+  check(curatedSource.origin === `https://github.com/${curatedSource.repository}/blob/${curatedSource.commit}/${curatedSource.path}`, `${story.id} source origin is not pinned to its commit and path`);
+  check(curatedSource.licenseOrigin === `https://github.com/${curatedSource.repository}/blob/${curatedSource.commit}/LICENSE.md`, `${story.id} license origin is not pinned to its commit`);
+  check(nonEmpty(curatedSource.licenseNote), `${story.id} needs an explicit, non-clearance license note`);
+
+  const rawPath = preservedSourcePath(curatedSource.file, "content/sources/global/raw", story.id);
+  const licensePath = preservedSourcePath(curatedSource.licenseFile, "content/sources/global/licenses", `${story.id} license`);
+  if (rawPath && fs.existsSync(rawPath)) {
+    const raw = fs.readFileSync(rawPath);
+    const digest = crypto.createHash("sha256").update(raw).digest("hex");
+    check(digest === curatedSource.sha256, `${story.id} raw-source SHA-256 differs from its curation record`);
+    const paragraphs = extractXhtmlParagraphs(raw);
+    check(isDeepStrictEqual(paragraphs, curated.paragraphs), `${story.id} normalized paragraphs differ from the preserved XHTML`);
+    check(story.text?.sourceText === paragraphs.join("\n\n"), `${story.id} sourceText differs from the preserved XHTML paragraphs`);
+    check(extractXhtmlTitle(raw) === story.title?.native && extractXhtmlTitle(raw) === story.title?.display, `${story.id} title differs from the preserved XHTML`);
+  } else {
+    check(false, `${story.id} raw XHTML source is missing`);
+  }
+  if (licensePath && fs.existsSync(licensePath) && fs.statSync(licensePath).size > 0) {
+    const digest = crypto.createHash("sha256").update(fs.readFileSync(licensePath)).digest("hex");
+    check(digest === curatedSource.licenseSha256, `${story.id} license SHA-256 differs from its curation record`);
+  } else {
+    check(false, `${story.id} preserved license is missing or empty`);
+  }
+}
+
 const individualDir = path.join(root, "content/canonical/stories");
 const individualFiles = fs.readdirSync(individualDir).filter((filename) => filename.endsWith(".json"));
 check(individualFiles.length === tolstoy.stories.length, "Per-story view count differs from the Tolstoy canonical aggregate");
@@ -150,6 +228,14 @@ for (const story of allStories) {
   check(typeof story.rights?.publishCleared === "boolean", `${story.id} rights.publishCleared must be boolean`);
   check(typeof story.editorial?.publishReady === "boolean", `${story.id} editorial.publishReady must be boolean`);
   check(typeof story.editorial?.ageGuidanceApproved === "boolean", `${story.id} ageGuidanceApproved must be boolean`);
+  check(story.ageRange === null || (Number.isInteger(story.ageRange?.min) && Number.isInteger(story.ageRange?.max) && story.ageRange.min > 0 && story.ageRange.max >= story.ageRange.min && nonEmpty(story.ageRange.note)), `${story.id} ageRange must be null or a valid range with a note`);
+  for (const kind of ["literary", "cultural"]) {
+    const reviewedBy = story.editorial?.[`${kind}ReviewedBy`];
+    const reviewedAt = story.editorial?.[`${kind}ReviewedAt`];
+    check(Boolean(nonEmpty(reviewedBy)) === Boolean(nonEmpty(reviewedAt)), `${story.id} ${kind} reviewer and date must be supplied together`);
+    if (story.editorial?.[`${kind}ReviewRequired`] !== undefined) check(typeof story.editorial[`${kind}ReviewRequired`] === "boolean", `${story.id} ${kind}ReviewRequired must be boolean`);
+  }
+  if (story.editorial?.reviewFlags !== undefined) check(Array.isArray(story.editorial.reviewFlags) && story.editorial.reviewFlags.every(nonEmpty), `${story.id} editorial reviewFlags must be non-empty strings`);
   check(nonEmpty(story.title?.display) && nonEmpty(story.title?.native), `${story.id} needs native and display titles`);
   check(nonEmpty(story.source?.file), `${story.id} needs a source file`);
   check(nonEmpty(story.text?.sourceText), `${story.id} has empty sourceText`);
@@ -166,8 +252,8 @@ for (const story of allStories) {
   if (story.editorial?.publishReady) {
     check(hasEditorialApproval(story), `${story.id} editorial publishReady requires text, named editorial review, sensitivity review, and approved age guidance`);
   }
-  if (story.editorial?.ageGuidanceApproved && (!nonEmpty(story.editorial.sensitivityReviewedBy) || !nonEmpty(story.editorial.sensitivityReviewedAt))) {
-    check(false, `${story.id} approved age guidance requires sensitivity reviewer and date`);
+  if (story.editorial?.ageGuidanceApproved) {
+    check(hasSensitivityApproval(story), `${story.id} approved age guidance requires a valid range, sensitivity reviewer, and date`);
   }
   if (story.rights?.publishCleared) {
     check(hasRightsClearance(story), `${story.id} rights clearance requires reviewer, date, jurisdiction, and clearance basis`);
@@ -182,6 +268,24 @@ for (const story of allStories) {
     if (demo) check(hasDemoClearance(demo), `${story.id} is published but its selected demo adaptation is not cleared`);
     const experience = experienceByStoryId.get(story.id);
     if (experience) check(hasExperienceClearance(experience), `${story.id} is published but its selected illustrated experience is not cleared`);
+  }
+}
+
+const coverPromptDir = path.join(root, "content/experiences/cover-prompts");
+if (fs.existsSync(coverPromptDir)) {
+  for (const filename of fs.readdirSync(coverPromptDir).filter((name) => /^batch-\d+\.json$/.test(name))) {
+    const batch = readJson(path.join("content/experiences/cover-prompts", filename));
+    check(Number.isInteger(batch.batchNumber) && filename === `batch-${String(batch.batchNumber).padStart(2, "0")}.json`, `${filename} batch number does not match its filename`);
+    for (const commission of batch.items || []) {
+      const story = storyById.get(commission.storyId);
+      check(Boolean(story), `${filename} references unknown story ${commission.storyId}`);
+      if (!story) continue;
+      const specialistReviewPending = (story.editorial.literaryReviewRequired === true && !hasLiteraryApproval(story)) || (story.editorial.culturalReviewRequired === true && !hasCulturalApproval(story));
+      if (specialistReviewPending) {
+        check(commission.status === "blocked_pending_reviews", `${filename} ${commission.storyId} commission must remain blocked pending specialist review`);
+        check(Array.isArray(commission.requiredReviews) && commission.requiredReviews.includes("literary_quality_pending") && commission.requiredReviews.includes("cultural_review_pending"), `${filename} ${commission.storyId} commission is missing explicit review flags`);
+      }
+    }
   }
 }
 
@@ -336,6 +440,7 @@ for (const record of manifest.stories) {
   check(isDeepStrictEqual(record.experience, expectedExperience), `${record.id} manifest experience metadata is stale; run scripts/build-production-manifest.cjs`);
   check(record.pipeline?.published === isPublished(story), `${record.id} manifest published flag fails the release gate`);
   check(nonEmpty(record.priority) && Array.isArray(record.blockers), `${record.id} manifest priority/blockers are invalid`);
+  check(isDeepStrictEqual(record.blockers, deriveManifestBlockers(story, demo, experience)), `${record.id} manifest blockers are stale; run scripts/build-production-manifest.cjs`);
 }
 check(sameIds([...manifestIds], allIds), "Manifest IDs differ from canonical story IDs");
 
@@ -368,6 +473,7 @@ if (csvHeaderMatches) {
 console.log("checks:", {
   sourcePackage: tolstoy.stories.length,
   worldImports: world.stories.length,
+  globalCandidates: globalStories.stories.length,
   total: allStories.length,
   demos: demoData.items.length,
   illustratedPrototypes: experienceData.items.length,

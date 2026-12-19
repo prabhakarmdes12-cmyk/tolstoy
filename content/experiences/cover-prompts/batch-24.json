@@ -1,0 +1,185 @@
+{
+  "batchNumber": 24,
+  "items": [
+    {
+      "storyId": "GLB-001",
+      "title": "The Lion and the Crane",
+      "status": "blocked_pending_reviews",
+      "requiredReviews": [
+        "literary_quality_pending",
+        "cultural_review_pending",
+        "age_review_pending",
+        "sensitivity_review_pending",
+        "rights_review_pending",
+        "accessibility_review_pending"
+      ],
+      "reviewNote": "Provisional only; animal peril, blood/prey imagery, gratitude, and Buddhist attribution require editorial age, sensitivity, and cultural review. This is not approved age guidance.",
+      "sourceOrigin": "https://github.com/standardebooks/joseph-jacobs_indian-fairy-tales/blob/8c10f7580ef7d94217afb98acde3212af56d406c/src/epub/text/the-lion-and-the-crane.xhtml",
+      "prompt": "PROVISIONAL SOURCE CANDIDATE: this is not approved art direction, literary endorsement, cultural clearance, or child-age guidance. Relevant human reviews are pending; do not illustrate graphic content or flatten the source culture into stereotypes. One original wide storybook cover illustration draft, 16:10 landscape composition. Warm gouache and colored-pencil texture on paper, expressive characters, cinematic soft light, and a calm forest-green, terracotta, cream, and gold palette. Illustrate this specific story rather than a generic landscape. Title: The Lion and the Crane. Theme: Helping others and gratitude (suggested). Source excerpt: The Bodhisatta was at one time born in the region of Himavanta as a white crane; now Brahmadatta was at that time reigning in Benares. Now it chanced that as a lion was eating meat a bone stuck in his throat. The throat became swollen, he could not take food, his suffering was terrible. The crane seeing him, as he was perched on a tree looking for food, asked, “What ails thee, friend?” He told him why. “I could free thee from that bone, friend, but dare not enter thy mouth for fear thou mightest eat me.” “Don’t be afraid, friend, I’ll not eat thee; only save my life.” “Very well,” says he, and caused him to lie d Choose one clear story moment with the main character or characters and setting visible. Child-safe, non-graphic, culturally respectful composition; no blood, injury, sexual content, words, letters, logo, watermark, border, collage, or multiple panels. Leave a quiet area of sky in the upper third for a separately added HTML title.",
+      "alt": "Generated cover draft for The Lion and the Crane, illustrating Helping others and gratitude (suggested); visual description pending review.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "GLB-002",
+      "title": "The Broken Pot",
+      "status": "blocked_pending_reviews",
+      "requiredReviews": [
+        "literary_quality_pending",
+        "cultural_review_pending",
+        "age_review_pending",
+        "sensitivity_review_pending",
+        "rights_review_pending",
+        "accessibility_review_pending"
+      ],
+      "reviewNote": "Provisional only; a domestic kick, dowry/marriage assumptions, religious/caste context, and miserliness require editorial age, sensitivity, and cultural review. This is not approved age guidance.",
+      "sourceOrigin": "https://github.com/standardebooks/joseph-jacobs_indian-fairy-tales/blob/8c10f7580ef7d94217afb98acde3212af56d406c/src/epub/text/the-broken-pot.xhtml",
+      "prompt": "PROVISIONAL SOURCE CANDIDATE: this is not approved art direction, literary endorsement, cultural clearance, or child-age guidance. Relevant human reviews are pending; do not illustrate graphic content or flatten the source culture into stereotypes. One original wide storybook cover illustration draft, 16:10 landscape composition. Warm gouache and colored-pencil texture on paper, expressive characters, cinematic soft light, and a calm forest-green, terracotta, cream, and gold palette. Illustrate this specific story rather than a generic landscape. Title: The Broken Pot. Theme: Miserliness and imagination (suggested). Source excerpt: There lived in a certain place a Brahman, whose name was Svabhavakripana, which means “a born miser.” He had collected a quantity of rice by begging, and after having dined off it, he filled a pot with what was left over. He hung the pot on a peg on the wall, placed his couch beneath, and looking intently at it all the night, he thought, “Ah, that pot is indeed brimful of rice. Now, if there should be a famine, I should certainly make a hundred rupees by it. With this I shall buy a couple of goats. They will have young ones every six months, and thus I shall have a whole herd of goats. Then, with the goats, I sha Choose one clear story moment with the main character or characters and setting visible. Child-safe, non-graphic, culturally respectful composition; no blood, injury, sexual content, words, letters, logo, watermark, border, collage, or multiple panels. Leave a quiet area of sky in the upper third for a separately added HTML title.",
+      "alt": "Generated cover draft for The Broken Pot, illustrating Miserliness and imagination (suggested); visual description pending review.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "GLB-003",
+      "title": "The Bremen Town-Musicians",
+      "status": "blocked_pending_reviews",
+      "requiredReviews": [
+        "literary_quality_pending",
+        "cultural_review_pending",
+        "age_review_pending",
+        "sensitivity_review_pending",
+        "rights_review_pending",
+        "accessibility_review_pending"
+      ],
+      "reviewNote": "Provisional only; animal abandonment, threats of killing/drowning/beheading/eating, and scratching/biting/kicking require editorial age and sensitivity review. This is not approved age guidance.",
+      "sourceOrigin": "https://github.com/standardebooks/jacob-grimm_wilhelm-grimm_household-tales_margaret-hunt/blob/82b612de35a3b8886d5cfb86cb4b11c115caa3bf/src/epub/text/the-bremen-town-musicians.xhtml",
+      "prompt": "PROVISIONAL SOURCE CANDIDATE: this is not approved art direction, literary endorsement, cultural clearance, or child-age guidance. Relevant human reviews are pending; do not illustrate graphic content or flatten the source culture into stereotypes. One original wide storybook cover illustration draft, 16:10 landscape composition. Warm gouache and colored-pencil texture on paper, expressive characters, cinematic soft light, and a calm forest-green, terracotta, cream, and gold palette. Illustrate this specific story rather than a generic landscape. Title: The Bremen Town-Musicians. Theme: Friendship and second chances (suggested). Source excerpt: A certain man had a donkey, which had carried the corn-sacks to the mill indefatigably for many a long year; but his strength was going, and he was growing more and more unfit for work. Then his master began to consider how he might best save his keep; but the donkey, seeing that no good wind was blowing, ran away and set out on the road to Bremen. “There,” he thought, “I can surely be town-musician.” When he had walked some distance, he found a hound lying on the road, gasping like one who had run till he was tired. “What are you gasping so for, you big fellow?” asked the donkey. “Ah,” replied the hound, “as I a Choose one clear story moment with the main character or characters and setting visible. Child-safe, non-graphic, culturally respectful composition; no blood, injury, sexual content, words, letters, logo, watermark, border, collage, or multiple panels. Leave a quiet area of sky in the upper third for a separately added HTML title.",
+      "alt": "Generated cover draft for The Bremen Town-Musicians, illustrating Friendship and second chances (suggested); visual description pending review.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "GLB-004",
+      "title": "The Enchanted Cave of Cesh Corran",
+      "status": "blocked_pending_reviews",
+      "requiredReviews": [
+        "literary_quality_pending",
+        "cultural_review_pending",
+        "age_review_pending",
+        "sensitivity_review_pending",
+        "rights_review_pending",
+        "accessibility_review_pending"
+      ],
+      "reviewNote": "Provisional only; feuds, killing and decapitation, gendered caricature, historical wording, and length require literary, editorial age, sensitivity, and Irish cultural review. This is not approved age guidance.",
+      "sourceOrigin": "https://github.com/standardebooks/james-stephens_irish-fairy-tales/blob/17370b722651d590cc8efcd205601de3a4f749ff/src/epub/text/the-enchanted-cave-of-cesh-corran.xhtml",
+      "prompt": "PROVISIONAL SOURCE CANDIDATE: this is not approved art direction, literary endorsement, cultural clearance, or child-age guidance. Relevant human reviews are pending; do not illustrate graphic content or flatten the source culture into stereotypes. One original wide storybook cover illustration draft, 16:10 landscape composition. Warm gouache and colored-pencil texture on paper, expressive characters, cinematic soft light, and a calm forest-green, terracotta, cream, and gold palette. Illustrate this specific story rather than a generic landscape. Title: The Enchanted Cave of Cesh Corran. Theme: Courage and consequence (suggested). Source excerpt: Fionn mac Uail was the most prudent chief of an army in the world, but he was not always prudent on his own account. Discipline sometimes irked him, and he would then take any opportunity that presented for an adventure; for he was not only a soldier, he was a poet also, that is, a man of science, and whatever was strange or unusual had an irresistible attraction for him. Such a soldier was he that, single-handed, he could take the Fianna out of any hole they got into, but such an inveterate poet was he that all the Fianna together could scarcely retrieve him from the abysses into which he tumbled. It took him to Choose one clear story moment with the main character or characters and setting visible. Child-safe, non-graphic, culturally respectful composition; no blood, injury, sexual content, words, letters, logo, watermark, border, collage, or multiple panels. Leave a quiet area of sky in the upper third for a separately added HTML title.",
+      "alt": "Generated cover draft for The Enchanted Cave of Cesh Corran, illustrating Courage and consequence (suggested); visual description pending review.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "GLB-005",
+      "title": "The Potter",
+      "status": "blocked_pending_reviews",
+      "requiredReviews": [
+        "literary_quality_pending",
+        "cultural_review_pending",
+        "age_review_pending",
+        "sensitivity_review_pending",
+        "rights_review_pending",
+        "accessibility_review_pending"
+      ],
+      "reviewNote": "Provisional only; misogynistic “evil wife” wording, greed, class humiliation, and social hierarchy require literary, editorial age, sensitivity, and Russian cultural review. This is not approved age guidance.",
+      "sourceOrigin": "https://github.com/standardebooks/a-n-afanasyev_russian-folktales_leonard-a-magnus/blob/de36d637195f7facb622cbff54410c7064b09a01/src/epub/text/the-potter.xhtml",
+      "prompt": "PROVISIONAL SOURCE CANDIDATE: this is not approved art direction, literary endorsement, cultural clearance, or child-age guidance. Relevant human reviews are pending; do not illustrate graphic content or flatten the source culture into stereotypes. One original wide storybook cover illustration draft, 16:10 landscape composition. Warm gouache and colored-pencil texture on paper, expressive characters, cinematic soft light, and a calm forest-green, terracotta, cream, and gold palette. Illustrate this specific story rather than a generic landscape. Title: The Potter. Theme: Trickery and social hierarchy (suggested). Source excerpt: Once a potter was journeying on his road with his goods and dozed off. The Tsar Iván Vasílyevich came driving by in his carriage and said, “Peace be to you!” The potter looked up and said, “I thank you very much and wish you the same.” “Have you been asleep?” “Yes, my lord. Do not fear a man who sings songs; but fear a man who slumbers!” “You are a bold fellow, potter: I have seen very few such, and I like them. Coachman, slower! Potter, tell me, have you been long at your trade?” “Ever since my youth, and I am now middle-aged.” “Can you keep your children with it?” “Yes, I do not sow, nor plough, nor mow, nor re Choose one clear story moment with the main character or characters and setting visible. Child-safe, non-graphic, culturally respectful composition; no blood, injury, sexual content, words, letters, logo, watermark, border, collage, or multiple panels. Leave a quiet area of sky in the upper third for a separately added HTML title.",
+      "alt": "Generated cover draft for The Potter, illustrating Trickery and social hierarchy (suggested); visual description pending review.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "GLB-006",
+      "title": "The Art of Netting Learned by Kāhukura from the Fairies",
+      "status": "blocked_pending_reviews",
+      "requiredReviews": [
+        "literary_quality_pending",
+        "cultural_review_pending",
+        "age_review_pending",
+        "sensitivity_review_pending",
+        "rights_review_pending",
+        "accessibility_review_pending"
+      ],
+      "reviewNote": "Provisional only; colonial-era “fairies”, spiritual representation, and a plot device based on skin color require Māori cultural, literary, editorial age, and sensitivity review. This is not approved age guidance.",
+      "sourceOrigin": "https://github.com/standardebooks/george-grey_polynesian-mythology/blob/14b2f52dbb2b3e6e33977fe46dbe39e145604c7d/src/epub/text/chapter-19.xhtml",
+      "prompt": "PROVISIONAL SOURCE CANDIDATE: this is not approved art direction, literary endorsement, cultural clearance, or child-age guidance. Relevant human reviews are pending; do not illustrate graphic content or flatten the source culture into stereotypes. One original wide storybook cover illustration draft, 16:10 landscape composition. Warm gouache and colored-pencil texture on paper, expressive characters, cinematic soft light, and a calm forest-green, terracotta, cream, and gold palette. Illustrate this specific story rather than a generic landscape. Title: The Art of Netting Learned by Kāhukura from the Fairies. Theme: Learning and shared knowledge (suggested). Source excerpt: Once upon a time, a man of the name of Kāhukura wished to pay a visit to Rangiaowhia, a place lying far to the northward, near the country of the tribe called Te Rarawa. Whilst he lived at his own village, he was continually haunted by a desire to visit that place. At length he started on his journey, and reached Rangiaowhia, and as he was on his road, he passed a place where some people had been cleaning mackerel, and he saw the inside of the fish lying all about the sand on the seashore: surprised at this, he looked about at the marks, and said to himself, “Oh, this must have been done by some of the people of  Choose one clear story moment with the main character or characters and setting visible. Child-safe, non-graphic, culturally respectful composition; no blood, injury, sexual content, words, letters, logo, watermark, border, collage, or multiple panels. Leave a quiet area of sky in the upper third for a separately added HTML title.",
+      "alt": "Generated cover draft for The Art of Netting Learned by Kāhukura from the Fairies, illustrating Learning and shared knowledge (suggested); visual description pending review.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "GLB-007",
+      "title": "Jackrabbit and Cottontail",
+      "status": "blocked_pending_reviews",
+      "requiredReviews": [
+        "literary_quality_pending",
+        "cultural_review_pending",
+        "age_review_pending",
+        "sensitivity_review_pending",
+        "rights_review_pending",
+        "accessibility_review_pending"
+      ],
+      "reviewNote": "Provisional only; Zuni-language songs, cultural attribution, and the very short format require Zuni community/cultural and literary/age review. This is not approved age guidance.",
+      "sourceOrigin": "https://github.com/standardebooks/frank-hamilton-cushing_zuni-folktales/blob/7d4b20d783fb4ebdba6a3f726eb3e02b959ae5cd/src/epub/text/jackrabbit-and-cottontail.xhtml",
+      "prompt": "PROVISIONAL SOURCE CANDIDATE: this is not approved art direction, literary endorsement, cultural clearance, or child-age guidance. Relevant human reviews are pending; do not illustrate graphic content or flatten the source culture into stereotypes. One original wide storybook cover illustration draft, 16:10 landscape composition. Warm gouache and colored-pencil texture on paper, expressive characters, cinematic soft light, and a calm forest-green, terracotta, cream, and gold palette. Illustrate this specific story rather than a generic landscape. Title: Jackrabbit and Cottontail. Theme: Neighborly differences (suggested). Source excerpt: Anciently the Jackrabbit lived in a sage plain, and the Cottontail rabbit lived in a cliff hard by. They saw the clouds gather, so they went out to sing. The long-legged Jackrabbit sang for snow, thus: “U pi na wi sho, U pi na wi sho, U kuk uku u kuk!” But the short-legged Cottontail sang for rain, like this: “Hatchi ethla ho na an saia.” That’s what they sung⁠—one asking for snow, the other for rain; hence to this day the Pókʻia (Jackrabbit) runs when it snows, the Âʻkshiko (Cottontail) when it rains. Thus shortens my story. Choose one clear story moment with the main character or characters and setting visible. Child-safe, non-graphic, culturally respectful composition; no blood, injury, sexual content, words, letters, logo, watermark, border, collage, or multiple panels. Leave a quiet area of sky in the upper third for a separately added HTML title.",
+      "alt": "Generated cover draft for Jackrabbit and Cottontail, illustrating Neighborly differences (suggested); visual description pending review.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "GLB-008",
+      "title": "The Coyote and the Beetle",
+      "status": "blocked_pending_reviews",
+      "requiredReviews": [
+        "literary_quality_pending",
+        "cultural_review_pending",
+        "age_review_pending",
+        "sensitivity_review_pending",
+        "rights_review_pending",
+        "accessibility_review_pending"
+      ],
+      "reviewNote": "Provisional only; Zuni attribution, religious exclamations, trickster deception, and threatening language require Zuni community/cultural, literary, age, and sensitivity review. This is not approved age guidance.",
+      "sourceOrigin": "https://github.com/standardebooks/frank-hamilton-cushing_zuni-folktales/blob/7d4b20d783fb4ebdba6a3f726eb3e02b959ae5cd/src/epub/text/the-coyote-and-the-beetle.xhtml",
+      "prompt": "PROVISIONAL SOURCE CANDIDATE: this is not approved art direction, literary endorsement, cultural clearance, or child-age guidance. Relevant human reviews are pending; do not illustrate graphic content or flatten the source culture into stereotypes. One original wide storybook cover illustration draft, 16:10 landscape composition. Warm gouache and colored-pencil texture on paper, expressive characters, cinematic soft light, and a calm forest-green, terracotta, cream, and gold palette. Illustrate this specific story rather than a generic landscape. Title: The Coyote and the Beetle. Theme: Trickster behavior and consequences (suggested). Source excerpt: In remote times, after our ancients were settled at Middle Ant Hill, a little thing occurred which will explain a great deal. My children, you have doubtless seen Tip-beetles. They run around on smooth, hard patches of ground in spring time and early summer, kicking their heels into the air and thrusting their heads into any crack or hole they find. Well, in ancient times, on the pathway leading around to Fat Mountain, there was one of these Beetles running about in all directions in the sunshine, when a Coyote came trotting along. He pricked up his ears, lowered his nose, arched his neck, and stuck out his paw t Choose one clear story moment with the main character or characters and setting visible. Child-safe, non-graphic, culturally respectful composition; no blood, injury, sexual content, words, letters, logo, watermark, border, collage, or multiple panels. Leave a quiet area of sky in the upper third for a separately added HTML title.",
+      "alt": "Generated cover draft for The Coyote and the Beetle, illustrating Trickster behavior and consequences (suggested); visual description pending review.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "GLB-009",
+      "title": "Point Grey",
+      "status": "blocked_pending_reviews",
+      "requiredReviews": [
+        "literary_quality_pending",
+        "cultural_review_pending",
+        "age_review_pending",
+        "sensitivity_review_pending",
+        "rights_review_pending",
+        "accessibility_review_pending"
+      ],
+      "reviewNote": "Provisional only; colonial-era labels (“Indians”, “Paleface”), superstition framing, religious syncretism, storms and deaths require local Nation/community cultural, literary, age, and sensitivity review. This is not approved age guidance.",
+      "sourceOrigin": "https://github.com/standardebooks/e-pauline-johnson_legends-of-vancouver/blob/a6413fc391bf36ac30858966c5e99cc87f262e2a/src/epub/text/point-grey.xhtml",
+      "prompt": "PROVISIONAL SOURCE CANDIDATE: this is not approved art direction, literary endorsement, cultural clearance, or child-age guidance. Relevant human reviews are pending; do not illustrate graphic content or flatten the source culture into stereotypes. One original wide storybook cover illustration draft, 16:10 landscape composition. Warm gouache and colored-pencil texture on paper, expressive characters, cinematic soft light, and a calm forest-green, terracotta, cream, and gold palette. Illustrate this specific story rather than a generic landscape. Title: Point Grey. Theme: Place, memory, and belonging (suggested). Source excerpt: “Have you ever sailed around Point Grey?” asked a young Squamish tillicum of mine who often comes to see me, to share a cup of tea and a taste of muck-a-muck that otherwise I should eat in solitude. “No,” I admitted, I had not had that pleasure, for I did not know the uncertain waters of English Bay sufficiently well to venture about its headlands in my frail canoe. “Some day, perhaps next summer, I’ll take you there in a sailboat, and show you the big rock at the southwest of the Point. It is a strange rock; we Indian people call it Homolsom.” “What an odd name!” I commented. “Is it a Squamish word?⁠—it does not Choose one clear story moment with the main character or characters and setting visible. Child-safe, non-graphic, culturally respectful composition; no blood, injury, sexual content, words, letters, logo, watermark, border, collage, or multiple panels. Leave a quiet area of sky in the upper third for a separately added HTML title.",
+      "alt": "Generated cover draft for Point Grey, illustrating Place, memory, and belonging (suggested); visual description pending review.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "GLB-010",
+      "title": "Iktomi and the Muskrat",
+      "status": "blocked_pending_reviews",
+      "requiredReviews": [
+        "literary_quality_pending",
+        "cultural_review_pending",
+        "age_review_pending",
+        "sensitivity_review_pending",
+        "rights_review_pending",
+        "accessibility_review_pending"
+      ],
+      "reviewNote": "Provisional only; Dakota attribution, spiritual/cultural representation, trickery, and choking require Dakota community/cultural, literary, age, and sensitivity review. This is not approved age guidance.",
+      "sourceOrigin": "https://github.com/standardebooks/zitkala-sa_old-indian-legends/blob/ec16e8dbc01e5d938dd7125ae639c7e289ab545c/src/epub/text/iktomi-and-the-muskrat.xhtml",
+      "prompt": "PROVISIONAL SOURCE CANDIDATE: this is not approved art direction, literary endorsement, cultural clearance, or child-age guidance. Relevant human reviews are pending; do not illustrate graphic content or flatten the source culture into stereotypes. One original wide storybook cover illustration draft, 16:10 landscape composition. Warm gouache and colored-pencil texture on paper, expressive characters, cinematic soft light, and a calm forest-green, terracotta, cream, and gold palette. Illustrate this specific story rather than a generic landscape. Title: Iktomi and the Muskrat. Theme: Cleverness and consequences (suggested). Source excerpt: Beside a white lake, beneath a large grown willow tree, sat Iktomi on the bare ground. The heap of smouldering ashes told of a recent open fire. With ankles crossed together around a pot of soup, Iktomi bent over some delicious boiled fish. Fast he dipped his black horn spoon into the soup, for he was ravenous. Iktomi had no regular meal times. Often when he was hungry he went without food. Well hid between the lake and the wild rice, he looked nowhere save into the pot of fish. Not knowing when the next meal would be, he meant to eat enough now to last some time. “How, how, my friend!” said a voice out of the wi Choose one clear story moment with the main character or characters and setting visible. Child-safe, non-graphic, culturally respectful composition; no blood, injury, sexual content, words, letters, logo, watermark, border, collage, or multiple panels. Leave a quiet area of sky in the upper third for a separately added HTML title.",
+      "alt": "Generated cover draft for Iktomi and the Muskrat, illustrating Cleverness and consequences (suggested); visual description pending review.",
+      "altReviewStatus": "pending_visual_review"
+    }
+  ]
+}

@@ -10,11 +10,14 @@ const scripts = [
   "validate-content.cjs",
   "release-gates.cjs",
   "production-manifest-utils.cjs",
+  "canonical-collections.cjs",
+  "xhtml-source.cjs",
 ];
 const linkedPaths = [
   "stories.json",
   "content/inventory.json",
   "content/aesopFables.json",
+  "content/sources/global",
   "content/canonical",
   "content/experiences",
   "app/src/content",
@@ -45,6 +48,14 @@ function fixture(t) {
   return root;
 }
 
+function materializeFixturePath(root, relativePath) {
+  const source = path.join(repositoryRoot, relativePath);
+  const destination = path.join(root, relativePath);
+  if (!fs.lstatSync(destination).isSymbolicLink()) throw new Error(`Fixture path is not a symlink: ${relativePath}`);
+  fs.unlinkSync(destination);
+  fs.cpSync(source, destination, { recursive: true });
+}
+
 function validate(root) {
   const result = spawnSync(process.execPath, [path.join(root, "scripts/validate-content.cjs")], {
     cwd: root,
@@ -69,8 +80,44 @@ function writeManifest(root, manifest) {
 test("the isolated unmodified fixture passes the real validator", (t) => {
   const result = validate(fixture(t));
   assert.equal(result.status, 0, output(result));
-  assert.match(result.stdout, /total: 224/);
+  assert.match(result.stdout, /globalCandidates: 10/);
+  assert.match(result.stdout, /total: 234/);
+  assert.match(result.stdout, /coverCoverageComplete: false/);
   assert.match(result.stdout, /published: 0/);
+});
+
+test("the validator rejects a changed preserved global-source byte", (t) => {
+  const root = fixture(t);
+  materializeFixturePath(root, "content/sources/global");
+  const source = JSON.parse(fs.readFileSync(path.join(root, "content/sources/global/stories.json"), "utf8"));
+  fs.appendFileSync(path.join(root, source.stories[0].source.file), "\n<!-- isolated fixture tamper -->\n");
+
+  const result = validate(root);
+  assert.equal(result.status, 1, output(result));
+  assert.ok(output(result).includes("GLB-001 raw-source SHA-256 differs from its curation record"), output(result));
+});
+
+test("the validator rejects a stale global app copy", (t) => {
+  const root = fixture(t);
+  materializeFixturePath(root, "app/src/content");
+  fs.appendFileSync(path.join(root, "app/src/content/global-stories.canonical.json"), "\n");
+
+  const result = validate(root);
+  assert.equal(result.status, 1, output(result));
+  assert.ok(output(result).includes("App content copy is stale: global-stories.canonical.json"), output(result));
+});
+
+test("the validator rejects removal of a required cultural blocker", (t) => {
+  const root = fixture(t);
+  const manifest = readManifest(root);
+  const record = manifest.stories.find((item) => item.id === "GLB-001");
+  assert.ok(record.blockers.includes("cultural_review_required"));
+  record.blockers = record.blockers.filter((blocker) => blocker !== "cultural_review_required");
+  writeManifest(root, manifest);
+
+  const result = validate(root);
+  assert.equal(result.status, 1, output(result));
+  assert.ok(output(result).includes("GLB-001 manifest blockers are stale"), output(result));
 });
 
 test("the validator rejects stale JSON publication and media flags", (t) => {

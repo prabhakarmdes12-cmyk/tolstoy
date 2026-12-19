@@ -1,13 +1,15 @@
 import storiesData from "../content/stories.canonical.json";
 import demoData from "../content/demo-retellings.canonical.json";
 import worldData from "../content/world-fables.canonical.json";
+import globalData from "../content/global-stories.canonical.json";
 import experienceData from "../content/experience-pilots.json";
 import coverData from "../content/experience-covers.json";
 import type { StoriesData, DemoData, Story, DemoRetelling, ExperienceData, StoryExperience, CoverData, CoverArtwork } from "./types";
 
 const tolstoy = (storiesData as StoriesData).stories;
 const world = (worldData as StoriesData).stories;
-export const stories = [...tolstoy, ...world];
+const globalCandidates = (globalData as StoriesData).stories;
+export const stories = [...tolstoy, ...world, ...globalCandidates];
 export const demos = (demoData as DemoData).items;
 export const demoNote = (demoData as DemoData).note;
 export const demoByStoryId = new Map<string, DemoRetelling>(demos.map((demo) => [demo.storyId, demo]));
@@ -36,6 +38,17 @@ function nonEmpty(value: string | null | undefined): value is string {
   return typeof value === "string" && value.trim().length > 0;
 }
 
+const languageDisplayNames = new Intl.DisplayNames(["en"], { type: "language" });
+export function languageLabel(language: string): string {
+  if (language === "hi") return "Hindi";
+  if (language === "en") return "English";
+  try {
+    return languageDisplayNames.of(language) || language;
+  } catch {
+    return language;
+  }
+}
+
 export function hasTextApproval(story: Story): boolean {
   return Boolean(
     story.text.status === "approved" &&
@@ -46,10 +59,40 @@ export function hasTextApproval(story: Story): boolean {
 }
 
 export function hasSensitivityApproval(story: Story): boolean {
+  const ageRange = story.ageRange;
+  const validAgeRange = Boolean(
+    ageRange &&
+    Number.isInteger(ageRange.min) &&
+    Number.isInteger(ageRange.max) &&
+    ageRange.min > 0 &&
+    ageRange.max >= ageRange.min
+  );
   return Boolean(
     story.editorial.ageGuidanceApproved === true &&
+    validAgeRange &&
     nonEmpty(story.editorial.sensitivityReviewedBy) &&
     nonEmpty(story.editorial.sensitivityReviewedAt)
+  );
+}
+
+export function hasLiteraryApproval(story: Story): boolean {
+  return Boolean(
+    nonEmpty(story.editorial.literaryReviewedBy) &&
+    nonEmpty(story.editorial.literaryReviewedAt)
+  );
+}
+
+export function hasCulturalApproval(story: Story): boolean {
+  return Boolean(
+    nonEmpty(story.editorial.culturalReviewedBy) &&
+    nonEmpty(story.editorial.culturalReviewedAt)
+  );
+}
+
+export function hasRequiredSpecialistReviews(story: Story): boolean {
+  return Boolean(
+    (story.editorial.literaryReviewRequired !== true || hasLiteraryApproval(story)) &&
+    (story.editorial.culturalReviewRequired !== true || hasCulturalApproval(story))
   );
 }
 
@@ -57,7 +100,8 @@ export function hasEditorialApproval(story: Story): boolean {
   return Boolean(
     story.editorial.publishReady === true &&
     hasTextApproval(story) &&
-    hasSensitivityApproval(story)
+    hasSensitivityApproval(story) &&
+    hasRequiredSpecialistReviews(story)
   );
 }
 

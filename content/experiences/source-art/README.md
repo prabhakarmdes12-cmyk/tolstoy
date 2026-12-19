@@ -6,4 +6,4 @@ These are editable/source-reference drafts, not reviewed, rights-cleared, or pub
 
 The PNGs are large working sources and are not loaded by the app. WebP derivatives are the browser-delivery assets.
 
-Generated catalog-cover JPEG masters and their review notes are preserved separately in `covers/`; see `covers/README.md` and `content/experiences/covers.json` for the complete 224/224 generated-draft inventory. Human review and clearance remain pending.
+Generated catalog-cover JPEG masters and their review notes are preserved separately in `covers/`; see `covers/README.md` and `content/experiences/covers.json` for the 224 registered existing-catalog drafts. The ten global candidates have no generated masters and use labeled placeholders with blocked batch-24 commissions, so current coverage is 224/234. Human review and clearance remain pending.

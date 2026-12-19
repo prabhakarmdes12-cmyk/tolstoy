@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
-import { getCoverArtwork, stories } from "../lib/content";
+import { getCoverArtwork, languageLabel, stories } from "../lib/content";
 import { isInteractiveTarget, hasKeyboardModifier } from "../lib/keyboard";
 import { usePlayer } from "../lib/playerContext";
 import type { DemoRetelling, Story, StoryExperience } from "../lib/types";
@@ -63,9 +63,9 @@ export function StoryGarden({ story, demo, experience, coverCaption, statusLabel
               <span className="eyebrow">{story.collection} · {mode === "listen" ? "Cinematic Listen" : "Illustrated Read"}</span>
               <h1 ref={headingRef} tabIndex={-1} className="garden-title" lang={story.language}>{title}</h1>
               <div className="card-meta garden-meta" aria-label="Story details summary">
-                <span className="pill">{story.language === "hi" ? "Hindi" : "English"}</span>
+                <span className="pill">{languageLabel(story.language)}</span>
                 <span className="pill">{story.theme}</span>
-                <span className="pill">{story.readingMinutesEstimate} min</span>
+                <span className="pill">~{story.readingMinutesEstimate} min</span>
               </div>
               <p className="garden-mode-note">
                 {mode === "listen" ? "Full-screen art, live narration highlighting, and bottom-docked controls." : "A calm, scrollable book with illustrations and clear scene breaks."}

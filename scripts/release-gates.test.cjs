@@ -14,6 +14,7 @@ function story() {
   return {
     id: "TEST-001",
     availability: "published",
+    ageRange: { min: 5, max: 10, note: "Test range" },
     text: { status: "approved", approvedText: "Approved text" },
     editorial: {
       publishReady: true,
@@ -63,6 +64,7 @@ test("canonical publication fails closed for missing or blank evidence", () => {
     (value) => { value.editorial.reviewedBy = null; },
     (value) => { value.editorial.sensitivityReviewedAt = ""; },
     (value) => { value.editorial.ageGuidanceApproved = false; },
+    (value) => { value.ageRange = null; },
     (value) => { value.rights.publishCleared = false; },
     (value) => { value.rights.jurisdiction = null; },
     (value) => { value.rights.clearanceBasis = " "; },
@@ -75,6 +77,25 @@ test("canonical publication fails closed for missing or blank evidence", () => {
     mutate(value);
     assert.equal(isPublished(value, undefined, undefined), false);
   }
+});
+
+test("flagged literary and cultural reviews fail closed until named evidence is complete", () => {
+  const value = story();
+  value.editorial.literaryReviewRequired = true;
+  value.editorial.culturalReviewRequired = true;
+  value.editorial.literaryReviewedBy = null;
+  value.editorial.literaryReviewedAt = null;
+  value.editorial.culturalReviewedBy = null;
+  value.editorial.culturalReviewedAt = null;
+  assert.equal(isPublished(value, undefined, undefined), false);
+
+  value.editorial.literaryReviewedBy = "Literary reviewer";
+  value.editorial.literaryReviewedAt = "2026-12-19";
+  assert.equal(isPublished(value, undefined, undefined), false);
+  value.editorial.culturalReviewedBy = "Cultural reviewer";
+  assert.equal(isPublished(value, undefined, undefined), false);
+  value.editorial.culturalReviewedAt = "2026-12-19";
+  assert.equal(isPublished(value, undefined, undefined), true);
 });
 
 test("adaptation clearance requires approved status and complete named evidence", () => {

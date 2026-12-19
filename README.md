@@ -12,18 +12,19 @@ This is an editorial and engineering prototype, **not a published library**.
 | --- | ---: |
 | Supplied source-package records | 104 |
 | World-fable import previews | 120 |
-| Total catalog records | 224 |
+| Provisional global-story candidates | 10 |
+| Total catalog records | 234 |
 | Demo adaptation drafts | 3 |
 | Illustrated listening prototypes | 3 |
 | Draft scene images / synthetic narration clips | 9 / 9 |
-| Generated cover drafts registered | 224 / 224 (generated drafts; review pending) |
+| Generated cover drafts registered | 224 / 234 (10 labeled placeholders; all reviews pending) |
 | Editorially approved | 0 |
 | Rights-cleared | 0 |
 | Published | 0 |
 
-The 104 source-package records comprise 103 Hindi Tolstoy-collection entries and `YAV-001`, separately credited to Yuri Averenkov. The world-fable file imports 120 of the 147 records preserved in `content/aesopFables.json`; it is not represented as a complete or rights-cleared Aesop edition.
+The 104 source-package records comprise 103 Hindi Tolstoy-collection entries and `YAV-001`, separately credited to Yuri Averenkov. The world-fable file imports 120 of the 147 records preserved in `content/aesopFables.json`; it is not represented as a complete or rights-cleared Aesop edition. Ten separate `GLB-*` records are provisional candidates toward the requested 100 additional world stories; 90 remain unsourced. Their titles are not finalized, all are English digital editions rather than native-language editions (`GLB-007` also preserves Zuni songs without verified inline language markup), and none has established “Tolstoy level” quality, cultural suitability, age appropriateness, or rights clearance. See [the global candidate register](docs/GLOBAL_STORY_PILOT.md).
 
-Three pilots include nine AI-generated draft WebP illustrations and nine revised synthetic MP3 narration clips with matching transcripts, seeking, replay, and speed controls. These are not human-reviewed or rights-cleared production assets. All 224 records have registered generated raster cover drafts with preserved JPEG sources and optimized WebPs. Generated-draft coverage is complete, but every cover still requires human art, editorial, cultural, accessibility, alt-text, and rights review; this is not publication clearance. The browser reader now has distinct cinematic **Listen** and illustrated book-style **Read** views with shared story position, sentence/seek controls, keyboard shortcuts, transcripts, and Previous/Next Story navigation. A short original sample-free synthesized intro draft starts only after user interaction and hands off to narration through coordinated audio events; music mute/volume controls are separate from narration. Device speech uses real boundary events for word highlighting when available. Recorded pilots label their progress-based follow-along as estimated and not word-aligned. Automatic advancement is off by default.
+Three pilots include nine AI-generated draft WebP illustrations and nine revised synthetic MP3 narration clips with matching transcripts, seeking, replay, and speed controls. These are not human-reviewed or rights-cleared production assets. Existing records have 224 registered generated raster cover drafts with preserved JPEG sources and optimized WebPs; the ten new candidates use labeled placeholders and blocked cover commissions. Coverage is therefore 224/234, not complete. Every cover still requires human art, editorial, cultural, accessibility, alt-text, and rights review; this is not publication clearance. The browser reader now has distinct cinematic **Listen** and illustrated book-style **Read** views with shared story position, sentence/seek controls, keyboard shortcuts, transcripts, and Previous/Next Story navigation. A short original sample-free synthesized intro draft starts only after user interaction and hands off to narration through coordinated audio events; music mute/volume controls are separate from narration. Device speech uses real boundary events for word highlighting when available. Recorded pilots label their progress-based follow-along as estimated and not word-aligned. Automatic advancement is off by default.
 
 ## Repository map
 
@@ -31,15 +32,16 @@ Three pilots include nine AI-generated draft WebP illustrations and nine revised
 - `catalog.csv`, `stories.json`, `all-stories.md` — supplied Tolstoy-package catalog and preserved source material.
 - `demo-retellings.json` — three supplied editorial demo adaptations.
 - `content/aesopFables.json` — preserved local source for the world-fable import preview.
+- `content/sources/global/` — curated global-candidate metadata, immutable raw XHTML, license files, and SHA-256 provenance.
 - `content/inventory.json` — derived audit of the 104-record supplied package.
-- `content/canonical/` — schema 2.0.0 canonical aggregates and derived per-story views.
-- `content/production/` — derived JSON/CSV production manifest covering all 224 records.
+- `content/canonical/` — schema 2.0.0 canonical aggregates and derived per-story views, including the separate global-candidate aggregate.
+- `content/production/` — derived JSON/CSV production manifest covering all 234 records.
 - `content/experiences/pilots.json` — separate prototype art, narration, transcript, credit, and interaction manifest.
 - `content/experiences/covers.json` — fail-closed generated-cover draft manifest; sources and review states remain separate from canonical clearance.
 - `content/experiences/source-art/covers/` and `cover-prompts/` — durable JPEG masters and reproducible batch commissions.
 - `scripts/` — import, derived-output, artwork-batch, manifest, validation, and `generate-intro-music.py` (deterministic original WAV synthesis) tools.
 - `app/` — Vite, React, and TypeScript prototype; optimized media is in `app/public/media/`, including the labeled synthetic `media/intro/dramatic-intro.wav` draft.
-- `docs/` — architecture, content audit, implementation status, and `NARRATION_PILOT.md` (recorded-narration plan only).
+- `docs/` — architecture, content audit, implementation status, `GLOBAL_STORY_PILOT.md` (provisional source/review register), and `NARRATION_PILOT.md` (recorded-narration plan only).
 
 ## Run and check
 
@@ -53,7 +55,7 @@ npm run build
 npm run dev
 ```
 
-The content validator checks source fidelity, unique IDs, canonical/app/per-story copy freshness, demo references, experience assets and transcripts, generated-cover sources/derivatives and review states, manifest consistency, and the encoded publication-evidence gates. `npm test` also runs negative gate fixtures, isolated JSON/CSV corruption tests, server-rendered smoke checks, and 38 jsdom interaction tests across 10 files, including browser/manifest parity for all 224 records, Listen/Read position preservation, boundary/estimated highlighting, intro handoff/cancellation, keyboard controls, Previous/Next Story navigation, and route-level landing-page, pilot-audio, language, and skip-target semantics. These tests do not replace real-browser playback, listening, visual, or assistive-technology review. Lint currently reports zero warnings and zero errors; see `docs/IMPLEMENTATION_STATUS.md` for the remaining engineering and human-review backlog.
+The content validator checks source fidelity, unique IDs, canonical/app/per-story copy freshness, global XHTML/title/paragraph and SHA-256 license/source correspondence, blocked cover commissions, demo references, experience assets and transcripts, generated-cover sources/derivatives and review states, manifest consistency, and the encoded publication-evidence gates. `npm test` also runs 18 Node tests covering negative gates, offline import, source-hash tampering, stale app copies, blocked cover registration, and isolated JSON/CSV corruption, plus server-rendered smoke checks and 39 jsdom interaction tests across 10 files. These include browser/manifest parity for all 234 records, Listen/Read position preservation, boundary/estimated highlighting, intro handoff/cancellation, keyboard controls, Previous/Next Story navigation, and route-level landing-page, pilot-audio, language, and skip-target semantics. These tests do not replace real-browser playback, listening, visual, or assistive-technology review. Lint currently reports zero warnings and zero errors; see `docs/IMPLEMENTATION_STATUS.md` for the remaining engineering and human-review backlog.
 
 ## Content workflow
 
@@ -69,6 +71,8 @@ node scripts/validate-content.cjs
 
 `node scripts/build-world-fables.cjs` reimports the first 120 records from the preserved Aesop source. It is not a routine build step and resets unapproved import metadata. It refuses to overwrite recorded editorial, rights, or media work unless `--force-reimport` is explicitly supplied after a deliberate migration review.
 
+`node scripts/build-global-stories.cjs` independently rebuilds the separate global-candidate aggregate from `content/sources/global/` after verifying exact commits, source/license hashes, titles, and paragraphs. It does not alter the Aesop source or aggregate and has the same protected-work refusal. `scripts/preserve-global-sources.py` is a networked curation tool, not a routine build step. A shared collection registry keeps sync, cover planning, validation, and production-manifest generation aware of every canonical aggregate.
+
 The production manifest preserves human planning priorities from the existing manifest and derives technical status from canonical records. Manifest inclusion, catalog availability, and demo availability do **not** imply publication.
 
 ## Literary, rights, and child-safety rules
@@ -80,7 +84,7 @@ The production manifest preserves human planning priorities from the existing ma
 - Historical or traditional authorship does not by itself clear a specific translation, transcription, edition, imported wording, illustration, or recording.
 - The live app is an editorial development preview. Do not publicly deploy preserved source previews or adaptations until applicable rights and editorial reviews are complete.
 - The original Tolstoy PDFs/scans are not present here. OCR may contain substitutions, omissions, and punctuation or line-break errors.
-- Some tales depict cruelty, animal deaths, or despair. Numeric age ranges remain suggestions until approved by named reviewers.
+- Some tales depict cruelty, animal deaths, domestic abuse, decapitation, colonial-era labels, religious material, or despair. Existing numeric age ranges remain suggestions until approved by named reviewers; new global candidates have `ageRange: null` until assessment. Literary and relevant cultural/community review are separately required and fail closed when flagged.
 - No accounts, ads, tracking, or manipulative rewards are enabled in this prototype. Automatic next-story playback is off by default.
 
 See [docs/CONTENT_AUDIT.md](docs/CONTENT_AUDIT.md) for source risks and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for technical boundaries.

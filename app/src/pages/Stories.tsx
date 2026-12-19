@@ -1,6 +1,6 @@
 import { useMemo, useState, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
-import { stories, stats, THEMES, COLLECTIONS, getDemo, getDisplayText } from "../lib/content";
+import { stories, stats, THEMES, COLLECTIONS, LANGUAGES, getDemo, getDisplayText, languageLabel } from "../lib/content";
 import { StoryCard } from "../components/StoryCard";
 
 export function Stories() {
@@ -30,7 +30,7 @@ export function Stories() {
       if (collection !== "all" && s.collection !== collection) return false;
       if (theme !== "all" && s.theme !== theme) return false;
       if (n) {
-        const hay = `${s.id} ${s.title.display} ${s.theme} ${s.author} ${s.collection} ${getDisplayText(s)}`.toLowerCase();
+        const hay = `${s.id} ${s.title.display} ${s.theme} ${s.author} ${s.collection} ${s.region || ""} ${s.tradition || ""} ${getDisplayText(s)}`.toLowerCase();
         if (!hay.includes(n)) return false;
       }
       return true;
@@ -44,7 +44,7 @@ export function Stories() {
           <div>
             <span className="eyebrow">The collection</span>
             <h1 className="story-title">Stories</h1>
-            <p>Explore {stories.length} records from the Tolstoy, Averenkov, and world-fable collections. Search titles, themes, or preserved text; each record keeps its source and review status attached.</p>
+            <p>Explore {stories.length} records from the Tolstoy, Averenkov, world-fable, and provisional world-story collections. Search titles, themes, regions, or preserved text; each record keeps its source and review status attached. New global candidates are not editorially finalized or publication-ready.</p>
             <p className="small">{current.approved} editorially approved · {current.rightsCleared} rights-cleared · {current.published} published</p>
           </div>
         </div>
@@ -65,8 +65,7 @@ export function Stories() {
             <label htmlFor="lang">Language</label>
             <select id="lang" value={lang} onChange={e=>setLang(e.target.value)}>
               <option value="all">All languages</option>
-              <option value="hi">Hindi</option>
-              <option value="en">English</option>
+              {LANGUAGES.map(language => <option key={language} value={language}>{languageLabel(language)}</option>)}
             </select>
           </div>
           <div className="field">
