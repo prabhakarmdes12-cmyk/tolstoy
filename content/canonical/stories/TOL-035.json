@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक मुर्सी हर दिन एक अंडा देती थी। उसकी मालकिन ने सोचा कि अगर वह उसे ज़्यादा खुराक देने लगे तो मुर्गी हर दिन दो अंडे देने लगेगी। उसने ऐसा ही किया। मुर्गी बेहद मोटी हो गयी और उसने अंडे देना बिल्कुल ही बन्द कर दिया।",
+    "sourceText": "एक मुर्सी हर दिन एक अंडा देती थी। उसकी मालकिन ने सोचा कि अगर वह उसे ज़्यादा खुराक देने लगे तो मुर्गी हर दिन दो अंडे देने लगेगी। उसने ऐसा ही किया। मुर्गी बेहद मोटी हो गयी और उसने अंडे देना बिल्कुल ही बन्द कर दिया।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

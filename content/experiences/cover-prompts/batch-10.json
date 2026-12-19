@@ -1,0 +1,92 @@
+{
+  "batchNumber": 10,
+  "items": [
+    {
+      "storyId": "TOL-088",
+      "title": "कंजूस",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A person looking thoughtfully at a locked wooden chest in a sparse room while a small empty bowl sits nearby, about wealth and its use, with no theft, money, or buried treasure. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A child thoughtfully beside a locked wooden chest and an empty bowl in a sparse room. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-089",
+      "title": "आदमी और कुत्ता",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A person and a dog sitting calmly beside a stone well in a sunny yard, about help and misunderstanding, with no falling, biting, or throwing. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A person and a dog sitting calmly beside a stone well. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-090",
+      "title": "कुत्ता और छड़ी",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A dog sitting beside a short wooden stick on the ground in a farmyard while hens remain safely behind a fence, about behavior and appearances, with no chasing or restraint. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A dog beside a wooden stick while hens remain behind a fence. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-091",
+      "title": "चरवाहा",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A shepherd standing on a hillside path with a small flock of sheep and looking toward the distance, about thoughtful promises, with no wolves, remains, or injury. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A shepherd on a hillside path with sheep, looking into the distance. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-092",
+      "title": "सूखी घास पर कुत्ता",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A dog resting on hay inside an open shelter while a cow stands calmly outside near a fence, about selfishness, with no lunging or conflict. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A dog resting on hay in a shelter while a cow stands outside. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-093",
+      "title": "भेड़िया और हड्डी",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A gray wolf walking along a forest path with a large bone-shaped chew toy held gently in its mouth while puppies play far away in a meadow, about self-control, with no chase, aggression, or real bone. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A wolf carrying a bone-shaped chew toy while puppies play far away. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-094",
+      "title": "कुत्ता और चोर",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A dog standing alert behind a garden gate while a stranger stands outside and a piece of bread lies untouched on the ground, about honesty and temptation, with no biting, attack, or entry. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A dog behind a gate while a stranger stands outside near untouched bread. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-095",
+      "title": "भेड़िया और घोड़ी",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A gray wolf standing outside a pasture fence while a mare and foal remain safely inside, about caution, with no treatment, kicking, or injury. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A wolf outside a pasture fence while two horses remain inside. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-096",
+      "title": "लोमड़ी और भेड़िया",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A red fox and a gray wolf sitting calmly together on a forest path, about choices and self-interest, with no fighting, weapons, or bared teeth. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A fox and a wolf sitting calmly together on a forest path. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-097",
+      "title": "हिरन और घोड़ा",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A deer and a horse standing peacefully together in an open meadow with an open gate behind them, about freedom and choices, with no bridle, saddle, chasing, or conflict. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A deer and a horse standing together in an open meadow. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    }
+  ],
+  "agentReview": {
+    "reviewedAt": "2026-12-18",
+    "registered": [
+      "TOL-088",
+      "TOL-089",
+      "TOL-090",
+      "TOL-091",
+      "TOL-092",
+      "TOL-093",
+      "TOL-094",
+      "TOL-095",
+      "TOL-096",
+      "TOL-097"
+    ],
+    "rejected": [],
+    "limitation": "Agent contact-sheet inspection only; not human art, cultural, accessibility, alt-text, editorial, or rights approval. Alt text was refined to match visible details."
+  }
+}

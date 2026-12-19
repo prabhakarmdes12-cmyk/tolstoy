@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक जंगली गधा किसी पालतू गधे के पास गया और उसकी ज़िन्दगी की तारीफ़ करते हुए कहने लगा कि उसका बदन कितना मुलायम है और उसे कितना बढ़िया चारा मिलता है। कुछ देर बाद जब पालतू गधे पर बहुत-सां बोक लाद दिया. गया और मालिक उसे डंडे से हांकने लंगाः तो जंगली गधा बोला :\n\n“नहीं, मेरे भाई, अब मुझे तुभसे ईर्ष्या नहीं हो रही है। मैं देख रहा हूं कि तुझे अपनी ऐसी ज़िन्दगी के लिये काफ़ी क़ीमत चुकानी पड़ती है।",
+    "sourceText": "एक जंगली गधा किसी पालतू गधे के पास गया और उसकी ज़िन्दगी की तारीफ़ करते हुए कहने लगा कि उसका बदन कितना मुलायम है और उसे कितना बढ़िया चारा मिलता है। कुछ देर बाद जब पालतू गधे पर बहुत-सां बोक लाद दिया. गया और मालिक उसे डंडे से हांकने लंगाः तो जंगली गधा बोला :\n\n“नहीं, मेरे भाई, अब मुझे तुभसे ईर्ष्या नहीं हो रही है। मैं देख रहा हूं कि तुझे अपनी ऐसी ज़िन्दगी के लिये काफ़ी क़ीमत चुकानी पड़ती है।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

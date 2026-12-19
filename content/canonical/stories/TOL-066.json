@@ -25,7 +25,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "किसी घर में बहुत अधिक चूहे हो गये। इस घर में एक बिल्ला आ गया और चूहों को पकड़ने लगा। चूहों ने देखा कि उनका बुरा हाल हो रहा है और वे आपस में कहने लगे\n\n“भाइयो, हम अब छत से नीचे नहीं जायेंगे और बिल्ला यहां नहीं पहुंच सकेगा! ”\n\nचहों ने जैसे ही नीचे जाना छोड़ दिया, वैसे ही बिल्ला यह सोचने लगा कि उनको कैसे चकमा दे। उसने एक चालाकी सोची। अपने एक पंजे से छत को सकड़कर वह नीचे की तरफ़ लटक गया और मुर्दा होने का ढोंग करने लगा। एक चूहा उसे ऐसे लटकता देखकर बोला\n\nनहीं, मेरे भाई! तू चाहे बोरी ही क्यों न बन जाये,\n\nमैं तो फिर भी तेरे क़रीब नहीं आऊंगा। ”",
+    "sourceText": "किसी घर में बहुत अधिक चूहे हो गये। इस घर में एक बिल्ला आ गया और चूहों को पकड़ने लगा। चूहों ने देखा कि उनका बुरा हाल हो रहा है और वे आपस में कहने लगे\n\n“भाइयो, हम अब छत से नीचे नहीं जायेंगे और बिल्ला यहां नहीं पहुंच सकेगा! ”\n\nचहों ने जैसे ही नीचे जाना छोड़ दिया, वैसे ही बिल्ला यह सोचने लगा कि उनको कैसे चकमा दे। उसने एक चालाकी सोची। अपने एक पंजे से छत को सकड़कर वह नीचे की तरफ़ लटक गया और मुर्दा होने का ढोंग करने लगा। एक चूहा उसे ऐसे लटकता देखकर बोला\n\nनहीं, मेरे भाई! तू चाहे बोरी ही क्यों न बन जाये,\n\nमैं तो फिर भी तेरे क़रीब नहीं आऊंगा। ”",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -42,13 +43,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

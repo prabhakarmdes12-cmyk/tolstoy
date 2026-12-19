@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "prototype_editorial_review_required",
+  "note": "Prototype only. AI-generated draft images and synthetic narration are not publication-cleared. Notice prompts and imagined endings are new editorial drafts, not original fable text. Canonical story approval and rights states are unchanged.",
+  "items": [
+    {
+      "storyId": "TOL-027",
+      "language": "hi",
+      "status": "prototype",
+      "publicationCleared": false,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "clearanceBasis": null,
+      "artCredit": "AI-generated draft illustration; human art, cultural, editorial, accessibility, and rights review pending.",
+      "cover": {
+        "src": "/media/pilots/TOL-027/scene-1.webp",
+        "alt": "Cover illustration of a black crow beside a terracotta pitcher with water deep inside in a sunny courtyard."
+      },
+      "narrator": {
+        "voiceId": "voice-00",
+        "label": "Synthetic prototype narrator",
+        "selection": "automatic_after_skipped_audition",
+        "note": "Synthetic voice voice-00; automatically assigned after the audition was skipped. Pronunciation, pacing, and quality are unreviewed."
+      },
+      "scenes": [
+        {
+          "demoSceneIndex": 0,
+          "image": {
+            "src": "/media/pilots/TOL-027/scene-1.webp",
+            "alt": "A black crow beside a terracotta pitcher with water deep inside in a sunny courtyard."
+          },
+          "audio": {
+            "src": "/media/pilots/TOL-027/scene-1.mp3",
+            "transcript": "दोपहर की धूप में एक कौवा पानी ढूँढता हुआ उड़ रहा था। एक बगीचे में उसे मिट्टी का घड़ा मिला। झाँककर देखा तो पानी तली में ही था—चोंच वहाँ तक नहीं पहुँचती थी।",
+            "status": "prototype_synthetic"
+          }
+        },
+        {
+          "demoSceneIndex": 1,
+          "image": {
+            "src": "/media/pilots/TOL-027/scene-2.webp",
+            "alt": "The crow drops a pebble into the pitcher as the water rises slightly."
+          },
+          "audio": {
+            "src": "/media/pilots/TOL-027/scene-2.mp3",
+            "transcript": "कौवा हार मानकर उड़ना नहीं चाहता था। उसने पास पड़े कंकड़ चुने और एक-एक करके घड़े में डालने लगा। हर कंकड़ के साथ पानी थोड़ा ऊपर आ जाता।",
+            "status": "prototype_synthetic"
+          }
+        },
+        {
+          "demoSceneIndex": 2,
+          "image": {
+            "src": "/media/pilots/TOL-027/scene-3.webp",
+            "alt": "The crow drinks as pebbles fill the pitcher and water reaches the rim."
+          },
+          "audio": {
+            "src": "/media/pilots/TOL-027/scene-3.mp3",
+            "transcript": "कौवे ने धैर्य से कंकड़ डालना जारी रखा। जब पानी उसकी पहुँच में आ गया, तब उसने भरपेट पानी पिया। जल्दबाज़ी के बजाय सोची-समझी कोशिश ने उसकी प्यास बुझाई।",
+            "status": "prototype_synthetic"
+          }
+        }
+      ],
+      "noticePrompts": [
+        "पहला कंकड़ डालने के बाद कौवे को क्या संकेत मिला होगा कि वह सही दिशा में है?",
+        "अगर आप कौवे होते, तो कंकड़ चुनने से पहले क्या देखते?"
+      ],
+      "imagination": {
+        "prompt": "अगर घड़े के पास कंकड़ न होते, तो कौवा पानी तक पहुँचने के लिए क्या कर सकता था?",
+        "choices": [
+          {
+            "label": "घड़े को झुकाने की कोशिश करता",
+            "result": "घड़ा इतना भारी था कि हिलता ही नहीं। कौवा थककर बैठ गया, तभी उसने पास बहती नाली की आवाज़ सुनी और उसके किनारे पहुँचकर पानी पी लिया।"
+          },
+          {
+            "label": "दूसरे पशुओं से मदद माँगता",
+            "result": "एक हिरण ने घड़े को सहारा दिया और खरगोश ने उसे झुकाया। सबने मिलकर पानी पिया; कौवे को समझ आया कि मदद माँगना भी एक उपाय है।"
+          }
+        ],
+        "disclaimer": "यह कल्पना का अभ्यास है; यह मूल कहानी का हिस्सा नहीं है।"
+      }
+    },
+    {
+      "storyId": "TOL-034",
+      "language": "hi",
+      "status": "prototype",
+      "publicationCleared": false,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "clearanceBasis": null,
+      "artCredit": "AI-generated draft illustration; human art, cultural, editorial, accessibility, and rights review pending.",
+      "cover": {
+        "src": "/media/pilots/TOL-034/scene-1.webp",
+        "alt": "Cover illustration of a tiny mouse crossing a sleeping golden lion's paw beneath a forest tree."
+      },
+      "narrator": {
+        "voiceId": "voice-00",
+        "label": "Synthetic prototype narrator",
+        "selection": "automatic_after_skipped_audition",
+        "note": "Synthetic voice voice-00; automatically assigned after the audition was skipped. Pronunciation, pacing, and quality are unreviewed."
+      },
+      "scenes": [
+        {
+          "demoSceneIndex": 0,
+          "image": {
+            "src": "/media/pilots/TOL-034/scene-1.webp",
+            "alt": "A tiny mouse crosses a sleeping golden lion's paw beneath a forest tree."
+          },
+          "audio": {
+            "src": "/media/pilots/TOL-034/scene-1.mp3",
+            "transcript": "घने जंगल में शेर पेड़ की छाँह में सो रहा था। खेलते-खेलते एक नन्हा चूहा उसके पंजे पर चढ़ गया। शेर की आँख खुली और उसने चूहे को पकड़ लिया।",
+            "status": "prototype_synthetic"
+          }
+        },
+        {
+          "demoSceneIndex": 1,
+          "image": {
+            "src": "/media/pilots/TOL-034/scene-2.webp",
+            "alt": "The mouse talks with the gently listening lion, who gives it space."
+          },
+          "audio": {
+            "src": "/media/pilots/TOL-034/scene-2.mp3",
+            "transcript": "चूहा बोला, “मुझे छोड़ दीजिए। कभी ज़रूरत पड़ी तो मैं भी आपके काम आ सकता हूँ।” शेर को नन्हे चूहे की बात पर हँसी आई, पर उसने उसे जाने दिया।",
+            "status": "prototype_synthetic"
+          }
+        },
+        {
+          "demoSceneIndex": 2,
+          "image": {
+            "src": "/media/pilots/TOL-034/scene-3.webp",
+            "alt": "The mouse nibbles a rope net to free the unhurt lion."
+          },
+          "audio": {
+            "src": "/media/pilots/TOL-034/scene-3.mp3",
+            "transcript": "कुछ दिनों बाद शेर शिकारियों के जाल में फँस गया। चूहे ने उसकी दहाड़ सुनी और रस्सियाँ कुतरने लगा। जाल खुलते ही शेर आज़ाद हो गया—जिसे वह छोटा समझता था, वही उसकी मदद कर बैठा।",
+            "status": "prototype_synthetic"
+          }
+        }
+      ],
+      "noticePrompts": [
+        "शेर ने चूहे को छोड़ने का फैसला करते समय क्या सोचा होगा?",
+        "जाल में फँसने के बाद शेर के लिए चूहे की मदद क्यों ज़रूरी थी?"
+      ],
+      "imagination": {
+        "prompt": "अगर शेर जाल में फँसने के बाद चूहे से मदद माँगता, तो कहानी कैसे बदलती?",
+        "choices": [
+          {
+            "label": "चूहा तुरंत मदद के लिए आता",
+            "result": "चूहा रस्सियाँ कुतर देता और दोनों साथ जंगल में लौटते। शेर पहली बार मदद माँगने में संकोच नहीं करता।"
+          },
+          {
+            "label": "चूहा एक योजना बताता",
+            "result": "चूहा शेर को शांत रहने को कहता और रस्सी का ढीला सिरा ढूँढता। दोनों मिलकर जाल खोलते हैं; इस बार समाधान साझेदारी से निकलता है।"
+          }
+        ],
+        "disclaimer": "यह कल्पना का अभ्यास है; यह मूल कहानी का हिस्सा नहीं है।"
+      }
+    },
+    {
+      "storyId": "TOL-076",
+      "language": "hi",
+      "status": "prototype",
+      "publicationCleared": false,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "clearanceBasis": null,
+      "artCredit": "AI-generated draft illustration; human art, cultural, editorial, accessibility, and rights review pending.",
+      "cover": {
+        "src": "/media/pilots/TOL-076/scene-1.webp",
+        "alt": "Cover illustration of a confident hare and a calm tortoise at the start of a forest path."
+      },
+      "narrator": {
+        "voiceId": "voice-00",
+        "label": "Synthetic prototype narrator",
+        "selection": "automatic_after_skipped_audition",
+        "note": "Synthetic voice voice-00; automatically assigned after the audition was skipped. Pronunciation, pacing, and quality are unreviewed."
+      },
+      "scenes": [
+        {
+          "demoSceneIndex": 0,
+          "image": {
+            "src": "/media/pilots/TOL-076/scene-1.webp",
+            "alt": "A confident hare and a calm tortoise at the start of a forest path."
+          },
+          "audio": {
+            "src": "/media/pilots/TOL-076/scene-1.mp3",
+            "transcript": "खरगोश अपनी तेज चाल पर घमंड करता था। कछुए ने जब दौड़ का प्रस्ताव रखा, तो खरगोश तुरंत तैयार हो गया। जंगल के रास्ते पर दोनों के बीच दौड़ तय हुई।",
+            "status": "prototype_synthetic"
+          }
+        },
+        {
+          "demoSceneIndex": 1,
+          "image": {
+            "src": "/media/pilots/TOL-076/scene-2.webp",
+            "alt": "The hare rests under a tree while the tortoise steadily follows the path."
+          },
+          "audio": {
+            "src": "/media/pilots/TOL-076/scene-2.mp3",
+            "transcript": "शुरू होते ही खरगोश दूर निकल गया। जीत पक्की मानकर वह पेड़ के नीचे आराम करने लगा। उधर कछुआ रुके बिना, धीरे-धीरे वही रास्ता पार करता रहा।",
+            "status": "prototype_synthetic"
+          }
+        },
+        {
+          "demoSceneIndex": 2,
+          "image": {
+            "src": "/media/pilots/TOL-076/scene-3.webp",
+            "alt": "The tortoise crosses the finish ribbon as the hare approaches behind."
+          },
+          "audio": {
+            "src": "/media/pilots/TOL-076/scene-3.mp3",
+            "transcript": "खरगोश की नींद खुली तो कछुआ मंज़िल के पास था। वह तेजी से दौड़ा, पर देर हो चुकी थी। कछुआ पहले पहुँच गया—लगातार चलना तेज शुरुआत से आगे निकल गया।",
+            "status": "prototype_synthetic"
+          }
+        }
+      ],
+      "noticePrompts": [
+        "खरगोश ने आराम करने का फैसला कब और क्यों किया होगा?",
+        "कछुए के लिए सबसे मुश्किल क्या रहा होगा—धीमी चाल या खरगोश का मज़ाक?"
+      ],
+      "imagination": {
+        "prompt": "अगर खरगोश बीच में सोता नहीं, तो दौड़ का अंत कैसे बदलता?",
+        "choices": [
+          {
+            "label": "खरगोश पहले पहुँचता",
+            "result": "खरगोश मंज़िल पार कर लेता, पर कछुए की लगातार चाल देखकर समझता कि जीत ही दौड़ का एकमात्र मकसद नहीं थी।"
+          },
+          {
+            "label": "दोनों साथ पहुँचते",
+            "result": "खरगोश अपनी गति कम करके कछुए के साथ चलता। दोनों एक साथ मंज़िल पर पहुँचते और इस बार दौड़ दोस्ती में बदल जाती।"
+          }
+        ],
+        "disclaimer": "यह कल्पना का अभ्यास है; यह मूल कहानी का हिस्सा नहीं है।"
+      }
+    }
+  ]
+}

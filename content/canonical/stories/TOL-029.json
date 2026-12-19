@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक लड़का भेड़ों का रेवड़ चराता था। उसने मानों यह मानते हुए कि उसे भेड़िया दिखाई दिया है, चिल्लाना शुरू किया:\n\n“मदद करो, भेडिया आ गया, भेड़िया आ गया!”\n\nकिसान भागकर आये और उन्होंने देखा कि लड़के ने भूठ बोला है। लड़के ने दो-तीन बार ऐसे ही किया और अगली बार सचमुच ही भेड़िया आ गया।\n\nलड़का चिल्लाने लगा:\n\n“जल्दी से भागकर आओ, जल्दी से, भेड़िया आ गया!\n\nकिसानों ने सोचा कि वह पहले की तरह इस बार भी उन्हें धोखा दे रहा है और इसलिये कोई -भी उसकी मदद को नहीं आया। भेडिये ने देखा कि उसके लिये डरने की कोई बात नहीं है और उसने सारी भेड़ें मार डालीं।",
+    "sourceText": "एक लड़का भेड़ों का रेवड़ चराता था। उसने मानों यह मानते हुए कि उसे भेड़िया दिखाई दिया है, चिल्लाना शुरू किया:\n\n“मदद करो, भेडिया आ गया, भेड़िया आ गया!”\n\nकिसान भागकर आये और उन्होंने देखा कि लड़के ने भूठ बोला है। लड़के ने दो-तीन बार ऐसे ही किया और अगली बार सचमुच ही भेड़िया आ गया।\n\nलड़का चिल्लाने लगा:\n\n“जल्दी से भागकर आओ, जल्दी से, भेड़िया आ गया!\n\nकिसानों ने सोचा कि वह पहले की तरह इस बार भी उन्हें धोखा दे रहा है और इसलिये कोई -भी उसकी मदद को नहीं आया। भेडिये ने देखा कि उसके लिये डरने की कोई बात नहीं है और उसने सारी भेड़ें मार डालीं।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

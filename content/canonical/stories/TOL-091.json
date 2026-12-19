@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "किसी चरवाहे की एक भेड़ गुम हो गयी। वह ढूंढ़ता रहा, ढूंढ़ता रहा, मगर भेड़ उसे कहीं नहीं मिली। वह प्रार्थना - करने लगा और उसने भगवान को यह वचन दिया कि अगर उसे चोर मिल जायेंगे तो वह गिरजे में जाकर दस कोपेक की मोमबत्ती जलायेगा। अगले दिन वह जंगल में गया और वहां\n\nउसे भेड़िये दिखाई दिये। वे उसकी भेड़ का बचा-बचाया मांस खा रहे थे। चोर तो अब उसके सामने थे। लेकिन जैसे ही भेड़िये उस पर भपटे, वैसे ही वह भगवान का नाम जपता हुआ यह वचन देने लगा कि अगर भेड़िये उसकी जान नहीं लेंगे तो वह गिरजे में जाकर एक रूबल की मोमबत्ती जलायेगा।",
+    "sourceText": "किसी चरवाहे की एक भेड़ गुम हो गयी। वह ढूंढ़ता रहा, ढूंढ़ता रहा, मगर भेड़ उसे कहीं नहीं मिली। वह प्रार्थना - करने लगा और उसने भगवान को यह वचन दिया कि अगर उसे चोर मिल जायेंगे तो वह गिरजे में जाकर दस कोपेक की मोमबत्ती जलायेगा। अगले दिन वह जंगल में गया और वहां\n\nउसे भेड़िये दिखाई दिये। वे उसकी भेड़ का बचा-बचाया मांस खा रहे थे। चोर तो अब उसके सामने थे। लेकिन जैसे ही भेड़िये उस पर भपटे, वैसे ही वह भगवान का नाम जपता हुआ यह वचन देने लगा कि अगर भेड़िये उसकी जान नहीं लेंगे तो वह गिरजे में जाकर एक रूबल की मोमबत्ती जलायेगा।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

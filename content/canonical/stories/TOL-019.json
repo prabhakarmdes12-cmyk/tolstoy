@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक बार जानवरों ने बन्दर को अपना मुखिया चुन लिया। लोमड़ी ने उसके पास जाकर कहा:\n\n“तुम तो अब हमारे मुखिया हो, मैं तुम्हारी कुछ सेवा करना चाहती हूं--मुझे जंगल में एक खज़ाना मिल गया है। मेरे साथ चलो, मैं तुम्हें दिखा देती हूं। ”\n\nबन्दर बहुत खुश हुआ और लोमड़ी के पीछे-पीछे चल दिया। लोमड़ी उसे एक फंदे के पास ले गयी और बोली :\n\n“यह रहा खज़ाना, खुद ही ले लो, तुम्हारे बिना मैंने तो इसे छूना भी नहीं चाहा। ”\n\nबन्दर ने फंदे में अपना पंजा डाला और फंस गया। तब लोमड़ी भागकर गयी, सभी जानवरों को बुला लायी और बन्दर की तरफ़ इशारा करते हुए बोली :\n\n“देखो तो, तुमने कैसा मुखिया चुना है। उसे तो ज़रा भी अक्ल नहीं है, फंदे में फंस गया है।”",
+    "sourceText": "एक बार जानवरों ने बन्दर को अपना मुखिया चुन लिया। लोमड़ी ने उसके पास जाकर कहा:\n\n“तुम तो अब हमारे मुखिया हो, मैं तुम्हारी कुछ सेवा करना चाहती हूं--मुझे जंगल में एक खज़ाना मिल गया है। मेरे साथ चलो, मैं तुम्हें दिखा देती हूं। ”\n\nबन्दर बहुत खुश हुआ और लोमड़ी के पीछे-पीछे चल दिया। लोमड़ी उसे एक फंदे के पास ले गयी और बोली :\n\n“यह रहा खज़ाना, खुद ही ले लो, तुम्हारे बिना मैंने तो इसे छूना भी नहीं चाहा। ”\n\nबन्दर ने फंदे में अपना पंजा डाला और फंस गया। तब लोमड़ी भागकर गयी, सभी जानवरों को बुला लायी और बन्दर की तरफ़ इशारा करते हुए बोली :\n\n“देखो तो, तुमने कैसा मुखिया चुना है। उसे तो ज़रा भी अक्ल नहीं है, फंदे में फंस गया है।”",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

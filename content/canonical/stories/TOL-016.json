@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक आदमी ने दूसरे से बहस करते हुए कहा कि वह बहुत ज़्यादा पानी पी सकता है। वह बोला:\n\n“मैं तो समुद्र ही पी सकता हूं।\n\n“ नहीं पी सकते।\n\n“पी सकता हूं। बेशक शर्त लगा लो। मैं एक हजार रूबलों की शर्त लगाने को तैयार हूं कि पूरा समुद्र ही पी जाऊंगा।\n\nअगली सुबह को इस आदमी से कहा गया:\n\n“या तो तुम जाकर सागर को पियो या एक हज़ार रूबल दो!\n\nइस आदमी ने जवाब दिया:\n\n“मैंने समुद्र पी की बात कही थी और उसे पी भी जाऊंगा। लेकिन मैंने सभी नदियां पीने को नहीं कहा था। सारी नदियों और नालों के पानी को समुद्र में जाने से रोक दो और तब मैं समुद्र को पी जाऊंगा। ”",
+    "sourceText": "एक आदमी ने दूसरे से बहस करते हुए कहा कि वह बहुत ज़्यादा पानी पी सकता है। वह बोला:\n\n“मैं तो समुद्र ही पी सकता हूं।\n\n“ नहीं पी सकते।\n\n“पी सकता हूं। बेशक शर्त लगा लो। मैं एक हजार रूबलों की शर्त लगाने को तैयार हूं कि पूरा समुद्र ही पी जाऊंगा।\n\nअगली सुबह को इस आदमी से कहा गया:\n\n“या तो तुम जाकर सागर को पियो या एक हज़ार रूबल दो!\n\nइस आदमी ने जवाब दिया:\n\n“मैंने समुद्र पी की बात कही थी और उसे पी भी जाऊंगा। लेकिन मैंने सभी नदियां पीने को नहीं कहा था। सारी नदियों और नालों के पानी को समुद्र में जाने से रोक दो और तब मैं समुद्र को पी जाऊंगा। ”",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

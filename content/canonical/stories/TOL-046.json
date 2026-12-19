@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक बार एंक हिरौटे ने हिरन से कहा:\n\n“दादा, तुम तो कुत्तों से कहीं बड़े और ज़्यादा फुरतीले भी हो। इसके अलावा तुम्हारे इतने बड़े-बड़े सींग हैं जिनसे' तुम अपनी रक्षा कर सकते हो। फिर तुम कुत्तों से इतना अधिक क्यों डरते हो?\n\nहिरन हंस पड़ा और बोला:\n\n“तुम बिल्कुल ठीक कह रहे हो, मेरे बच्चे। मुसीबत सिर्फ़ इतनी है कि मैं जैसे ही कुत्तों की भूंक सुनता हूं, वैसे ही कुछ सोचे बिना भागने लगता हुं।",
+    "sourceText": "एक बार एंक हिरौटे ने हिरन से कहा:\n\n“दादा, तुम तो कुत्तों से कहीं बड़े और ज़्यादा फुरतीले भी हो। इसके अलावा तुम्हारे इतने बड़े-बड़े सींग हैं जिनसे' तुम अपनी रक्षा कर सकते हो। फिर तुम कुत्तों से इतना अधिक क्यों डरते हो?\n\nहिरन हंस पड़ा और बोला:\n\n“तुम बिल्कुल ठीक कह रहे हो, मेरे बच्चे। मुसीबत सिर्फ़ इतनी है कि मैं जैसे ही कुत्तों की भूंक सुनता हूं, वैसे ही कुछ सोचे बिना भागने लगता हुं।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

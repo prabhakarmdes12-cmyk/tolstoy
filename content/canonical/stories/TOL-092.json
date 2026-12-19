@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक कुत्ता सायबान में सूखी घास पर लेटा हुआ था। एक गाय का घास खाने को मन हुआ, वह सायबान में गयी, उसने सूखी घास के ढेर के पास जाकर उसमें अपना सिर घुसेड़ दिया और जैसे ही घास से मुँह भरा, वैसे ही कुत्ता गुरति हुए उस पर भपटा। गाय वहां से दूर हट गयी और बोली : ह॒\n\n“न तो खुद खाता है और न मुझे ही खाने देता है।”",
+    "sourceText": "एक कुत्ता सायबान में सूखी घास पर लेटा हुआ था। एक गाय का घास खाने को मन हुआ, वह सायबान में गयी, उसने सूखी घास के ढेर के पास जाकर उसमें अपना सिर घुसेड़ दिया और जैसे ही घास से मुँह भरा, वैसे ही कुत्ता गुरति हुए उस पर भपटा। गाय वहां से दूर हट गयी और बोली : ह॒\n\n“न तो खुद खाता है और न मुझे ही खाने देता है।”",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

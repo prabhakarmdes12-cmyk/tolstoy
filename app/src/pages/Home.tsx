@@ -1,31 +1,50 @@
-﻿import { Link } from "react-router-dom";
-import { stories, stats } from "../lib/content";
+import { Link } from "react-router-dom";
+import { stories, stats, experiences, getStory, hasExperienceClearance } from "../lib/content";
 import { StoryCard } from "../components/StoryCard";
+import { StoryArtwork } from "../components/StoryCover";
 
 export function Home() {
-  const s = stats();
-  const featured = ["TOL-027","TOL-034","TOL-076"].map(id => stories.find(x=>x.id===id)).filter(Boolean) as typeof stories;
+  const current = stats();
+  const featured = experiences.flatMap((experience) => {
+    const story = getStory(experience.storyId);
+    return story ? [story] : [];
+  });
+  const heroStory = featured[0] ?? stories[0];
+  const heroExperience = experiences.find((experience) => experience.storyId === heroStory.id);
+  const heroCleared = hasExperienceClearance(heroExperience);
+  const draftExperienceCount = experiences.filter((experience) => !hasExperienceClearance(experience)).length;
+
   return (
     <>
       <section className="hero">
         <div className="shell hero-grid">
           <div>
-            <span className="eyebrow">A reading garden for children</span>
-            <h1>Tolstoy’s Story Garden</h1>
-            <p className="lead">Short moral stories for gentle reading and read-aloud time. Includes the Tolstoy collection (cataloged with rights/review status) plus 120 public-domain world fables for seamless listening across the library.</p>
+            <span className="eyebrow">Classic tales for curious children</span>
+            <h1>Story Garden</h1>
+            <p className="lead">Read, listen, and talk about classic fables—at your own pace, in Hindi or English.</p>
             <div className="btn-row">
-              <Link className="btn" to="/stories">Explore the stories</Link>
-              <Link className="btn btn-secondary" to="/stories?demo=1">Try demo experiences</Link>
+              <Link className="btn" to="/stories">Browse stories</Link>
+              <Link className="btn btn-secondary" to={`/stories/${heroStory.id}`}>{heroExperience ? "Open the illustrated pilot" : "Start reading"}</Link>
             </div>
-            <div className="stat-row" aria-label="Collection status">
-              <div className="stat"><span className="stat-num">{s.total}</span><span className="stat-label">Stories available</span></div>
-              <div className="stat"><span className="stat-num">{s.demo}</span><span className="stat-label">Demo experiences</span></div>
-              <div className="stat"><span className="stat-num">{s.approved}</span><span className="stat-label">Approved for publish</span></div>
+            <div className="stat-row" role="group" aria-label="Collection summary">
+              <div className="stat"><span className="stat-num">{current.total}</span><span className="stat-label">Story records</span></div>
+              <div className="stat"><span className="stat-num">2</span><span className="stat-label">Languages</span></div>
+              <div className="stat"><span className="stat-num">{current.illustratedPrototypes}</span><span className="stat-label">Illustrated pilots</span></div>
             </div>
+            <p className="small hero-status">Development preview · {current.approved} approved · {current.rightsCleared} rights-cleared · {current.published} published</p>
           </div>
-          <div className="hero-note">
-            <h2 style={{fontSize:"1.25rem"}}>Built with care</h2>
-            <p>Tolstoy originals are public domain, but this edition’s translation/scans/illustrations are not rights-cleared. OCR drafts are shown only as unverified source material. World fables are public-domain imports. No accounts, no ads, no tracking.</p>
+          <div className="hero-stack">
+            <div className="hero-visual">
+              <StoryArtwork story={heroStory} eager />
+              <div className="hero-visual-caption">
+                <span>{heroCleared ? "Illustrated experience" : "Illustrated draft · synthetic voice"}</span>
+                <strong>{heroStory.title.display}</strong>
+                <small>{heroExperience?.scenes.length ?? 0} scenes · read, listen, play</small>
+              </div>
+            </div>
+            <div className="hero-note">
+              <p><strong>{draftExperienceCount} pilot{draftExperienceCount === 1 ? "" : "s"} still in review.</strong> Draft art and synthetic narration are labeled. No accounts, ads, or tracking. <Link to="/about">Source and rights notes</Link>.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -34,13 +53,13 @@ export function Home() {
         <div className="shell">
           <div className="section-head">
             <div>
-              <span className="eyebrow">Start here</span>
-              <h2>Demo story experiences</h2>
-              <p>Three complete, child-friendly editorial demo scripts with scene-by-scene reading, a question, and a small activity. Clearly labeled as demo adaptations — not verified translations.</p>
+              <span className="eyebrow">Step inside a story</span>
+              <h2>Illustrated pilots</h2>
+              <p>Three fables with scene art, synthetic narration, activities, and conversation prompts. {draftExperienceCount} of {experiences.length} remain uncleared editorial drafts.</p>
             </div>
           </div>
           <div className="grid-3">
-            {featured.map(story => <StoryCard key={story.id} story={story} />)}
+            {featured.map((story) => <StoryCard key={story.id} story={story} />)}
           </div>
         </div>
       </section>
@@ -48,16 +67,16 @@ export function Home() {
       <section className="section section-alt">
         <div className="shell grid-3">
           <div className="card">
-            <h3>Listen seamlessly</h3>
-            <p>Press Play on any story and keep listening while you browse. Device read-aloud works across the whole library (voice availability depends on your device).</p>
+            <h3>Read at your pace</h3>
+            <p>Choose a voice and speed, replay a sentence, use keyboard shortcuts, or set a sleep timer. Preferences stay on this device.</p>
           </div>
           <div className="card">
-            <h3>Honest content status</h3>
-            <p>Every story shows whether it is a draft, imported, in review, or approved. Unavailable media is never faked.</p>
+            <h3>Play with the story</h3>
+            <p>Sequence pictures, solve a small activity, and imagine another ending. No points, streaks, or automatic advance.</p>
           </div>
           <div className="card">
-            <h3>Growing library</h3>
-            <p>A data-driven engine supports the full catalog and world-fable collection without per-story hardcoded pages.</p>
+            <h3>Know the source</h3>
+            <p>Source text, adaptations, artwork, and recordings have separate review labels. <Link to="/about">See how clearance works</Link>.</p>
           </div>
         </div>
       </section>

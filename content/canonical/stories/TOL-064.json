@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "किसी बूढ़े ने एक बार जंगल में लकड़ियां काटीं, उनका गठ्ठा बनाया और घर ले चला। उसे बहुत दूर जाना था, वह बुरी तरह-थक गया, उसने गट्ठा नीचे रख दिया और बोला: “काश , मुझे मौत आ जाये। / मौत उसके सामने आकर खड़ी हो गयी और बोली: “मैं आ गयी, तुम क्या चाहते हो, बाबा? ” , बूढ़ा डर गया और कहने लगा: “तुम मेरा यह गद्ठा उठा ले चलो।",
+    "sourceText": "किसी बूढ़े ने एक बार जंगल में लकड़ियां काटीं, उनका गठ्ठा बनाया और घर ले चला। उसे बहुत दूर जाना था, वह बुरी तरह-थक गया, उसने गट्ठा नीचे रख दिया और बोला: “काश , मुझे मौत आ जाये। / मौत उसके सामने आकर खड़ी हो गयी और बोली: “मैं आ गयी, तुम क्या चाहते हो, बाबा? ” , बूढ़ा डर गया और कहने लगा: “तुम मेरा यह गद्ठा उठा ले चलो।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

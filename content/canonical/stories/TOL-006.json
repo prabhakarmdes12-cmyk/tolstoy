@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "दो मुर्गे गोबर के एक ढेर के क़रीब आपस में लड़ रहे थे। एक मुर्गा ज़्यादा ताक़तवर था, उसने दूसरे को हराकर गोबर के ढेर से दूर भगा दिया। सारी मुर्मिय्रां इस मुर्गे के गिर्द जमा होकर उसकी तारीफ़ करने लगीं। इस मुर्से ने चाहा कि दूसरे अहाते में भी सभी के बीच उसकी शक्ति और ख्याति की धूम मच जाये। इसलिये वह सायबान की छत पर चढ़ गया, उसने अपने पंख फड़फड़ाये और ऊंची आवाज़ में चिल्ला उठा:\n\n“सभी मुझे बहुत ध्यान से देखें, मैंने दूसरे मुर्गे को पीटकर भगा दिया है। दुनिया के किसी भी दूसरे मुर्गे में इतनी ताक़त नहीं है।\n\nमुर्गा अभी यह कह ही रहा था कि एक उक़ाब आया, उसने भापट्टा मारकर मुर्गे को नीचे गिरा दिया, उसके बदन में अपने पंजे गड़ाये और उसे अपने घोंसले में उठा ले गया।",
+    "sourceText": "दो मुर्गे गोबर के एक ढेर के क़रीब आपस में लड़ रहे थे। एक मुर्गा ज़्यादा ताक़तवर था, उसने दूसरे को हराकर गोबर के ढेर से दूर भगा दिया। सारी मुर्मिय्रां इस मुर्गे के गिर्द जमा होकर उसकी तारीफ़ करने लगीं। इस मुर्से ने चाहा कि दूसरे अहाते में भी सभी के बीच उसकी शक्ति और ख्याति की धूम मच जाये। इसलिये वह सायबान की छत पर चढ़ गया, उसने अपने पंख फड़फड़ाये और ऊंची आवाज़ में चिल्ला उठा:\n\n“सभी मुझे बहुत ध्यान से देखें, मैंने दूसरे मुर्गे को पीटकर भगा दिया है। दुनिया के किसी भी दूसरे मुर्गे में इतनी ताक़त नहीं है।\n\nमुर्गा अभी यह कह ही रहा था कि एक उक़ाब आया, उसने भापट्टा मारकर मुर्गे को नीचे गिरा दिया, उसके बदन में अपने पंजे गड़ाये और उसे अपने घोंसले में उठा ले गया।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

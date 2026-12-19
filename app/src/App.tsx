@@ -1,4 +1,4 @@
-﻿import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Suspense, lazy } from "react";
 import { Header, Footer } from "./components/Layout";
 import { PlayerProvider } from "./lib/player";
@@ -15,7 +15,7 @@ export default function App() {
     <BrowserRouter>
       <PlayerProvider>
         <Header />
-        <main id="main">
+        <main id="main" tabIndex={-1}>
           <Suspense fallback={<section className="section"><div className="shell">Loading…</div></section>}>
             <Routes>
               <Route path="/" element={<Home />} />

@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक लोमड़ी ने सारस को अपने यहां खाने पर बुलाया और चौंडी तदतरी में दलिया डालकर उसके सामने रख दिया। सारस अपनी लम्बी चोंच से कुछ भी नहीं खा पाया और लोसड़ी खुद ही सारा दलिया चाट-चाटकर खा गयी। अगले दिन सारस ने लोमड़ी को- अपने घर आमन्त्रित किया और तंग मुंहवाली सुराही में शोरबा डालकर लोमड़ी के सामने पेश कर\n\nदिया। लोमड़ी सुराही में अपनी थूथनी नहीं घुसेड़ सकी, लेकिन सारस ने अपनी पूरी गर्दन उसमें डालकर खुद ही सारा शोरबा पी लिया।",
+    "sourceText": "एक लोमड़ी ने सारस को अपने यहां खाने पर बुलाया और चौंडी तदतरी में दलिया डालकर उसके सामने रख दिया। सारस अपनी लम्बी चोंच से कुछ भी नहीं खा पाया और लोसड़ी खुद ही सारा दलिया चाट-चाटकर खा गयी। अगले दिन सारस ने लोमड़ी को- अपने घर आमन्त्रित किया और तंग मुंहवाली सुराही में शोरबा डालकर लोमड़ी के सामने पेश कर\n\nदिया। लोमड़ी सुराही में अपनी थूथनी नहीं घुसेड़ सकी, लेकिन सारस ने अपनी पूरी गर्दन उसमें डालकर खुद ही सारा शोरबा पी लिया।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

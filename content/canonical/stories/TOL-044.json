@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक गुह-स्वामिनी अपनी नौकरानियों को रात को ही जगा देती और जैसे ही मुर्गा बांग देता, वैसे ही उन्हें काम में जुटा देती। नौकरानियों को यह अच्छा नहीं लगता था और इसलिये उन्होंने मुर्गे को मार डालने का इरादा बनाया, ताकि वह मालकिन को जगाया न करे। उन्होंने उसे मार डाला, लेकिन इससे उनकी हालत और भी ख़राब हो गयी। मालकिन इस डर से कि कहीं देर तक सोती न रह जाये, और भी जल्दी उठने तथा नौकरानियों को पहले से भी जल्दी जग्राने लगी।",
+    "sourceText": "एक गुह-स्वामिनी अपनी नौकरानियों को रात को ही जगा देती और जैसे ही मुर्गा बांग देता, वैसे ही उन्हें काम में जुटा देती। नौकरानियों को यह अच्छा नहीं लगता था और इसलिये उन्होंने मुर्गे को मार डालने का इरादा बनाया, ताकि वह मालकिन को जगाया न करे। उन्होंने उसे मार डाला, लेकिन इससे उनकी हालत और भी ख़राब हो गयी। मालकिन इस डर से कि कहीं देर तक सोती न रह जाये, और भी जल्दी उठने तथा नौकरानियों को पहले से भी जल्दी जग्राने लगी।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

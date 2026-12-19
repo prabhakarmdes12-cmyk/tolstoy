@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "किसी किसान ने सारसों को पकड़ने के लिये जाल बिछाया, क्योंकि वे उसके द्वारा बोये गये बीजों को खा जाते थे। जाल में सारस और उनके साथ एक लक़लक़ भी फंस गया।\n\nलक़लक़ ने किसान से कहा:\n\n“तुम मुझे तो छोड़ दो, क्योंकि मैं सारस नहीं, लक़लक़ हैं। हम तो सबसे ज़्यादा सम्मानित पक्षी हैं। मैं तो तुम्हारे\n\nपिता के घर की छत पर रहता हूं। फिर मेरे पंखों से भी यह\n\nस्पष्ट है कि मैं सारस नहीं हूं। ”\n\nकिसान ने जवाब दिया: ॥॒\n\n“मैंने तुझे सारसों के साथ पकड़ा है और उन्हीं के साथ तुम्हारी गर्दन भी कादूंगा।",
+    "sourceText": "किसी किसान ने सारसों को पकड़ने के लिये जाल बिछाया, क्योंकि वे उसके द्वारा बोये गये बीजों को खा जाते थे। जाल में सारस और उनके साथ एक लक़लक़ भी फंस गया।\n\nलक़लक़ ने किसान से कहा:\n\n“तुम मुझे तो छोड़ दो, क्योंकि मैं सारस नहीं, लक़लक़ हैं। हम तो सबसे ज़्यादा सम्मानित पक्षी हैं। मैं तो तुम्हारे\n\nपिता के घर की छत पर रहता हूं। फिर मेरे पंखों से भी यह\n\nस्पष्ट है कि मैं सारस नहीं हूं। ”\n\nकिसान ने जवाब दिया: ॥॒\n\n“मैंने तुझे सारसों के साथ पकड़ा है और उन्हीं के साथ तुम्हारी गर्दन भी कादूंगा।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

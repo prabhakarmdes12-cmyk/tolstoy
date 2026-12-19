@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक कौबे ने यह देखा कि कबूतरों को खूब अच्छी तरह से खिलाया-पिलाया जाता है। उसने अपने को सफ़ेद रंग से रंग लिया और कबूतरखाने में चला गया। कबूतरों ने शुरू में यह सोचा कि वह उनके जैसा ही कबूतर है और उसे अपने दरबे में आ जाने दिया। लेकिन कौवा यह भूलकर कि वह कबूतर बना. हुआ, कौवे की तरह ही कांय-कांय करने लगा। तब कबतरों ने चोंच मार-मारकर उसे भगा दिया। कौवा अपने कौवों के बीच वापस लौटा, लेकिन कौवे यह देखकर कि वह सफ़ेद रंग का है, उससे डर गये और उन्होंने भी उसे दूर भगा दिया।",
+    "sourceText": "एक कौबे ने यह देखा कि कबूतरों को खूब अच्छी तरह से खिलाया-पिलाया जाता है। उसने अपने को सफ़ेद रंग से रंग लिया और कबूतरखाने में चला गया। कबूतरों ने शुरू में यह सोचा कि वह उनके जैसा ही कबूतर है और उसे अपने दरबे में आ जाने दिया। लेकिन कौवा यह भूलकर कि वह कबूतर बना. हुआ, कौवे की तरह ही कांय-कांय करने लगा। तब कबतरों ने चोंच मार-मारकर उसे भगा दिया। कौवा अपने कौवों के बीच वापस लौटा, लेकिन कौवे यह देखकर कि वह सफ़ेद रंग का है, उससे डर गये और उन्होंने भी उसे दूर भगा दिया।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

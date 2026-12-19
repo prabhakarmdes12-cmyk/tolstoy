@@ -1,12 +1,86 @@
-# Story Garden content package
+# Story Garden
 
-- `catalog.csv`: all 104 entries (103 Tolstoy-collection tales; one separate Averenkov story), source pages, suggested themes, editorial and rights status.
-- `stories.json`: full page-level raw OCR, lightly cleaned draft, author, title, references, and suggested themes. IDs distinguish repeated titles. The PDF page number is the viewer's 1-based page number; the printed pages refer to the book pages, including illustrations within a story's range.
-- `all-stories.md` and `stories/`: readable draft transcripts. The Hindi OCR has word substitutions, punctuation mistakes, line-break artifacts and possible missing text. No claim of verified transcription is made. English OCR has some manual corrections but still needs a final comparison.
-- `demo-retellings.json`: three new child-friendly Hindi scripts, interactive prompts and answer keys, separately labeled as editorial adaptations.
+A prototype children’s literary library beginning with the supplied Tolstoy collection and growing toward a multilingual, accessible home for stories worth passing on.
 
-## Before publication
-Tolstoy died in 1910; his original texts are generally public domain in India. However, this does not establish the rights in this Hindi translation, the 2010 edition, or its illustrations. The other book credits Yuri Averenkov and contains a 1973 English translation copyright notice. Check the rights and jurisdiction, or create independent translations/retellings from verified public-domain originals and commission original artwork. Do not publish the OCR or scans until rights and editorial review are complete.
+**[VISION.md](VISION.md) is the governing product, editorial, and engineering document.** Read it before changing content states, publication behavior, architecture, or design.
 
-## Implementation
-Suggested content pipeline: verified source → original/cleared narration text → scene segmentation → editorial and age-suitability review → narration and captions → original illustrations → accessible interaction → publication. Some tales depict cruelty, animal deaths or despair; provide parent review for younger children. No accounts or personal data are needed for the first version.
+## Current status — 2026-12-19
+
+This is an editorial and engineering prototype, **not a published library**.
+
+| Measure | Count |
+| --- | ---: |
+| Supplied source-package records | 104 |
+| World-fable import previews | 120 |
+| Total catalog records | 224 |
+| Demo adaptation drafts | 3 |
+| Illustrated listening prototypes | 3 |
+| Draft scene images / synthetic narration clips | 9 / 9 |
+| Generated cover drafts registered | 224 / 224 (generated drafts; review pending) |
+| Editorially approved | 0 |
+| Rights-cleared | 0 |
+| Published | 0 |
+
+The 104 source-package records comprise 103 Hindi Tolstoy-collection entries and `YAV-001`, separately credited to Yuri Averenkov. The world-fable file imports 120 of the 147 records preserved in `content/aesopFables.json`; it is not represented as a complete or rights-cleared Aesop edition.
+
+Three pilots include nine AI-generated draft WebP illustrations and nine revised synthetic MP3 narration clips with matching transcripts, seeking, replay, and speed controls. These are not human-reviewed or rights-cleared production assets. All 224 records have registered generated raster cover drafts with preserved JPEG sources and optimized WebPs. Generated-draft coverage is complete, but every cover still requires human art, editorial, cultural, accessibility, alt-text, and rights review; this is not publication clearance. The browser reader now supports sentence replay/navigation, highlighting, keyboard shortcuts, a sleep timer, and locally saved settings. Automatic advancement is off by default.
+
+## Repository map
+
+- `VISION.md` — mission, responsibilities, release gates, architecture principles, and milestones.
+- `catalog.csv`, `stories.json`, `all-stories.md` — supplied Tolstoy-package catalog and preserved source material.
+- `demo-retellings.json` — three supplied editorial demo adaptations.
+- `content/aesopFables.json` — preserved local source for the world-fable import preview.
+- `content/inventory.json` — derived audit of the 104-record supplied package.
+- `content/canonical/` — schema 2.0.0 canonical aggregates and derived per-story views.
+- `content/production/` — derived JSON/CSV production manifest covering all 224 records.
+- `content/experiences/pilots.json` — separate prototype art, narration, transcript, credit, and interaction manifest.
+- `content/experiences/covers.json` — fail-closed generated-cover draft manifest; sources and review states remain separate from canonical clearance.
+- `content/experiences/source-art/covers/` and `cover-prompts/` — durable JPEG masters and reproducible batch commissions.
+- `scripts/` — import, derived-output, artwork-batch, manifest, and validation tools.
+- `app/` — Vite, React, and TypeScript prototype; optimized media is in `app/public/media/`.
+- `docs/` — architecture, content audit, implementation status, and `NARRATION_PILOT.md` (recorded-narration plan only).
+
+## Run and check
+
+```bash
+node scripts/validate-content.cjs
+cd app
+npm ci
+npm test
+npm run lint
+npm run build
+npm run dev
+```
+
+The content validator checks source fidelity, unique IDs, canonical/app/per-story copy freshness, demo references, experience assets and transcripts, generated-cover sources/derivatives and review states, manifest consistency, and the encoded publication-evidence gates. `npm test` also runs negative gate fixtures, isolated JSON/CSV corruption tests, server-rendered smoke checks, and 28 jsdom interaction tests across 9 files, including browser/manifest parity for all 224 records and route-level landing-page, pilot-audio, language, and skip-target semantics. These tests do not replace real-browser playback, listening, visual, or assistive-technology review. Lint currently reports zero warnings and zero errors; see `docs/IMPLEMENTATION_STATUS.md` for the remaining engineering and human-review backlog.
+
+## Content workflow
+
+Canonical aggregates are the source of truth. Do not edit `app/src/content/` or per-story derived views independently.
+
+After an intentional canonical or experience-manifest change:
+
+```bash
+node scripts/sync-content-outputs.cjs
+node scripts/build-production-manifest.cjs
+node scripts/validate-content.cjs
+```
+
+`node scripts/build-world-fables.cjs` reimports the first 120 records from the preserved Aesop source. It is not a routine build step and resets unapproved import metadata. It refuses to overwrite recorded editorial, rights, or media work unless `--force-reimport` is explicitly supplied after a deliberate migration review.
+
+The production manifest preserves human planning priorities from the existing manifest and derives technical status from canonical records. Manifest inclusion, catalog availability, and demo availability do **not** imply publication.
+
+## Literary, rights, and child-safety rules
+
+- Preserved OCR and born-digital imports are stored as `text.sourceText` with an explicit `sourceType`; they are not approved literature.
+- Approved editorial text is separate and requires named human review.
+- Rights clearance requires reviewer, date, jurisdiction, and basis for the actual text/edition/media assets.
+- Publication also requires sensitivity and age review, cleared narration and illustrations, accessibility review, artistic-quality review, and passing release checks. Automation checks recorded evidence; it does not grant human approval or authorize deployment.
+- Historical or traditional authorship does not by itself clear a specific translation, transcription, edition, imported wording, illustration, or recording.
+- The live app is an editorial development preview. Do not publicly deploy preserved source previews or adaptations until applicable rights and editorial reviews are complete.
+- The original Tolstoy PDFs/scans are not present here. OCR may contain substitutions, omissions, and punctuation or line-break errors.
+- Some tales depict cruelty, animal deaths, or despair. Numeric age ranges remain suggestions until approved by named reviewers.
+- No accounts, ads, tracking, or manipulative rewards are enabled in this prototype. Automatic next-story playback is off by default.
+
+See [docs/CONTENT_AUDIT.md](docs/CONTENT_AUDIT.md) for source risks and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for technical boundaries.

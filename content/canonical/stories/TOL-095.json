@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "किसी भेड़िये ने एक बछेरे को खाना चाहा। वह घोड़ों के भुंड के पास गया और बोला:\n\n“क्यां बात है कि तुम्हारा एक बछेरा लंगड़ाता है? शायद तुम्हें उसका इलाज करना नहीं आता? हम भेड़ियों के पास एक ऐसी दवाई है कि कभी कोई लंगड़ायेगा ही नहीं।\n\nएक घोड़ी ने पूछा : हु\n\n“तो तू इलाज करना जानता है?”\n\n“ बेशक जानता हूं। ”\n\n“जरा मेरी पिछली दायीं टांग का इलाज कर दे, मेरे सुम में दर्द हो रहा है।\n\nभेड़िया घोड़ी के करीब गया और जैसे ही वह उसकी पिछली टांग के नज़दीक हुआ, वैसे ही उसने ऐसे ज़ोर से उसे लात मारी कि उसके सारे दांत टूट गये।",
+    "sourceText": "किसी भेड़िये ने एक बछेरे को खाना चाहा। वह घोड़ों के भुंड के पास गया और बोला:\n\n“क्यां बात है कि तुम्हारा एक बछेरा लंगड़ाता है? शायद तुम्हें उसका इलाज करना नहीं आता? हम भेड़ियों के पास एक ऐसी दवाई है कि कभी कोई लंगड़ायेगा ही नहीं।\n\nएक घोड़ी ने पूछा : हु\n\n“तो तू इलाज करना जानता है?”\n\n“ बेशक जानता हूं। ”\n\n“जरा मेरी पिछली दायीं टांग का इलाज कर दे, मेरे सुम में दर्द हो रहा है।\n\nभेड़िया घोड़ी के करीब गया और जैसे ही वह उसकी पिछली टांग के नज़दीक हुआ, वैसे ही उसने ऐसे ज़ोर से उसे लात मारी कि उसके सारे दांत टूट गये।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक खरगोश और कछुए में बहस हो गयी कि कौन ज़्यादा तेज दौड़ता है। उन्होंने डेढ़ किलोमीटर तक दौड़ लगाने का फ़ैसला किया। खरगोश तो फ़ौरन ही कछुए से आगे निकल गया “मुझे उतावली करने की क्या ज़रूरत है? मैं थोड़ी देर बैठकर आराम कर सकता हूं।” वह बैठ गया और उसे नींद आ गयी। लेकिन कछुआ लगातार रेंगता रहा, रेंगता रहा और जब खरगोश की आंख खुली तो कछुआ डेढ़ किलोमीटर तक की मंजिल तय भी कर चुका था।",
+    "sourceText": "एक खरगोश और कछुए में बहस हो गयी कि कौन ज़्यादा तेज दौड़ता है। उन्होंने डेढ़ किलोमीटर तक दौड़ लगाने का फ़ैसला किया। खरगोश तो फ़ौरन ही कछुए से आगे निकल गया “मुझे उतावली करने की क्या ज़रूरत है? मैं थोड़ी देर बैठकर आराम कर सकता हूं।” वह बैठ गया और उसे नींद आ गयी। लेकिन कछुआ लगातार रेंगता रहा, रेंगता रहा और जब खरगोश की आंख खुली तो कछुआ डेढ़ किलोमीटर तक की मंजिल तय भी कर चुका था।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,18 +42,25 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "demo_script_available",
     "template": "sequence_the_race",
     "demoScriptId": "TOL-076"
   },
-  "availability": "catalog_only"
+  "availability": "demo_available"
 }

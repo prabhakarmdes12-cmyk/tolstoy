@@ -1,0 +1,75 @@
+{
+  "batchNumber": 2,
+  "items": [
+    {
+      "storyId": "TOL-009",
+      "title": "तीतर और लोमड़ी",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A partridge perched alertly on a tree branch while a red fox waits on the grass below, a quiet forest edge. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A partridge on a branch above a fox waiting on the grass. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-010",
+      "title": "भेड़िया और कुत्ता",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A thin gray wolf meeting a well-fed dog with a collar near a village gate, the wolf looking toward open fields, about freedom. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A thin wolf and a collared dog near a village gate and open fields. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-011",
+      "title": "तूफ़ान में नाव",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A small fishing boat on a river under a dramatic but non-threatening storm sky, an elderly fisherman rowing carefully toward shore. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "An elderly fisherman rowing a small boat toward shore under a stormy sky. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-012",
+      "title": "मोटा हो जानेवाला चूहा",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A comically round mouse pausing at a tiny hole in a pantry wall, shelves with grain behind, gentle humor about moderation. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A round mouse pausing at a tiny hole in a pantry wall. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-013",
+      "title": "चुहिया और मेढकी",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A small mouse on a pond bank talking with a green frog in the water, lily pads and reeds, both safe and comfortable in their own habitat. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A mouse on a pond bank talking with a frog in the water among lily pads. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-014",
+      "title": "मेढकी, चुहिया और बाज़",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A green frog and a small mouse standing calmly at opposite sides of a sunny meadow while a hawk flies high far above, no conflict or capture. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A frog and a mouse in a meadow with a hawk far overhead. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-015",
+      "title": "गांव और शहर का चूहा",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A modest village mouse and a city mouse sharing a table with simple grains and a small cup, one rustic window and one city window in the background. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A village mouse and a city mouse sharing a simple meal. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-016",
+      "title": "समुद्र, नदियां और नाले",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. Two thoughtful men talking beside a flowing river with the wide sea visible in the distance, gestures suggesting a clever argument about water. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "Two men talking beside a river with the sea in the distance. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-017",
+      "title": "उक़ाब और लोमड़ी",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. An eagle resting in a high pine nest while a mother fox and her cub sit safely together on the forest floor below, no fire or capture. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "An eagle in a pine nest above a mother fox and cub. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-018",
+      "title": "बिल्ली और लोमड़ी",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A cat safely on a tree branch and a fox on a quiet path, with dogs far behind a fence, a calm moment about practical wisdom. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A cat on a branch and a fox on a path with dogs behind a fence. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    }
+  ]
+}

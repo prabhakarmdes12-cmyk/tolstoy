@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक सांड भील के पास चला ग्रया। वहां मेढक-मेढकियां थे। एक मेढक को तो उसने कुचल भी डाला और बाक़ी पानी में भाग गये। एक मेढकी का बच्चा अपनी मां के पास गया और बोला:\n\n“ओह, मां, कितना बड़ा जानवर देखा है मैंने ---दिल में दहशत पैदा करता है।”\n\n“” क्या मुभसे भी बड़ा है?” मां ने पूछा।\n\n“कहीं बड़ा। ”\n\nबूढ़ी मेढकी ने अपने को फुला लिया और पूछा:\n\n“क्या वह अब भी मुभसे बड़ा है?”\n\n“हां, बड़ा है।”\n\nमेढकी ने अपने को और फुला लिया।\n\n“क्या वह अब भी मुभसे बड़ा है?”\n\n“हां, बड़ा है। अपने को फुलाते हुए बेशक फट जाओ, लेकिन सांड के बराबर नहीं हो सकेगी। ”\n\nबूढ़ी भेढकी ने पूरा ज़ोर लगाकर अपने को फुलाया और फट ग्रयी।",
+    "sourceText": "एक सांड भील के पास चला ग्रया। वहां मेढक-मेढकियां थे। एक मेढक को तो उसने कुचल भी डाला और बाक़ी पानी में भाग गये। एक मेढकी का बच्चा अपनी मां के पास गया और बोला:\n\n“ओह, मां, कितना बड़ा जानवर देखा है मैंने ---दिल में दहशत पैदा करता है।”\n\n“” क्या मुभसे भी बड़ा है?” मां ने पूछा।\n\n“कहीं बड़ा। ”\n\nबूढ़ी मेढकी ने अपने को फुला लिया और पूछा:\n\n“क्या वह अब भी मुभसे बड़ा है?”\n\n“हां, बड़ा है।”\n\nमेढकी ने अपने को और फुला लिया।\n\n“क्या वह अब भी मुभसे बड़ा है?”\n\n“हां, बड़ा है। अपने को फुलाते हुए बेशक फट जाओ, लेकिन सांड के बराबर नहीं हो सकेगी। ”\n\nबूढ़ी भेढकी ने पूरा ज़ोर लगाकर अपने को फुलाया और फट ग्रयी।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

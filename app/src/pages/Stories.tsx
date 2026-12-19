@@ -1,9 +1,10 @@
-﻿import { useMemo, useState, useEffect } from "react";
+import { useMemo, useState, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
-import { stories, THEMES, COLLECTIONS, getDemo } from "../lib/content";
+import { stories, stats, THEMES, COLLECTIONS, getDemo, getDisplayText } from "../lib/content";
 import { StoryCard } from "../components/StoryCard";
 
 export function Stories() {
+  const current = stats();
   const [params, setParams] = useSearchParams();
   const [q, setQ] = useState(params.get("q") || "");
   const [lang, setLang] = useState(params.get("lang") || "all");
@@ -29,7 +30,7 @@ export function Stories() {
       if (collection !== "all" && s.collection !== collection) return false;
       if (theme !== "all" && s.theme !== theme) return false;
       if (n) {
-        const hay = `${s.id} ${s.title.display} ${s.theme} ${s.author} ${s.collection} ${s.text.ocrDraft}`.toLowerCase();
+        const hay = `${s.id} ${s.title.display} ${s.theme} ${s.author} ${s.collection} ${getDisplayText(s)}`.toLowerCase();
         if (!hay.includes(n)) return false;
       }
       return true;
@@ -42,8 +43,9 @@ export function Stories() {
         <div className="section-head">
           <div>
             <span className="eyebrow">The collection</span>
-            <h1 style={{fontSize:"clamp(1.8rem,4vw,2.8rem)"}}>Stories</h1>
-            <p>Browse {stories.length} stories. Search by title, theme, or text. Tolstoy-collection items remain OCR drafts unless reviewed/cleared; world fables are public-domain imports marked for editorial review. Demo experiences include an adaptation layer.</p>
+            <h1 className="story-title">Stories</h1>
+            <p>Explore {stories.length} records from the Tolstoy, Averenkov, and world-fable collections. Search titles, themes, or preserved text; each record keeps its source and review status attached.</p>
+            <p className="small">{current.approved} editorially approved · {current.rightsCleared} rights-cleared · {current.published} published</p>
           </div>
         </div>
 
@@ -78,7 +80,7 @@ export function Stories() {
             <label htmlFor="demo">Show</label>
             <select id="demo" value={demoOnly?"demo":"all"} onChange={e=>setDemoOnly(e.target.value==="demo")}>
               <option value="all">All stories</option>
-              <option value="demo">Demo experiences only</option>
+              <option value="demo">Demo adaptations</option>
             </select>
           </div>
         </div>

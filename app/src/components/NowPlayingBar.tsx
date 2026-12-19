@@ -1,24 +1,31 @@
-﻿import { Link } from "react-router-dom";
-import { usePlayer } from "../lib/player";
+import { Link } from "react-router-dom";
+import { usePlayer } from "../lib/playerContext";
 import { getStory } from "../lib/content";
 
 export function NowPlayingBar() {
   const p = usePlayer();
   if (!p.storyId) return null;
   const story = getStory(p.storyId);
+  const stateLabel = p.state === "playing" ? "Listening" : p.state === "paused" ? "Paused" : p.state === "ended" ? "Finished" : "Stopped";
+
   return (
     <div className="now-playing" role="region" aria-label="Now playing">
       <div className="shell now-playing-inner">
         <div className="now-playing-meta">
-          <span className="pill pill-forest">Listening</span>
+          <span className="pill pill-forest" role="status" aria-live="polite" aria-atomic="true">{stateLabel}</span>
           <Link to={`/stories/${p.storyId}`} className="now-playing-title">{story?.title.display || p.storyId}</Link>
-          <span className="small">{p.percent}% {p.state === "playing" ? "· playing" : p.state === "paused" ? "· paused" : p.state === "ended" ? "· finished" : ""}</span>
+          <span className="small">{p.percent}%{p.sleepRemaining !== null ? ` · sleep ${Math.ceil(p.sleepRemaining / 60)} min` : ""}</span>
         </div>
-        <div className="now-playing-controls">
-          <button className="btn btn-secondary btn-sm" onClick={p.prevStory}>Prev</button>
-          {p.state === "playing" ? <button className="btn btn-sm" onClick={p.pause}>Pause</button> : <button className="btn btn-sm" onClick={() => p.playStory(p.storyId!)}>{p.state==="paused"?"Resume":"Play"}</button>}
-          <button className="btn btn-secondary btn-sm" onClick={p.stop}>Stop</button>
-          <button className="btn btn-secondary btn-sm" onClick={p.nextStory}>Next</button>
+        <div className="now-playing-controls" role="group" aria-label="Mini-player controls">
+          <button className="btn btn-secondary btn-sm" type="button" onClick={p.previousSentence} disabled={p.cursor === 0} aria-label="Previous sentence">− sentence</button>
+          <button className="btn btn-secondary btn-sm" type="button" onClick={p.replaySentence} aria-label="Replay current sentence">Replay</button>
+          {p.state === "playing" ? (
+            <button className="btn btn-sm" type="button" onClick={p.pause}>Pause</button>
+          ) : (
+            <button className="btn btn-sm" type="button" onClick={() => p.playStory(p.storyId!)}>{p.state === "paused" ? "Resume" : "Play"}</button>
+          )}
+          <button className="btn btn-secondary btn-sm" type="button" onClick={p.nextSentence} disabled={p.cursor >= p.chunks.length - 1} aria-label="Next sentence">+ sentence</button>
+          <button className="btn btn-secondary btn-sm" type="button" onClick={p.stop}>Stop</button>
         </div>
       </div>
     </div>

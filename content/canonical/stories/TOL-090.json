@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक कुत्ता मुर्म़ियों का पीछा करने लगा। उसके मालिक ने उसके गले में एक छड़ी बांध दी, ताकि वह मुर्गियों का शिकार न कर सके। तब कुत्ता सारे अहाते में यह .छड़ी दिखाता और सबसे यह कहता फिरता रहा :\n\n“देखो तो मेरा मालिक मुके कितना अधिक प्यार करता है। दूसरे कुत्तों से मुझे अलग करने के लिये उसने मेरे गले में छड़ी बांध दी है।",
+    "sourceText": "एक कुत्ता मुर्म़ियों का पीछा करने लगा। उसके मालिक ने उसके गले में एक छड़ी बांध दी, ताकि वह मुर्गियों का शिकार न कर सके। तब कुत्ता सारे अहाते में यह .छड़ी दिखाता और सबसे यह कहता फिरता रहा :\n\n“देखो तो मेरा मालिक मुके कितना अधिक प्यार करता है। दूसरे कुत्तों से मुझे अलग करने के लिये उसने मेरे गले में छड़ी बांध दी है।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

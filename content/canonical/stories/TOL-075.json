@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक खरगोश कुत्तों से बचकर जंगल में भाग गया। जंगल में उसे चैन मिला, लेकिन चूंकि बहुत ज़्यादा डर गया था, इसलिये उसने और भी अधिक अच्छी तरह से छिप जाना चाहा। वह कोई और भी गहरी जगह ढूंढ़ने लगा, एक खडडु में पेड़ों के भुरभुट में घुस गया, मगर वहां एक भेड़िया छिपा हुआ था जिसने उसे दबोच लिया। “दायद यह ठीक ही कहा जाता है,” खरगोश ने सोचा, “कि जो है, उसी से सब्र करना चाहिये। मैं ज़्यादा अच्छी तरह से छिपना चाहता था, इसलिये मारा ही गया। ”",
+    "sourceText": "एक खरगोश कुत्तों से बचकर जंगल में भाग गया। जंगल में उसे चैन मिला, लेकिन चूंकि बहुत ज़्यादा डर गया था, इसलिये उसने और भी अधिक अच्छी तरह से छिप जाना चाहा। वह कोई और भी गहरी जगह ढूंढ़ने लगा, एक खडडु में पेड़ों के भुरभुट में घुस गया, मगर वहां एक भेड़िया छिपा हुआ था जिसने उसे दबोच लिया। “दायद यह ठीक ही कहा जाता है,” खरगोश ने सोचा, “कि जो है, उसी से सब्र करना चाहिये। मैं ज़्यादा अच्छी तरह से छिपना चाहता था, इसलिये मारा ही गया। ”",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

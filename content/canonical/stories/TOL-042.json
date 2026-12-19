@@ -25,7 +25,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "शेर ने मेढकी को बहुत ज़ोर से टरटराते सुनकर यह सोचा कि ज़रूर कोई बहुत बड़ा जानवर है जो ऐसे शोर मचा रहा है। वह कुछ देर तक इन्तज़ार करता रहा और तब उसने एक मेढकी को दलदल में से बाहर आते देखा। शेर ने अपने पंजे से उसे कुचल डाला :\n\n“देखो तो ज़रा-सी मेढकी ने ही मुझे डरा दिया।”",
+    "sourceText": "शेर ने मेढकी को बहुत ज़ोर से टरटराते सुनकर यह सोचा कि ज़रूर कोई बहुत बड़ा जानवर है जो ऐसे शोर मचा रहा है। वह कुछ देर तक इन्तज़ार करता रहा और तब उसने एक मेढकी को दलदल में से बाहर आते देखा। शेर ने अपने पंजे से उसे कुचल डाला :\n\n“देखो तो ज़रा-सी मेढकी ने ही मुझे डरा दिया।”",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -42,13 +43,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

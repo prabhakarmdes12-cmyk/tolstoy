@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "शेर, गधा और लोमड़ी क्षिकार को गये। उन्होंने बहुत-से जानवर मार डाले और तब शेर ने गधे से उन्हें बांटने को कहा। गधे ने उन्हें तीन बराबर हिस्सों में बांट दिया \"और बोला :\n\n“अब अपना-अपना हिस्सा ले लो!”\n\nशेर आग-बबूला हो उठा, गधे को खा गया और उसने लोमड़ी से जानवरों को बांटने को कहा। लोमड़ी ने सभी जानवरों का एक ढेर बना दिया और अपने लिये उनका बहुत थोड़ा-सा हिस्सा रख लिया। शेर ने यह देखा और बोला :\n\n“बड़ी समभदार है तू तो! किसने तुझे ऐसे अच्छे ढंग से बंटवारा करना सिखाया है?”\n\nलोमड़ी ने जवाब दिया:\n\n“गधे का जो हाल हुआ है, वह तो मैंने देखा था।”",
+    "sourceText": "शेर, गधा और लोमड़ी क्षिकार को गये। उन्होंने बहुत-से जानवर मार डाले और तब शेर ने गधे से उन्हें बांटने को कहा। गधे ने उन्हें तीन बराबर हिस्सों में बांट दिया \"और बोला :\n\n“अब अपना-अपना हिस्सा ले लो!”\n\nशेर आग-बबूला हो उठा, गधे को खा गया और उसने लोमड़ी से जानवरों को बांटने को कहा। लोमड़ी ने सभी जानवरों का एक ढेर बना दिया और अपने लिये उनका बहुत थोड़ा-सा हिस्सा रख लिया। शेर ने यह देखा और बोला :\n\n“बड़ी समभदार है तू तो! किसने तुझे ऐसे अच्छे ढंग से बंटवारा करना सिखाया है?”\n\nलोमड़ी ने जवाब दिया:\n\n“गधे का जो हाल हुआ है, वह तो मैंने देखा था।”",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

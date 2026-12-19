@@ -1,0 +1,78 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import React from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { MemoryRouter, Route, Routes } from "react-router-dom";
+import { createServer } from "vite";
+
+const appRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const repoRoot = path.resolve(appRoot, "..");
+const readJson = (relativePath) => JSON.parse(fs.readFileSync(path.join(repoRoot, relativePath), "utf8"));
+const h = React.createElement;
+const vite = await createServer({
+  root: appRoot,
+  server: { middlewareMode: true },
+  appType: "custom",
+  logLevel: "error",
+});
+
+try {
+  const { DemoExperience } = await vite.ssrLoadModule("/src/components/DemoExperience.tsx");
+  const { StoryCard } = await vite.ssrLoadModule("/src/components/StoryCard.tsx");
+  const { StoryPage } = await vite.ssrLoadModule("/src/pages/Story.tsx");
+  const { Home } = await vite.ssrLoadModule("/src/pages/Home.tsx");
+  const { PlayerProvider } = await vite.ssrLoadModule("/src/lib/player.tsx");
+  const demos = readJson("content/canonical/demo-retellings.canonical.json").items;
+  const experiences = readJson("content/experiences/pilots.json").items;
+  const stories = readJson("content/canonical/stories.canonical.json").stories;
+  const world = readJson("content/canonical/world-fables.canonical.json").stories;
+
+  for (const experience of experiences) {
+    const demo = demos.find((item) => item.storyId === experience.storyId);
+    assert.ok(demo, `${experience.storyId} needs a demo for render smoke`);
+    const html = renderToStaticMarkup(h(DemoExperience, { demo, experience }));
+    for (const expected of [
+      "<audio",
+      'type="range"',
+      "Transcript &amp; narration note",
+      "Picture detective",
+      "Imagine another ending",
+      "What do you notice?",
+      experience.scenes[0].image.src,
+      experience.scenes[0].audio.src,
+    ]) {
+      assert.ok(html.includes(expected), `${experience.storyId} render missing ${expected}`);
+    }
+    console.log(`RENDER OK ${experience.storyId}: art, audio controls, transcript, sequence, reflection, imagination`);
+  }
+
+  const pilot = stories.find((item) => item.id === "TOL-027");
+  assert.ok(pilot, "TOL-027 pilot is missing");
+  for (const story of [pilot, world[0]]) {
+    assert.ok(story, "Smoke-test story is missing");
+    const card = renderToStaticMarkup(h(MemoryRouter, null, h(StoryCard, { story })));
+    assert.ok(card.includes("story-cover"), `${story.id} card has no artwork`);
+    const page = renderToStaticMarkup(
+      h(PlayerProvider, null,
+        h(MemoryRouter, { initialEntries: [`/stories/${story.id}`] },
+          h(Routes, null, h(Route, { path: "/stories/:id", element: h(StoryPage) }))
+        )
+      )
+    );
+    assert.ok(page.includes(story.title.display), `${story.id} page title missing`);
+    if (story.id !== pilot.id) {
+      assert.ok(page.includes("Replay sentence"), `${story.id} reader replay control missing`);
+      assert.ok(page.includes("Sleep timer"), `${story.id} reader sleep timer missing`);
+      assert.ok(page.includes("Keyboard shortcuts"), `${story.id} reader shortcuts missing`);
+    }
+    console.log(`RENDER OK ${story.id}: card and story route`);
+  }
+
+  const home = renderToStaticMarkup(h(MemoryRouter, null, h(Home)));
+  assert.ok(home.includes("Illustrated pilots"), "Home illustrated-pilot section missing");
+  console.log("RENDER OK Home: illustrated hero and pilot cards");
+} finally {
+  await vite.close();
+}

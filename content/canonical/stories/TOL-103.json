@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक बार सूरज और हवा में यह बहस हो गयी कि उनमें से कौन एक आदमी के कपड़े पहले उतरवाने में सफल होता है। हवा ने अपना ज़ोर आज़माना शुरू किया। वह आदमी के कपड़े और टोपी को उड़ाने लगी। लेकिन आदमी ने तो अपनी टोपी को और अधिक नीचे कर लिया तथा पोशाक के बटन बन्द कर लिये। इस तरह हवा को कामयाबी नहीं मिली। तब सूरज कोशिश करने लगा। उसने धूप को तेज़ किया तो आदमी ने पोशाक के सारे बटन खोल दिये और टोपी पीछे हटा दी। धूप के कुछ और तेज़ होने और गर्मी बढ़ने पर इस आदमी ने टोपी तथा कंपड़े उतार दिये।",
+    "sourceText": "एक बार सूरज और हवा में यह बहस हो गयी कि उनमें से कौन एक आदमी के कपड़े पहले उतरवाने में सफल होता है। हवा ने अपना ज़ोर आज़माना शुरू किया। वह आदमी के कपड़े और टोपी को उड़ाने लगी। लेकिन आदमी ने तो अपनी टोपी को और अधिक नीचे कर लिया तथा पोशाक के बटन बन्द कर लिये। इस तरह हवा को कामयाबी नहीं मिली। तब सूरज कोशिश करने लगा। उसने धूप को तेज़ किया तो आदमी ने पोशाक के सारे बटन खोल दिये और टोपी पीछे हटा दी। धूप के कुछ और तेज़ होने और गर्मी बढ़ने पर इस आदमी ने टोपी तथा कंपड़े उतार दिये।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

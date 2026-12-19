@@ -1,0 +1,60 @@
+{
+  "batchNumber": 23,
+  "items": [
+    {
+      "storyId": "WLD-116",
+      "title": "Two Travelers and a Bear",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. Two travelers walking together on a forest path while a bear rests at a distance near the trees, about trust and caution, with no climbing, feigned death, or conflict. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "Two children with backpacks walk on a forest path beside a river while a brown bear rests near the trees. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "WLD-117",
+      "title": "The Porcupine and the Snakes",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A porcupine sitting near a rocky shelter while two snakes rest on a distant sunny rock, about boundaries and coexistence, with no shared enclosure, quill contact, or conflict. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A porcupine sits beside a rocky shelter while two snakes rest on a distant sunny rock. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "WLD-118",
+      "title": "The Fox and the Monkey",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A fox and a monkey sitting together in a sunny forest clearing while other animals rest nearby, about leadership and judgment, with no election, treasure, traps, or conflict. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A fox and a monkey sit together on a rock in a sunny clearing while other animals rest nearby. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "WLD-119",
+      "title": "The Mother and the Wolf",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A mother sitting outside a cottage with her child nearby while a wolf rests at a distance near the trees, about care and caution, with no threats, open window, or capture. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A woman and a child sit outside a cottage while a gray wolf rests near a tree in the distance. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "WLD-120",
+      "title": "The Flies and the Honey",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A sealed honey jar on a sunny kitchen table while a few flies rest on a windowsill nearby, about moderation and consequences, with no spills, sticky trapping, or distress. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A cloth-covered honey jar tied with string sits on a kitchen table while four flies rest on a windowsill. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    }
+  ],
+  "agentReview": {
+    "reviewedAt": "2026-12-19",
+    "registered": [
+      "WLD-116",
+      "WLD-117",
+      "WLD-118",
+      "WLD-119",
+      "WLD-120"
+    ],
+    "rejected": [],
+    "followUpFullSize": [
+      "WLD-116",
+      "WLD-117",
+      "WLD-118",
+      "WLD-119",
+      "WLD-120"
+    ],
+    "uncertainSpecies": [],
+    "limitation": "Agent contact-sheet and full-size inspection only; not human art, cultural, accessibility, alt-text, editorial, species-identification, or rights approval. Alt text was refined to match visible details and avoid uncertain relationships or species identification."
+  }
+}

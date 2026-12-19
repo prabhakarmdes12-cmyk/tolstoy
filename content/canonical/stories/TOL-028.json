@@ -25,7 +25,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "किसी पेड़ की शाखा पर एक पक्षी बैठा था। नीचे घास में एक दाना पड़ा था। पक्षी ने मन में सोचा:\n\n“मैं नीचे जाकर इसे चुग लेता हूं। ”\n\nबह नीचे गया और जाल में फंस गया।\n\n“यह भी कोई बात हुई?” पक्षी कह उठा। “बाज़ तो जिन्दा पक्षियों को पकड़ लेते हैं और उन्हें कुछ नहीं होता, लेकिन मैं सिर्फ़ एक दाने के लिये ही मुसीबत में फंस गयी।\n\nभ्कः",
+    "sourceText": "किसी पेड़ की शाखा पर एक पक्षी बैठा था। नीचे घास में एक दाना पड़ा था। पक्षी ने मन में सोचा:\n\n“मैं नीचे जाकर इसे चुग लेता हूं। ”\n\nबह नीचे गया और जाल में फंस गया।\n\n“यह भी कोई बात हुई?” पक्षी कह उठा। “बाज़ तो जिन्दा पक्षियों को पकड़ लेते हैं और उन्हें कुछ नहीं होता, लेकिन मैं सिर्फ़ एक दाने के लिये ही मुसीबत में फंस गयी।\n\nभ्कः",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -42,13 +43,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

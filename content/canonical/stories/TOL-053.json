@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "किसी मछुए ने एक मछली पकड़ ली। मछली बोली:\n\n“मछुए, मुझे पानी में वापस छोड़ दो। देखते हो न कि मैं कितनी छोटी-सी हूं। तुम्हें मुझसे कोई खास फ़ायदा नहीं होगा। अगर तुम मुझे छोड़ दोगे तो कुछ समय बाद मैं बड़ी हो जाऊंगी। तुम उस वक्त मुझे पकड़ लेना। तब तुम्हें ज़्यादा फ़ायदा होगा। ”\n\nमछुए ने उसे जवाब दिया:\n\n“वह तो कोई मूर्ख ही होगा जो हाथ में आई छोटी मछली को छोड़कर ज़्यादा फ़ायदे के लिये बड़ी का इन्तज़ार करेगा।",
+    "sourceText": "किसी मछुए ने एक मछली पकड़ ली। मछली बोली:\n\n“मछुए, मुझे पानी में वापस छोड़ दो। देखते हो न कि मैं कितनी छोटी-सी हूं। तुम्हें मुझसे कोई खास फ़ायदा नहीं होगा। अगर तुम मुझे छोड़ दोगे तो कुछ समय बाद मैं बड़ी हो जाऊंगी। तुम उस वक्त मुझे पकड़ लेना। तब तुम्हें ज़्यादा फ़ायदा होगा। ”\n\nमछुए ने उसे जवाब दिया:\n\n“वह तो कोई मूर्ख ही होगा जो हाथ में आई छोटी मछली को छोड़कर ज़्यादा फ़ायदे के लिये बड़ी का इन्तज़ार करेगा।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

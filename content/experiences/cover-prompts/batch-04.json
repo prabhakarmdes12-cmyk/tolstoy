@@ -1,0 +1,97 @@
+{
+  "batchNumber": 4,
+  "items": [
+    {
+      "storyId": "TOL-029",
+      "title": "झूठा लड़का",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A shepherd boy standing with a small flock on a green hillside while a gray wolf watches from a distant tree line, no chase or attack, about trust and honesty. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A shepherd boy with sheep while a wolf watches from a distant tree line. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-030",
+      "title": "चींटी और कबूतरी",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A tiny ant safe on a floating twig beside a river while a dove flies overhead carrying another small branch, about kindness and rescue, no drowning. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "An ant on a floating twig while a dove flies overhead with a branch. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-031",
+      "title": "कौवा और कबूतर",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A white-feathered crow standing among pigeons inside a open-air dovecote, looking uncertain about its identity, with no pecking or conflict. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A white crow among pigeons in an open-air dovecote. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-032",
+      "title": "कछुआ और उक़ाब",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A tortoise on a sunny riverbank looking up at an eagle flying high overhead, both safe, about knowing one’s own abilities, no carrying or falling. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A tortoise on a riverbank looking up at an eagle flying overhead. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-033",
+      "title": "गधा और घोड़ा",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A donkey and a horse walking together on a village road carrying modest bundles, pausing to help each other, about cooperation and shared work. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A donkey and a horse walking together with bundles on a village road. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-034",
+      "title": "शेर और चूहा",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A gentle lion and a tiny mouse sitting together beneath a forest tree, with a loose coil of rope nearby, about kindness and mutual help, no capture. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A lion and a tiny mouse together beneath a tree with a loose rope nearby. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-035",
+      "title": "किसान औरत और मुर्ग़ी",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A farmer woman in a sunny courtyard beside a healthy hen and a basket containing one egg, about moderation and balance. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A farmer woman beside a healthy hen and a basket with one egg. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-036",
+      "title": "मुर्ग़ी और सोने के अंडे",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A healthy hen standing beside a basket holding one gleaming golden egg in a sunny farmyard, a farmer watching from a distance, about patience, no harm. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A healthy hen beside a basket with one golden egg in a farmyard. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-037",
+      "title": "कुत्ता, मुर्ग़ा और लोमड़ी",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A rooster perched safely on a tree branch and a dog sitting below while a fox watches from far behind a fence, about friendship and wit, no attack. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A rooster on a branch and a dog below while a fox watches behind a fence. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    },
+    {
+      "storyId": "TOL-038",
+      "title": "गन्धमार्जार",
+      "prompt": "One original wide children’s storybook cover illustration, 16:10 landscape. Warm gouache and colored-pencil texture, expressive characters, cinematic soft light, forest-green, terracotta, cream and gold palette. A small civet cautiously observing a tinsmith’s tools from a safe distance outside a workshop, about curiosity and caution, with no contact with the tools. Child-safe, non-graphic, culturally respectful; no blood, injury, words, letters, logo, watermark, border, collage, or panels. Leave quiet sky in the upper third for an HTML title.",
+      "alt": "A small civet observing a tinsmith’s tools from a safe distance. Generated draft; visual review pending.",
+      "altReviewStatus": "pending_visual_review"
+    }
+  ],
+  "agentReview": {
+    "reviewedAt": "2026-12-18",
+    "registered": [
+      "TOL-029",
+      "TOL-031",
+      "TOL-032",
+      "TOL-033",
+      "TOL-034",
+      "TOL-035",
+      "TOL-036",
+      "TOL-037",
+      "TOL-038"
+    ],
+    "rejected": [
+      {
+        "storyId": "TOL-030",
+        "reason": "Proof depicts a rodent-like animal on a log instead of the requested ant; subject mismatch.",
+        "disposition": "Not registered; regenerate with a clearer ant composition in a later generation turn."
+      }
+    ],
+    "limitation": "Agent contact-sheet inspection only; not human art, cultural, accessibility, alt-text, editorial, or rights approval."
+  }
+}

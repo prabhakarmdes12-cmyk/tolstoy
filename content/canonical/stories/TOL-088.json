@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "किसी कंजूस आदमी ने रुपयों की तिजोरी भर ली, उसे ज़मीन में गाड़ दिया और वह हर दिन चोरी-छिपे उसे देखने जाता। उसके नौकर ने उसे ऐसा करते देख लिया और रात को वहां जाकर तिजोरी चुरा ली। कंजूस आदमी तिजोरी को देखने गया और उसे वहां न पाकर रोने लगा। पड़ोसी ने उसे रोते देखकर कहा:\n\n“तुम किसलिये रो रहे हो? तुम रुपयों का कोई उपयोग तो करते नहीं थे। अब उस गढ़े को देखने जाते रहा करो, जहां तिजोरी में रुपये दबे हुए थे। तुम्हारे लिये यह एक ही बात होगी।",
+    "sourceText": "किसी कंजूस आदमी ने रुपयों की तिजोरी भर ली, उसे ज़मीन में गाड़ दिया और वह हर दिन चोरी-छिपे उसे देखने जाता। उसके नौकर ने उसे ऐसा करते देख लिया और रात को वहां जाकर तिजोरी चुरा ली। कंजूस आदमी तिजोरी को देखने गया और उसे वहां न पाकर रोने लगा। पड़ोसी ने उसे रोते देखकर कहा:\n\n“तुम किसलिये रो रहे हो? तुम रुपयों का कोई उपयोग तो करते नहीं थे। अब उस गढ़े को देखने जाते रहा करो, जहां तिजोरी में रुपये दबे हुए थे। तुम्हारे लिये यह एक ही बात होगी।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

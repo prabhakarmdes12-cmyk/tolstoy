@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "हंडिया और कड़ाही में भंगड़ा- हो गया। हंडिया ने कड़ाही को यह धमकी दी कि वह उस पर चोट करेगी।\n\n“इससे फ़र्क़ ही क्या पड़ता है,” कड़ाही ने जवाब दिया, “कि तू मुझ पर चोट करेगी या मैं तुक पर। हर हालत में तू ही टूटेगी। ”",
+    "sourceText": "हंडिया और कड़ाही में भंगड़ा- हो गया। हंडिया ने कड़ाही को यह धमकी दी कि वह उस पर चोट करेगी।\n\n“इससे फ़र्क़ ही क्या पड़ता है,” कड़ाही ने जवाब दिया, “कि तू मुझ पर चोट करेगी या मैं तुक पर। हर हालत में तू ही टूटेगी। ”",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

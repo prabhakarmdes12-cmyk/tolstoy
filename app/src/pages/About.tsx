@@ -1,32 +1,44 @@
-﻿export function About() {
+import { Link } from "react-router-dom";
+import { stories, stats, experiences, coverArtwork, hasExperienceClearance } from "../lib/content";
+
+export function About() {
+  const current = stats();
+  const tolstoyCollectionCount = stories.filter((story) => story.id.startsWith("TOL-")).length;
+  const sourcePackageCount = stories.filter((story) => !story.id.startsWith("WLD-")).length;
+  const worldCount = stories.filter((story) => story.id.startsWith("WLD-")).length;
+  const clearedExperienceCount = experiences.filter(hasExperienceClearance).length;
+  const draftExperienceCount = experiences.length - clearedExperienceCount;
+  const coverCoverageComplete = coverArtwork.length === current.total;
+  const uncoveredCoverCount = Math.max(0, current.total - coverArtwork.length);
+
   return (
     <section className="section">
       <div className="shell prose">
         <span className="eyebrow">About the project</span>
-        <h1 style={{fontSize:"clamp(1.8rem,4vw,2.8rem)"}}>A careful digital library</h1>
-        <p>Story Garden is a children’s reading project based on a collection of Leo Tolstoy tales. The goal is a beautiful, honest, accessible library: stories are prepared for children with editorial care, and the site is transparent about what is ready and what is not.</p>
+        <h1 className="story-title">A careful digital library</h1>
+        <p>Story Garden is a development preview for reading classic fables in Hindi and English. Source preservation, editorial review, rights clearance, and publication are separate steps.</p>
 
-        <h2>What is in this build</h2>
+        <h2>What is here</h2>
         <ul>
-          <li><strong>104 cataloged entries</strong> imported from the supplied manuscript/catalog sources (103 Hindi Tolstoy-collection tales, 1 English Averenkov story clearly labeled).</li>
-          <li><strong>Searchable library</strong> by title, language, and theme.</li>
-          <li><strong>3 demo experiences</strong> (TOL-027, TOL-034, TOL-076) using supplied editorial demo scripts with scene reading, a question, and a small activity.</li>
-          <li><strong>Per-story status</strong> for editorial review, rights, audio, and illustrations.</li>
+          <li><strong>{current.total} story records:</strong> {sourcePackageCount} from the supplied package ({tolstoyCollectionCount} Hindi Tolstoy-collection records and Yuri Averenkov’s <strong>YAV-001</strong>), plus {worldCount} world-fable imports.</li>
+          <li><strong>{current.demo} demo adaptations</strong> and {current.illustratedPrototypes} illustrated listening pilots. {draftExperienceCount} experiences remain uncleared drafts; {clearedExperienceCount} have recorded experience-clearance evidence.</li>
+          <li><strong>{coverArtwork.length} generated cover drafts</strong> registered across {current.total} records, with source backups and separate review metadata. {coverCoverageComplete ? "Technical file coverage is complete" : `${uncoveredCoverCount} records still need registered artwork`}; human art, alt-text, and rights review remains pending.</li>
+          <li><strong>{current.approved} approved, {current.rightsCleared} rights-cleared, and {current.published} published stories.</strong> Catalog and artwork counts are not publication metrics.</li>
         </ul>
 
-        <h2>Content integrity</h2>
-        <p>Raw OCR text is <strong>not</strong> treated as approved publication content. OCR drafts may contain substitutions, punctuation errors, line-break artifacts, or missing text. Approved/published states are only used when editorial and rights checks are complete.</p>
+        <h2>Reading and listening</h2>
+        <p>The browser reader offers voice and speed controls, sentence replay and navigation, text highlighting, keyboard shortcuts, a sleep timer, and locally saved preferences. It uses device speech synthesis, not a recorded narrator. The three pilots use labeled synthetic clips and AI-generated draft art; no recorded-narration pilot has been produced yet.</p>
+        <p>Reader preferences stay in this browser. Reflection notes last only while their page is open. There are no accounts, ads, or tracking.</p>
 
-        <h2>Rights and attribution (human review required)</h2>
+        <h2>Source and rights</h2>
+        <p>Preserved source material is stored as <code>sourceText</code>. Approved editorial text is separate and requires named human review. OCR can contain substitutions, missing words, and punctuation errors. Demo adaptations and imagined endings are new editorial drafts, not verified translations or original fable text.</p>
         <div className="notice notice-warn">
-          <p><strong>Not legal advice.</strong> Leo Tolstoy died in 1910; original texts are generally public domain. However, this project does <em>not</em> establish rights for this Hindi translation, the 2010 edition, illustrations, or the English translation with a 1973 copyright notice. Do not publish scans/OCR/illustrations until rights and jurisdiction are reviewed, or replace with independently created/cleared materials.</p>
+          <p><strong>Rights review is still required.</strong> Historical or traditional authorship does not clear a particular translation, transcription, edition, illustration, or recording. The supplied Hindi edition, the English translation’s copyright notice, and each import’s wording and origin need provenance, license, and jurisdiction review. This is not legal advice; do not publicly deploy previews until the applicable gates are complete.</p>
         </div>
 
-        <h2>Sensitive content</h2>
-        <p>Some tales may depict cruelty, animal deaths, or despair. Parent/teacher review is recommended for younger children. Age guidance is a starting point, not a final suitability rating.</p>
-
-        <h2>Privacy and accessibility</h2>
-        <p>No accounts or personal data are required in this version. The interface uses large text, keyboard-focus styles, semantic labels, and works on mobile screens. Audio and illustrations are shown as unavailable until real, cleared media exists.</p>
+        <h2>Children, access, and quality review</h2>
+        <p>Some tales depict cruelty, death, or despair. Numeric age ranges are suggestions until named editorial and sensitivity reviewers approve them. Keyboard focus, semantic labels, mobile layouts, transcripts, and reduced-motion styles are starting points—not a claim of accessibility conformance. Real-browser listening, pronunciation, visual quality, and recorded-narration review remain pending.</p>
+        <p><Link to="/stories">Browse the collection</Link> · <Link to="/stories?demo=1">Open the illustrated pilots</Link></p>
       </div>
     </section>
   );

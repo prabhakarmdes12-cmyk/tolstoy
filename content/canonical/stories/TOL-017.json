@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक उक़ाब ने किसी लोमड़ी से उसका बच्चा छीन लिया और उसे ले जाना चाहा। लोमड़ी मिन्नत करने लगी कि वह उस पर रहम कर दे। उक़ाब ने सोचा: “यह मेरा क्या बिगाड़ सकती है? मेरा घोंसला तो ऊंचे चीड़ वृक्ष पर है। यह मुझ तक नहीं पहुंच सकेगी।” और वह लोमड़ी के बच्चे को\n\nले गया। लोमड़ी भागकर मैदान में गयी, उसने लोगों से एक जलती लकड़ी ली और उसे लेकर चीड़ के नीचे पहुंच गयी। उसने चीड़ को आग लगा देनी चाही, लेकिन उक़ाब ने उससे माफ़ी मांगी और उसके बच्चे को वापस छोड़ आया।",
+    "sourceText": "एक उक़ाब ने किसी लोमड़ी से उसका बच्चा छीन लिया और उसे ले जाना चाहा। लोमड़ी मिन्नत करने लगी कि वह उस पर रहम कर दे। उक़ाब ने सोचा: “यह मेरा क्या बिगाड़ सकती है? मेरा घोंसला तो ऊंचे चीड़ वृक्ष पर है। यह मुझ तक नहीं पहुंच सकेगी।” और वह लोमड़ी के बच्चे को\n\nले गया। लोमड़ी भागकर मैदान में गयी, उसने लोगों से एक जलती लकड़ी ली और उसे लेकर चीड़ के नीचे पहुंच गयी। उसने चीड़ को आग लगा देनी चाही, लेकिन उक़ाब ने उससे माफ़ी मांगी और उसके बच्चे को वापस छोड़ आया।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

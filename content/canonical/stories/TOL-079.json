@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक भालू हर दिन मंधुमक्खियों के छत्ते पर आ जाता और वहां से शहद अपने घर ले जाता।\n\nएक दिन सभी मक्खियां उड़ीं और नाक पर भापटीं, जोर-ज़ोर से काटें उसको , सभी नाक से लिपटीं। “हाय, नाक का अब क्या होगा?” भालू यह चिल्लाये, और न रुके बिना पल भर को घर को भागा जाये।",
+    "sourceText": "एक भालू हर दिन मंधुमक्खियों के छत्ते पर आ जाता और वहां से शहद अपने घर ले जाता।\n\nएक दिन सभी मक्खियां उड़ीं और नाक पर भापटीं, जोर-ज़ोर से काटें उसको , सभी नाक से लिपटीं। “हाय, नाक का अब क्या होगा?” भालू यह चिल्लाये, और न रुके बिना पल भर को घर को भागा जाये।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

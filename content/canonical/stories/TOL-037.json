@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक कुत्ता और मुर्गा यात्रा के लिये चल दिये। रात होने पर मुर्गा पेड़ पर चढ़कर सो गया और कुत्ता इसी पेड़ के नीचे उसकी जड़ों के बीच। पौ फटने पर मुर्गे ने बांग दी। लोमड़ी ने मुर्गे की बांग सुनी तो-भागती हुई पेड़ के पास आयी और उससे अनुरोध करने लगी कि वह नीचे आ जाये, क्योंकि वह उसकी इतनी अच्छी आवाज़ के लिये उसके प्रति अपना आदर प्रकट करना चाहती है। मुर्गे ने जवाब दिया: |\n\n“ पहले तो चौकीदार को जगाना चाहिये, वह जड़ों के बीच सो रहा है। उसके जाग जाने पर मैं नीचे आ जाऊंगा। 3\n\nलोमड़ी चौकीदार को ढूंढने और भृंकने लगी। इसी वक्त कुत्ता बड़ी फुर्ती से उछलकर खड़ा हुआ और उसने लोमड़ी को दबोच लिया।",
+    "sourceText": "एक कुत्ता और मुर्गा यात्रा के लिये चल दिये। रात होने पर मुर्गा पेड़ पर चढ़कर सो गया और कुत्ता इसी पेड़ के नीचे उसकी जड़ों के बीच। पौ फटने पर मुर्गे ने बांग दी। लोमड़ी ने मुर्गे की बांग सुनी तो-भागती हुई पेड़ के पास आयी और उससे अनुरोध करने लगी कि वह नीचे आ जाये, क्योंकि वह उसकी इतनी अच्छी आवाज़ के लिये उसके प्रति अपना आदर प्रकट करना चाहती है। मुर्गे ने जवाब दिया: |\n\n“ पहले तो चौकीदार को जगाना चाहिये, वह जड़ों के बीच सो रहा है। उसके जाग जाने पर मैं नीचे आ जाऊंगा। 3\n\nलोमड़ी चौकीदार को ढूंढने और भृंकने लगी। इसी वक्त कुत्ता बड़ी फुर्ती से उछलकर खड़ा हुआ और उसने लोमड़ी को दबोच लिया।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

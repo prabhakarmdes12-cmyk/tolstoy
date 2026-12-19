@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक .भेड़िये के गले में हड्डी फंस गयी और वह किसी तरह भी उसे निकाल नहीं सका। तब उसने सारस को बुलाकर कहा :\n\n“सुन, सारस, तेरी गर्दन बड़ी लम्बी है, तू उसे मेरे मुंह में डालकर चोंच से हड्डी बाहर निकाल ले। इसके लिये मैं तुझे इनाम दूंगा।\n\nसारस ने भेड़िये के मुंह में गर्दन घुसेड़कर हड्डी निकाल ली और बोला:\n\n“तो अब दे इनाम। ”\n\nभेड़िये ने दांत किटकिटाये और जवाब दिया:\n\n“तेरे लिये क्या इतना ही इनाम कम है कि जब तेरी गर्दन मेरे दांतों के बीच थी तो मैंने उसे काट नहीं लिया? ”",
+    "sourceText": "एक .भेड़िये के गले में हड्डी फंस गयी और वह किसी तरह भी उसे निकाल नहीं सका। तब उसने सारस को बुलाकर कहा :\n\n“सुन, सारस, तेरी गर्दन बड़ी लम्बी है, तू उसे मेरे मुंह में डालकर चोंच से हड्डी बाहर निकाल ले। इसके लिये मैं तुझे इनाम दूंगा।\n\nसारस ने भेड़िये के मुंह में गर्दन घुसेड़कर हड्डी निकाल ली और बोला:\n\n“तो अब दे इनाम। ”\n\nभेड़िये ने दांत किटकिटाये और जवाब दिया:\n\n“तेरे लिये क्या इतना ही इनाम कम है कि जब तेरी गर्दन मेरे दांतों के बीच थी तो मैंने उसे काट नहीं लिया? ”",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

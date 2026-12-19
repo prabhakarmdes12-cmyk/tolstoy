@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक कछुआ उक़ाब की मिन्नत करने लगा कि वह उसे उड़ना सिखा दे। उक़ाब ने उसे समभाया कि हवा में उड़ना कछुओं का काम नहीं। लेकिन कछुआ लगातार उसकी मिन्नत करता रहा। तब उक़ाब उसे अपने पंजों में उठाकर आकाश में ले गया और हवा में छोड़ दिया। कछुआ पत्थरों पर गिरा और उसके टुकड़े-टुकड़े हो गये।",
+    "sourceText": "एक कछुआ उक़ाब की मिन्नत करने लगा कि वह उसे उड़ना सिखा दे। उक़ाब ने उसे समभाया कि हवा में उड़ना कछुओं का काम नहीं। लेकिन कछुआ लगातार उसकी मिन्नत करता रहा। तब उक़ाब उसे अपने पंजों में उठाकर आकाश में ले गया और हवा में छोड़ दिया। कछुआ पत्थरों पर गिरा और उसके टुकड़े-टुकड़े हो गये।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",

@@ -24,7 +24,8 @@
   },
   "readingMinutesEstimate": 1,
   "text": {
-    "ocrDraft": "एक बार खरगोश इकट्ठे हुए और अपनी बदक़िस्मती का रोना रोने लगे : “ लोग , कुत्ते, उक़ाब और दूसरे जानवर भी हमें मार डालते हैं। लगातार डरते रहने और यातना सहने से तो यही ज्यादा अच्छा है कि हम एक बार ही मर जायें। आओ , सब डूब जायें। ”\n\nसभी खरगोश फुदकते हुए फील पर जा पहुंचे, ताकि डूब जायें। मेढकों ने खरगोद्ों की आवाजें सुनीं तो भटपट पानी में डुबकियां लगा लीं। तब एक खरगोश ने कहा: “ज़रा रुक जाओ , भाइयो! डूबने की जल्दी नहीं करो। मेढकों की जिन्दगी तो हमसे भी बुरी है --वे तो हमसे भी डरते हैं।",
+    "sourceText": "एक बार खरगोश इकट्ठे हुए और अपनी बदक़िस्मती का रोना रोने लगे : “ लोग , कुत्ते, उक़ाब और दूसरे जानवर भी हमें मार डालते हैं। लगातार डरते रहने और यातना सहने से तो यही ज्यादा अच्छा है कि हम एक बार ही मर जायें। आओ , सब डूब जायें। ”\n\nसभी खरगोश फुदकते हुए फील पर जा पहुंचे, ताकि डूब जायें। मेढकों ने खरगोद्ों की आवाजें सुनीं तो भटपट पानी में डुबकियां लगा लीं। तब एक खरगोश ने कहा: “ज़रा रुक जाओ , भाइयो! डूबने की जल्दी नहीं करो। मेढकों की जिन्दगी तो हमसे भी बुरी है --वे तो हमसे भी डरते हैं।",
+    "sourceType": "ocr_transcription",
     "status": "ocr_draft_unverified",
     "approvedText": null
   },
@@ -41,13 +42,20 @@
   "rights": {
     "status": "translation_and_illustration_rights_not_verified",
     "publishCleared": false,
-    "note": "Do not publish translation/scan/illustrations without rights review."
+    "note": "Do not publish translation/scan/illustrations without rights review.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "jurisdiction": null,
+    "clearanceBasis": null
   },
   "editorial": {
     "status": "needs_hindi_proofreading_against_scan",
     "publishReady": false,
     "reviewedBy": null,
-    "reviewedAt": null
+    "reviewedAt": null,
+    "sensitivityReviewedBy": null,
+    "sensitivityReviewedAt": null,
+    "ageGuidanceApproved": false
   },
   "interactive": {
     "status": "not_started",
