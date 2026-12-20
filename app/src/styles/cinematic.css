@@ -370,3 +370,45 @@ html[data-page-hidden="true"] *,html[data-page-hidden="true"] *::before,html[dat
 
 /* Guarantee contrast for the active sentence over any artwork. */
 .cinematic-caption{background:linear-gradient(180deg,rgba(8,24,20,0) 0%,rgba(8,24,20,.46) 30%,rgba(8,24,20,.7) 100%);border-radius:20px;padding:26px 18px 28px;margin:6px -10px 0}
+
+/* ---------- Story drawers: light, high-contrast panels in every mode ----------
+   The Listen art direction paints the page dark, but the options/settings
+   sheets are always light paper — dark-surface rules must never leak inside.
+   The higher-specificity `.listen-mode .player-sheet` pairs make these
+   bulletproof regardless of stylesheet order. */
+.sheet-head .btn-secondary{padding:9px 18px;background:var(--forest);border-color:var(--forest);color:#fff}
+.sheet-head .btn-secondary:hover{background:#0F443B;border-color:#0F443B;color:#fff}
+.sheet-head .eyebrow{color:var(--ink-soft)}
+
+.listen-mode .player-sheet .eyebrow,
+.listen-mode .reader-sheet .eyebrow,
+.player-sheet .eyebrow,
+.reader-sheet-panel .eyebrow{color:var(--ink-soft)}
+
+.listen-mode .player-sheet .intro-music-controls .btn-secondary,
+.player-sheet .intro-music-controls .btn-secondary{border-color:var(--forest);color:var(--forest);background:transparent}
+.listen-mode .player-sheet .intro-music-controls .btn-secondary:hover,
+.player-sheet .intro-music-controls .btn-secondary:hover{background:#EDF4F1}
+
+.listen-mode .player-sheet .intro-music-status,
+.listen-mode .player-sheet .intro-volume,
+.listen-mode .player-sheet .background-music-status,
+.player-sheet .intro-music-status,
+.player-sheet .intro-volume,
+.player-sheet .background-music-status{color:var(--ink-soft)}
+
+.listen-mode .player-sheet .mode-switch,
+.player-sheet .mode-switch{border-color:var(--line);background:var(--paper-2);backdrop-filter:none;-webkit-backdrop-filter:none}
+.listen-mode .player-sheet .mode-switch button,
+.player-sheet .mode-switch button{color:var(--ink-soft)}
+.listen-mode .player-sheet .mode-switch button.active,
+.player-sheet .mode-switch button.active{background:var(--forest);color:#fff}
+
+.listen-mode .player-sheet input[type="range"],
+.player-sheet input[type="range"],
+.reader-sheet-panel input[type="range"]{accent-color:var(--forest)}
+
+.player-sheet kbd{border:1px solid var(--line);background:#F1E9DA;color:var(--ink)}
+.listen-mode .player-sheet :focus-visible,
+.player-sheet :focus-visible,
+.reader-sheet-panel :focus-visible{outline-color:var(--forest)}
