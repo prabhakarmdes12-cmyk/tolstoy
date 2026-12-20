@@ -76,14 +76,16 @@ try {
     assert.ok(page.includes(story.title.display), `${story.id} page title missing`);
     assert.ok(page.includes('data-testid="dramatic-intro-audio"'), `${story.id} intro asset element missing`);
     assert.ok(page.includes('data-testid="story-background-audio"'), `${story.id} background audio element missing`);
-    assert.ok(page.includes('Background music off') && page.includes('synthesized draft'), `${story.id} optional draft-music controls missing`);
+    // Music, repeat, details, and shortcuts live in the overflow sheet,
+    // opened on demand — the static render proves the entry point exists.
+    assert.ok(page.includes('aria-label="Story options"'), `${story.id} story options sheet entry missing`);
     assert.ok(page.includes('aria-label="Reading mode"'), `${story.id} mode controls missing`);
-    assert.ok(page.includes('aria-label="Story information"') && page.includes('garden-details-panel'), `${story.id} information drawer missing`);
+    assert.ok(page.includes('class="garden-chrome'), `${story.id} story chrome missing`);
     assert.ok(page.includes('Previous story') && page.includes('Next story'), `${story.id} story navigation missing`);
     if (story.id !== pilot.id) {
-      assert.ok(page.includes("Replay sentence"), `${story.id} reader replay control missing`);
+      assert.ok(page.includes("Replay current sentence"), `${story.id} reader replay control missing`);
       assert.ok(page.includes("Sleep timer"), `${story.id} reader sleep timer missing`);
-      assert.ok(page.includes("Keyboard shortcuts"), `${story.id} reader shortcuts missing`);
+      assert.ok(page.includes('aria-keyshortcuts="M"'), `${story.id} reader shortcuts missing`);
     }
     if (story.id.startsWith("GLB-")) {
       assert.ok(page.includes("Sourcing preview") && page.includes("Provisional sourcing candidate"), `${story.id} provisional status missing`);

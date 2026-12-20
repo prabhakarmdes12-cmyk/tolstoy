@@ -360,7 +360,7 @@ describe("continuous cinematic playback", () => {
     random.mockRestore();
   });
 
-  it("keeps the persistent bar compact while the full player is visible", () => {
+  it("hands the story route to the Listen surface, then floats the mini-player in Read", () => {
     const synth = mockSpeech();
     render(
       <MemoryRouter initialEntries={["/stories/WLD-001"]}>
@@ -381,18 +381,32 @@ describe("continuous cinematic playback", () => {
     );
     fireEvent.click(screen.getByRole("button", { name: "Start device queue" }));
     finishTransition();
+    // Listen: the full-bleed surface owns playback — no duplicate bar.
+    expect(screen.queryByRole("region", { name: "Continuous playback" })).toBeNull();
+    const surface = within(screen.getByRole("region", { name: "Story player" }));
+    expect(surface.getByRole("button", { name: "Pause" })).toBeInTheDocument();
+    expect(surface.getByRole("button", { name: "Next story" })).toBeInTheDocument();
+    expect(surface.getByRole("slider", { name: "Narration position" })).toBeInTheDocument();
+    expect(synth.speak).toHaveBeenCalledTimes(1);
+
+    // Read: the floating mini-player keeps the queue controls within reach.
+    fireEvent.click(screen.getByRole("button", { name: "Read" }));
     const bar = within(screen.getByRole("region", { name: "Continuous playback" }));
-    // Compact: essentials only — play/pause, Stop, order switch, and the
-    // full-screen expand. The on-page player still owns sentence transport.
     expect(bar.getAllByRole("status")[0]).toHaveTextContent("Playing");
     expect(bar.getByRole("button", { name: "Pause" })).toBeInTheDocument();
-    expect(bar.getByRole("button", { name: "Stop" })).toBeInTheDocument();
-    expect(bar.getByRole("group", { name: "Collection order" })).toBeInTheDocument();
-    expect(bar.getByRole("button", { name: "Open full-screen player" })).toBeInTheDocument();
-    // The full player on the story page owns the sentence transport instead.
-    const pagePlayer = within(screen.getByRole("region", { name: "Story reader and narration player" }));
-    expect(pagePlayer.getByRole("button", { name: "Next sentence" })).toBeInTheDocument();
-    expect(screen.getAllByRole("button", { name: "Pause" }).length).toBeGreaterThanOrEqual(2);
+    expect(bar.getByRole("button", { name: "Next story" })).toBeInTheDocument();
+    expect(bar.getByRole("button", { name: "Open the player" })).toBeInTheDocument();
+    expect(screen.getByTestId("story-transcript")).toBeInTheDocument();
+    expect(synth.speak).toHaveBeenCalledTimes(1);
+
+    // Expand hands playback to the Listen surface; order, repeat, and Stop
+    // live in its overflow sheet.
+    fireEvent.click(bar.getByRole("button", { name: "Open the player" }));
+    const surfaceAgain = within(screen.getByRole("region", { name: "Story player" }));
+    fireEvent.click(surfaceAgain.getByRole("button", { name: "Queue and story options" }));
+    expect(screen.getByRole("group", { name: "Collection order" })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Stop" }));
+    expect(screen.getByTestId("queue-status")).toHaveTextContent("idle");
     expect(synth.speak).toHaveBeenCalledTimes(1);
   });
 });

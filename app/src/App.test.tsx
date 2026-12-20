@@ -51,7 +51,7 @@ describe("App landing and accessible experience routes", () => {
     expect(screen.getByRole("button", { name: "Play all from Scene 1 narration" })).toBeInTheDocument();
     expect(screen.getByRole("slider", { name: "Scene 1 narration position" })).toBeInTheDocument();
     expect(screen.getByText("Transcript & narration note")).toBeInTheDocument();
-    expect(screen.getByLabelText("Story information")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Story options" })).toBeInTheDocument();
     expect(container.querySelector(".scene-text")).toHaveTextContent(demo.scenes[0]);
     expect(container.querySelector(".scene-text")).toHaveAttribute("lang", "hi");
     expect(container.querySelector(".garden-draft-note")).toHaveTextContent("Draft art · synthetic narration");

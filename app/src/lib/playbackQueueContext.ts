@@ -12,6 +12,9 @@ export type SceneController = {
   pause: () => void;
 };
 
+/** off = play once · all = loop the collection · one = replay the current story. */
+export type PlaybackRepeatMode = "off" | "all" | "one";
+
 export type PlaybackQueueValue = {
   status: PlaybackQueueStatus;
   storyId: string | null;
@@ -19,6 +22,8 @@ export type PlaybackQueueValue = {
   message: string;
   orderMode: PlaybackOrderMode;
   setOrderMode: (mode: PlaybackOrderMode) => void;
+  repeatMode: PlaybackRepeatMode;
+  setRepeatMode: (mode: PlaybackRepeatMode) => void;
   start: (storyId: string, sceneIndex?: number) => void;
   toggle: (storyId: string, sceneIndex?: number) => void;
   pause: () => void;

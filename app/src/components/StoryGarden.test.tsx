@@ -52,6 +52,7 @@ function Probes() {
       <output data-testid="location">{location.pathname}</output>
       <output data-testid="player-story">{player.storyId || "none"}</output>
       <output data-testid="player-mode">{player.mode}</output>
+      <output data-testid="player-cursor">{player.cursor}</output>
     </>
   );
 }
@@ -59,6 +60,12 @@ function Probes() {
 function SeedMiniPlayer() {
   const player = usePlayer();
   return <button type="button" onClick={() => player.seekStory("YAV-001", 0)}>Seed mini-player position</button>;
+}
+
+/** The bare-bar harness has no story chrome, so it flips the mode directly. */
+function ReadModeSwitch() {
+  const player = usePlayer();
+  return <button type="button" onClick={() => player.setMode("read")}>Switch to read</button>;
 }
 
 function renderGarden(id: string) {
@@ -130,17 +137,18 @@ describe("Story Garden interaction acceptance", () => {
     const wordOffset = first.text.indexOf(expectedWord);
     expect(wordOffset).toBeGreaterThanOrEqual(0);
     act(() => first.onboundary?.({ charIndex: wordOffset }));
+    // The Listen surface's karaoke stack carries the spoken word.
     expect(screen.getByTestId("active-narration-word")).toHaveTextContent(expectedWord);
-    expect(screen.getByTestId("reader-sentence-0")).toHaveAttribute("data-highlight", "word");
 
-    const transcript = screen.getByTestId("story-transcript");
     await user.click(screen.getByRole("button", { name: "Read" }));
     expect(screen.getByTestId("player-mode")).toHaveTextContent("read");
-    expect(screen.getByTestId("story-transcript")).toBe(transcript);
+    const sentence0 = screen.getByTestId("reader-sentence-0");
+    expect(sentence0).toHaveAttribute("data-highlight", "word");
+    expect(sentence0).toHaveAttribute("aria-current", "true");
     expect(screen.getByTestId("active-narration-word")).toHaveTextContent(expectedWord);
+
     await user.click(screen.getByRole("button", { name: "Listen" }));
     expect(screen.getByTestId("player-mode")).toHaveTextContent("listen");
-    expect(screen.getByTestId("story-transcript")).toBe(transcript);
     expect(screen.getByTestId("active-narration-word")).toHaveTextContent(expectedWord);
     expect(synth.speak).toHaveBeenCalledTimes(2);
   });
@@ -152,8 +160,11 @@ describe("Story Garden interaction acceptance", () => {
     fireEvent.change(seek, { target: { value: "2" } });
     expect(seek.value).toBe("2");
     expect(screen.getByTestId("player-story")).toHaveTextContent("YAV-001");
+    expect(screen.getByTestId("player-cursor")).toHaveTextContent("2");
+    // Read keeps the position in the shared player (the literary surface
+    // trades the slider for tap-to-narrate and the active-sentence highlight).
     await user.click(screen.getByRole("button", { name: "Read" }));
-    expect((screen.getByRole("slider", { name: "Narration position" }) as HTMLInputElement).value).toBe("2");
+    expect(screen.getByTestId("player-cursor")).toHaveTextContent("2");
     await user.click(screen.getByRole("button", { name: "Listen" }));
     expect((screen.getByRole("slider", { name: "Narration position" }) as HTMLInputElement).value).toBe("2");
   });
@@ -186,6 +197,8 @@ describe("Story Garden interaction acceptance", () => {
     const intro = screen.getByTestId("dramatic-intro-audio") as HTMLAudioElement;
     const scene = container.querySelector(".scene-audio audio") as HTMLAudioElement;
 
+    // Audio settings live in the overflow sheet now.
+    await user.click(screen.getByRole("button", { name: "Story options" }));
     await user.click(screen.getByRole("button", { name: "Mute music" }));
     expect(intro.muted).toBe(true);
     fireEvent.change(screen.getByRole("slider", { name: "Intro music volume" }), { target: { value: "0.3" } });
@@ -228,7 +241,7 @@ describe("Story Garden interaction acceptance", () => {
     expect(screen.queryByRole("button", { name: "Pause Scene 2 narration" })).not.toBeInTheDocument();
   });
 
-  it("coordinates mini-player intro, browsing, and stop without remounting", async () => {
+  it("coordinates mini-player intro, browsing, and resume without remounting", async () => {
     const synth = mockSpeech();
     const user = userEvent.setup();
     render(
@@ -237,12 +250,16 @@ describe("Story Garden interaction acceptance", () => {
           <PlayerProvider>
             <Probes />
             <SeedMiniPlayer />
+            <ReadModeSwitch />
             <Link to="/stories">Browse catalog</Link>
             <NowPlayingBar />
           </PlayerProvider>
         </StoryIntroProvider>
       </MemoryRouter>,
     );
+    // Read mode keeps the floating mini-player on screen; Listen would hand
+    // playback to the full-screen surface (which this bare harness lacks).
+    await user.click(screen.getByRole("button", { name: "Switch to read" }));
     await user.click(screen.getByRole("button", { name: "Seed mini-player position" }));
     await user.click(screen.getByRole("button", { name: "Play" }));
     expect(synth.speak).not.toHaveBeenCalled();
@@ -264,33 +281,35 @@ describe("Story Garden interaction acceptance", () => {
     expect(synth.speak).toHaveBeenCalledTimes(1);
     await user.click(screen.getByRole("button", { name: "Resume" }));
     expect(synth.speak).toHaveBeenCalledTimes(2);
-    await user.click(screen.getByRole("button", { name: "Stop" }));
-    fireEvent.ended(screen.getByTestId("dramatic-intro-audio"));
+    await user.click(screen.getByRole("button", { name: "Pause" }));
     expect(synth.speak).toHaveBeenCalledTimes(2);
-    expect(screen.getByRole("button", { name: "Play" })).toBeInTheDocument();
+    expect(screen.getByRole("region", { name: "Now playing" })).toBeInTheDocument();
+    expect(screen.getByTestId("player-story")).toHaveTextContent("YAV-001");
   });
 
-  it("navigates Previous and Next Story and clears the old device position", async () => {
+  it("skips Previous and Next Story from the Listen surface with playback continuing", async () => {
     const synth = mockSpeech();
     const user = userEvent.setup();
     renderGarden("WLD-001");
     await user.click(screen.getByRole("button", { name: "Play" }));
     await finishIntro();
     expect(screen.getByTestId("player-story")).toHaveTextContent("WLD-001");
+    expect(synth.speak).toHaveBeenCalledTimes(1);
 
+    // The surface's skip is transport, not teardown: the route follows and
+    // narration keeps going through the story-change intro.
     await user.click(screen.getByTestId("next-story"));
     expect(screen.getByTestId("location")).toHaveTextContent("/stories/WLD-002");
-    expect(screen.getByTestId("player-story")).toHaveTextContent("none");
-    expect(synth.cancel).toHaveBeenCalled();
-    expect(synth.speak).toHaveBeenCalledTimes(1);
+    expect(screen.getByTestId("player-story")).toHaveTextContent("WLD-002");
     await finishIntro();
-    expect(synth.speak).toHaveBeenCalledTimes(1);
-    await user.click(screen.getByRole("button", { name: "Play" }));
     expect(synth.speak).toHaveBeenCalledTimes(2);
+    expect(utteranceAt(synth, 1).text).toBe(storyTitleLine("WLD-002"));
+
     await user.click(screen.getByTestId("previous-story"));
     expect(screen.getByTestId("location")).toHaveTextContent("/stories/WLD-001");
-    expect(screen.getByTestId("player-story")).toHaveTextContent("none");
+    expect(screen.getByTestId("player-story")).toHaveTextContent("WLD-001");
     await finishIntro();
+    expect(synth.speak).toHaveBeenCalledTimes(3);
   });
 
   it("applies reader preferences to the story section", () => {
@@ -298,6 +317,7 @@ describe("Story Garden interaction acceptance", () => {
     setReaderSettings({ fontSize: 20, lineHeight: 1.9, measure: 68, theme: "light" });
     renderGarden("YAV-001");
     fireEvent.click(screen.getByRole("button", { name: "Read" }));
+    fireEvent.click(screen.getByRole("button", { name: "Reading settings" }));
 
     const section = document.querySelector("section.story-garden");
     expect(section).not.toBeNull();
