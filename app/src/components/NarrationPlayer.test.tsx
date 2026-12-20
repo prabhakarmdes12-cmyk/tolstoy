@@ -1,6 +1,7 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { PlayerProvider } from "../lib/player";
+import { storyTitleLine } from "../lib/storyTitle";
 import { NarrationPlayer } from "./NarrationPlayer";
 
 class MockUtterance {
@@ -43,6 +44,8 @@ describe("NarrationPlayer", () => {
     expect(screen.getByLabelText("Story text")).toHaveTextContent("There! I’m out in the world at last!");
     fireEvent.click(screen.getByRole("button", { name: "Play" }));
     expect(synth.speak).toHaveBeenCalledTimes(1);
+    // The title card speaks before the first sentence.
+    expect((synth.speak.mock.calls[0][0] as MockUtterance).text).toBe(storyTitleLine("YAV-001"));
     expect(screen.getByTestId("reader-sentence-0")).toHaveClass("active");
     fireEvent.click(screen.getByRole("button", { name: "Replay sentence" }));
     expect(synth.speak).toHaveBeenCalledTimes(2);

@@ -7,6 +7,8 @@ import {
 import { useIntroMusic } from "../lib/introMusicContext";
 import { hasKeyboardModifier, isInteractiveTarget } from "../lib/keyboard";
 import { splitNarrationText } from "../lib/narrationText";
+import { speakStoryTitle } from "../lib/storyTitle";
+import { ReplayIcon } from "./ControlIcons";
 import type { NarrationChunk } from "../lib/narrationText";
 import { estimateFollowAlong } from "../lib/followAlong";
 import type { FollowAlongPosition } from "../lib/followAlong";
@@ -70,6 +72,18 @@ function SceneAudioPlayer({ src, transcript, sceneLabel, language, narratorLabel
   const startAudioRef = useRef<(restart?: boolean) => Promise<void>>(async () => {});
   const autoRequestedRef = useRef<string | null>(null);
   const endingRef = useRef(false);
+  // Scene one opens with the title/author card in audio; these tokens cancel
+  // it on pause, stop, scene change, or unmount so it never overlaps the clip.
+  const titleTokenRef = useRef(0);
+  const titleActiveRef = useRef(false);
+  const titleDoneRef = useRef(false);
+
+  function cancelTitle() {
+    titleTokenRef.current += 1;
+    if (!titleActiveRef.current) return;
+    titleActiveRef.current = false;
+    try { window.speechSynthesis?.cancel(); } catch { /* speech unsupported */ }
+  }
   const intro = useIntroMusic();
   const introRef = useRef(intro);
   const queue = usePlaybackQueue();
@@ -98,6 +112,7 @@ function SceneAudioPlayer({ src, transcript, sceneLabel, language, narratorLabel
     return () => {
       window.removeEventListener(DEVICE_SPEECH_START_EVENT, pauseForDeviceSpeech);
       window.removeEventListener(INTRO_MUSIC_START_EVENT, pauseForIntro);
+      cancelTitle();
       audio?.pause();
       // A scene change invalidates the old handoff callback. A mere Listen/Read
       // prop change keeps the same src and therefore does not run this cleanup.
@@ -116,9 +131,25 @@ function SceneAudioPlayer({ src, transcript, sceneLabel, language, narratorLabel
       audio.currentTime = 0;
       setEnded(false);
     }
+    // Scene one of every story opens with its title and writer in audio.
+    // Replay restarts the card; pause/resume and blocked-play retries do not.
+    if (storyId !== undefined && sceneIndex === 0 && (restart || !titleDoneRef.current)) {
+      if (titleActiveRef.current) cancelTitle();
+      const token = ++titleTokenRef.current;
+      titleActiveRef.current = true;
+      const spoken = await speakStoryTitle(storyId, {
+        lang: language,
+        isActive: () => titleTokenRef.current === token,
+      });
+      titleActiveRef.current = false;
+      if (titleTokenRef.current !== token) return;
+      if (spoken) titleDoneRef.current = true;
+    }
+    const playable = audioRef.current;
+    if (!playable) return;
     try {
       setError("");
-      await audio.play();
+      await playable.play();
     } catch {
       const currentQueue = queueRef.current;
       const queued = currentQueue && currentQueue.status !== "idle" && currentQueue.storyId === storyId && currentQueue.sceneIndex === sceneIndex;
@@ -141,7 +172,10 @@ function SceneAudioPlayer({ src, transcript, sceneLabel, language, narratorLabel
         autoRequestedRef.current = src;
         void startAudioRef.current(restart);
       },
-      pause: () => audioRef.current?.pause(),
+      pause: () => {
+        cancelTitle();
+        audioRef.current?.pause();
+      },
     };
     return registerScene(controller);
   }, [registerScene, sceneIndex, src, storyId]);
@@ -291,7 +325,7 @@ function SceneAudioPlayer({ src, transcript, sceneLabel, language, narratorLabel
           )}
           <span className="audio-play-label">{playText}</span>
         </button>
-        <button className="audio-replay" type="button" onClick={() => requestPlayback(true)} aria-label="Replay" aria-keyshortcuts="R" title={`Replay ${sceneLabel}`}>Replay</button>
+        <button className="audio-replay" type="button" onClick={() => requestPlayback(true)} aria-label="Replay" aria-keyshortcuts="R" title={`Replay ${sceneLabel}`}><ReplayIcon />Replay</button>
         <div className="audio-timeline">
           <input
             type="range"

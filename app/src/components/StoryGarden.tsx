@@ -7,6 +7,7 @@ import { usePlayer } from "../lib/playerContext";
 import { useIntroMusic } from "../lib/introMusicContext";
 import { usePlaybackQueue } from "../lib/playbackQueueContext";
 import type { DemoRetelling, Story, StoryExperience } from "../lib/types";
+import { ChevronLeftIcon, ChevronRightIcon } from "./ControlIcons";
 import { DemoExperience } from "./DemoExperience";
 import { IntroMusicControls } from "./IntroMusicProvider";
 import { NarrationPlayer } from "./NarrationPlayer";
@@ -37,6 +38,11 @@ export function StoryGarden({ story, demo, experience, coverCaption, statusLabel
   useEffect(() => {
     headingRef.current?.focus({ preventScroll: true });
   }, [story.id]);
+
+  // The full reader is on screen here, so the persistent bar collapses to
+  // status + Stop instead of repeating these transport controls.
+  const registerFullTransport = player.registerFullTransport;
+  useEffect(() => registerFullTransport(), [registerFullTransport]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -94,14 +100,14 @@ export function StoryGarden({ story, demo, experience, coverCaption, statusLabel
             </div>
             <nav className="garden-story-nav" aria-label="Previous and next story">
               {previous ? (
-                <StoryLink storyId={previous.id} onClick={clearForNavigation} aria-label="Previous story" title={previous.title.display} data-testid="previous-story">←</StoryLink>
+                <StoryLink storyId={previous.id} onClick={clearForNavigation} aria-label="Previous story" title={previous.title.display} data-testid="previous-story"><ChevronLeftIcon />Prev</StoryLink>
               ) : (
-                <button type="button" disabled aria-label="Previous story" data-testid="previous-story">←</button>
+                <button type="button" disabled aria-label="Previous story" data-testid="previous-story"><ChevronLeftIcon />Prev</button>
               )}
               {next ? (
-                <StoryLink storyId={next.id} onClick={clearForNavigation} aria-label="Next story" title={next.title.display} data-testid="next-story">→</StoryLink>
+                <StoryLink storyId={next.id} onClick={clearForNavigation} aria-label="Next story" title={next.title.display} data-testid="next-story">Next<ChevronRightIcon /></StoryLink>
               ) : (
-                <button type="button" disabled aria-label="Next story" data-testid="next-story">→</button>
+                <button type="button" disabled aria-label="Next story" data-testid="next-story">Next<ChevronRightIcon /></button>
               )}
             </nav>
           </div>

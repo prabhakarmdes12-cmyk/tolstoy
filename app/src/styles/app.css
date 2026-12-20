@@ -507,3 +507,16 @@ p{margin:0 0 1em}
 .listen-mode .garden-meta,.listen-mode .garden-meta .pill{color:#E4EEE9}
 .listen-mode .garden-meta .pill{border-color:#78988B;background:rgba(16,43,37,.5)}
 @media (prefers-reduced-motion:reduce){.follow-along-text{scroll-behavior:auto}.follow-along-chunk{transition:none}}
+
+/* Inline control icons: always paired with visible text or an aria-label. */
+.icon{width:1.05em;height:1.05em;flex:0 0 auto}
+.mode-switch button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.queue-order button{min-width:0;min-height:38px;padding:8px 12px;font-size:.82rem}
+.queue-order .icon{width:1em;height:1em}
+.garden-story-nav a,.garden-story-nav button{gap:6px}
+.player-order{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.player-order .queue-order button{min-height:34px;padding:6px 10px}
+.now-playing-compact .now-playing-controls{margin-left:auto}
+.now-playing-compact .mode-switch{border-color:#9FC0B2;background:rgba(255,255,255,.08)}
+.now-playing-compact .mode-switch button{color:#D7E7E1}
+.now-playing-compact .mode-switch button.active{background:#F3D99B;color:#102B25}

@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { stories, experiences, getStory, languageLabel } from "../lib/content";
 import { usePlaybackQueue } from "../lib/playbackQueueContext";
+import { PlayIcon } from "../components/ControlIcons";
 import { StoryCard } from "../components/StoryCard";
 import { StoryArtwork } from "../components/StoryCover";
 import { StoryLink } from "../components/StoryLink";
@@ -26,7 +27,7 @@ export function Home() {
           <p className="lead">{heroStory.theme} · {languageLabel(heroStory.language)} · {heroStory.readingMinutesEstimate} min</p>
           <div className="btn-row">
             {queue ? (
-              <button className="btn hero-play" type="button" onClick={() => queue.start(heroStory.id)}>Play all</button>
+              <button className="btn hero-play" type="button" onClick={() => queue.start(heroStory.id)}><PlayIcon />Play all</button>
             ) : (
               <StoryLink className="btn hero-play" storyId={heroStory.id}>Open story</StoryLink>
             )}

@@ -9,6 +9,7 @@ import { StoryGarden } from "./StoryGarden";
 import { StoryPage } from "../pages/Story";
 import { StoryIntroProvider } from "./StoryIntroProvider";
 import { NowPlayingBar } from "./NowPlayingBar";
+import { storyTitleLine } from "../lib/storyTitle";
 
 class MockUtterance {
   text: string;
@@ -116,8 +117,13 @@ describe("Story Garden interaction acceptance", () => {
     await user.click(screen.getByRole("button", { name: "Play" }));
     expect(synth.speak).not.toHaveBeenCalled();
     await finishIntro();
+    // The story opens with its title and writer before the first sentence.
     expect(synth.speak).toHaveBeenCalledTimes(1);
-    const first = utteranceAt(synth);
+    const title = utteranceAt(synth);
+    expect(title.text).toBe(storyTitleLine("YAV-001"));
+    act(() => { title.onstart?.(); title.onend?.(); });
+    expect(synth.speak).toHaveBeenCalledTimes(2);
+    const first = utteranceAt(synth, 1);
     act(() => first.onstart?.());
     const expectedWord = first.text.split(/\s+/)[0];
     const wordOffset = first.text.indexOf(expectedWord);
@@ -135,7 +141,7 @@ describe("Story Garden interaction acceptance", () => {
     expect(screen.getByTestId("player-mode")).toHaveTextContent("listen");
     expect(screen.getByTestId("story-transcript")).toBe(transcript);
     expect(screen.getByTestId("active-narration-word")).toHaveTextContent(expectedWord);
-    expect(synth.speak).toHaveBeenCalledTimes(1);
+    expect(synth.speak).toHaveBeenCalledTimes(2);
   });
 
   it("preserves a paused seek position when the layout changes", async () => {
@@ -173,7 +179,7 @@ describe("Story Garden interaction acceptance", () => {
   });
 
   it("hands the dramatic intro to scene narration and exposes music controls", async () => {
-    mockSpeech();
+    const synth = mockSpeech();
     const user = userEvent.setup();
     const { container } = renderGarden("TOL-027");
     const intro = screen.getByTestId("dramatic-intro-audio") as HTMLAudioElement;
@@ -188,6 +194,10 @@ describe("Story Garden interaction acceptance", () => {
     expect(screen.getByRole("button", { name: "Cancel intro before Scene 1 narration" })).toBeInTheDocument();
     expect(screen.queryByRole("button", { name: "Pause Scene 1 narration" })).not.toBeInTheDocument();
     fireEvent.ended(intro);
+    // The scene-0 title card speaks before scene narration begins.
+    await act(async () => {
+      utteranceAt(synth, 0).onend?.();
+    });
     expect(screen.getByRole("button", { name: "Pause Scene 1 narration" })).toBeInTheDocument();
     expect(scene).toBe(container.querySelector(".scene-audio audio"));
   });

@@ -6,6 +6,8 @@ import { hasKeyboardModifier, isInteractiveTarget } from "../lib/keyboard";
 import { getNarrationText, splitNarrationText } from "../lib/narrationText";
 import { useIntroMusic } from "../lib/introMusicContext";
 import { usePlaybackQueue } from "../lib/playbackQueueContext";
+import { PauseIcon, PlayIcon, ReplayIcon, SkipBackIcon, SkipForwardIcon } from "./ControlIcons";
+import { QueueOrderToggle } from "./QueueOrderToggle";
 
 type Props = { storyId: string; label?: string; mode?: ReaderMode };
 
@@ -141,11 +143,12 @@ export function NarrationPlayer({ storyId, label = "Read or listen", mode: modeP
 
       <div className="player-controls player-primary-controls" role="group" aria-label="Playback controls">
         <button className="btn player-play-button" type="button" onClick={togglePlayback} aria-keyshortcuts="Space K" disabled={!p.supported || !hasChunks} aria-label={playText}>
+          {playText === "Pause" ? <PauseIcon /> : <PlayIcon />}
           {playText}
         </button>
-        <button className="btn btn-secondary player-secondary-control" type="button" onClick={p.previousSentence} disabled={!canControlCurrent || cursor === 0 || intro?.isPlaying}>Previous sentence</button>
-        <button className="btn btn-secondary player-secondary-control" type="button" onClick={p.replaySentence} aria-keyshortcuts="R" disabled={!canControlCurrent || intro?.isPlaying}>Replay sentence</button>
-        <button className="btn btn-secondary player-secondary-control" type="button" onClick={p.nextSentence} disabled={!canControlCurrent || cursor >= chunks.length - 1 || intro?.isPlaying}>Next sentence</button>
+        <button className="btn btn-secondary player-secondary-control" type="button" onClick={p.previousSentence} disabled={!canControlCurrent || cursor === 0 || intro?.isPlaying}><SkipBackIcon />Previous sentence</button>
+        <button className="btn btn-secondary player-secondary-control" type="button" onClick={p.replaySentence} aria-keyshortcuts="R" disabled={!canControlCurrent || intro?.isPlaying}><ReplayIcon />Replay sentence</button>
+        <button className="btn btn-secondary player-secondary-control" type="button" onClick={p.nextSentence} disabled={!canControlCurrent || cursor >= chunks.length - 1 || intro?.isPlaying}><SkipForwardIcon />Next sentence</button>
       </div>
 
       <label className="field narration-seek">
@@ -198,7 +201,11 @@ export function NarrationPlayer({ storyId, label = "Read or listen", mode: modeP
           </div>
           <div className="player-options">
             <label><input type="checkbox" checked={p.highlight} onChange={(event) => p.setHighlight(event.target.checked)} /> Highlight the current sentence / word</label>
-            <button className="btn btn-secondary btn-sm" type="button" onClick={() => isQueued && queue ? queue.restart() : p.playStory(storyId, { restart: true })} disabled={!p.supported || !hasChunks || intro?.isPlaying}>Restart story</button>
+            <span className="player-order">
+              <span className="small">Collection order</span>
+              <QueueOrderToggle />
+            </span>
+            <button className="btn btn-secondary btn-sm" type="button" onClick={() => isQueued && queue ? queue.restart() : p.playStory(storyId, { restart: true })} disabled={!p.supported || !hasChunks || intro?.isPlaying}><ReplayIcon />Restart story</button>
           </div>
           <div className="shortcut-help">
             <span>Keyboard shortcuts</span>

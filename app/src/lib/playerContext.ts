@@ -39,6 +39,14 @@ export type PlayerContextValue = {
   nextStory: () => void;
   prevStory: () => void;
   percent: number;
+  /**
+   * True while a full on-page player (story reader) is mounted. The persistent
+   * bar then shows compact status + Stop instead of repeating the same
+   * transport controls.
+   */
+  fullTransport: boolean;
+  /** Register a full on-page transport; returns the cleanup function. */
+  registerFullTransport: () => () => void;
 };
 
 export const PlayerContext = createContext<PlayerContextValue | null>(null);

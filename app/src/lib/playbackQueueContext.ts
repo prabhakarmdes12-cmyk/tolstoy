@@ -2,6 +2,9 @@ import { createContext, useContext } from "react";
 
 export type PlaybackQueueStatus = "idle" | "transitioning" | "playing" | "paused" | "ended";
 
+/** Collection playback order: classic story order or a shuffled run. */
+export type PlaybackOrderMode = "sequential" | "shuffle";
+
 export type SceneController = {
   storyId: string;
   sceneIndex: number;
@@ -14,6 +17,8 @@ export type PlaybackQueueValue = {
   storyId: string | null;
   sceneIndex: number;
   message: string;
+  orderMode: PlaybackOrderMode;
+  setOrderMode: (mode: PlaybackOrderMode) => void;
   start: (storyId: string, sceneIndex?: number) => void;
   toggle: (storyId: string, sceneIndex?: number) => void;
   pause: () => void;

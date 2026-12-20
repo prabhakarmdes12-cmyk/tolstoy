@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { DemoRetelling, StoryExperience } from "../lib/types";
 import { getStory, hasDemoClearance, hasExperienceClearance } from "../lib/content";
 import { SceneAudio } from "./SceneAudio";
+import { ChevronLeftIcon, ChevronRightIcon } from "./ControlIcons";
 import { ImaginationStudio, NoticeWonder, PictureSequence } from "./ExperienceExtras";
 import { usePlaybackQueue } from "../lib/playbackQueueContext";
 
@@ -167,8 +168,8 @@ export function DemoExperience({ demo, experience, mode = "listen" }: { demo: De
           />
         )}
         <div className="scene-nav" role="group" aria-label="Scene navigation">
-          <button type="button" className="btn btn-secondary" onClick={() => goToScene(scene - 1, isRead)} disabled={scene === 0}>Back</button>
-          <button type="button" className="btn" onClick={() => goToScene(scene + 1, isRead)} disabled={scene === demo.scenes.length - 1}>Next scene</button>
+          <button type="button" className="btn btn-secondary" onClick={() => goToScene(scene - 1, isRead)} disabled={scene === 0}><ChevronLeftIcon />Back</button>
+          <button type="button" className="btn" onClick={() => goToScene(scene + 1, isRead)} disabled={scene === demo.scenes.length - 1}>Next scene<ChevronRightIcon /></button>
           <span className="counter">{scene + 1} / {demo.scenes.length}</span>
         </div>
         <details className="small scene-keyboard-help">

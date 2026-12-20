@@ -7,7 +7,7 @@ import { useIntroMusic } from "../lib/introMusicContext";
 import { hasKeyboardModifier, isInteractiveTarget } from "../lib/keyboard";
 import { usePlayer } from "../lib/playerContext";
 import { PlaybackQueueContext } from "../lib/playbackQueueContext";
-import type { PlaybackQueueStatus, PlaybackQueueValue, SceneController } from "../lib/playbackQueueContext";
+import type { PlaybackOrderMode, PlaybackQueueStatus, PlaybackQueueValue, SceneController } from "../lib/playbackQueueContext";
 
 const ADVANCE_DELAY_MS = 1_200;
 const SPEECH_START_TIMEOUT_MS = 8_000;
@@ -44,10 +44,13 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
   const statusRef = useRef<PlaybackQueueStatus>("idle");
   const storyIdRef = useRef<string | null>(null);
   const sceneIndexRef = useRef(0);
+  const orderModeRef = useRef<PlaybackOrderMode>("sequential");
+  const shuffleBagRef = useRef<string[]>([]);
   const [status, setStatus] = useState<PlaybackQueueStatus>("idle");
   const [storyId, setStoryId] = useState<string | null>(null);
   const [sceneIndex, setSceneIndex] = useState(0);
   const [message, setMessage] = useState("");
+  const [orderMode, setOrderModeState] = useState<PlaybackOrderMode>("sequential");
 
   useEffect(() => { playerRef.current = player; });
   useEffect(() => { musicRef.current = music; });
@@ -73,6 +76,45 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
       clearTimeout(advanceTimerRef.current);
       advanceTimerRef.current = null;
     }
+  }, []);
+
+  // A shuffled run is a shuffled bag of every other story, consumed as the
+  // queue advances, so each story plays once before the collection ends.
+  const buildShuffleBag = useCallback((excludeId: string | null) => {
+    const pool = stories.map((story) => story.id).filter((id) => id !== excludeId);
+    for (let index = pool.length - 1; index > 0; index -= 1) {
+      const swap = Math.floor(Math.random() * (index + 1));
+      [pool[index], pool[swap]] = [pool[swap], pool[index]];
+    }
+    shuffleBagRef.current = pool;
+  }, []);
+
+  const setOrderMode = useCallback((mode: PlaybackOrderMode) => {
+    orderModeRef.current = mode;
+    setOrderModeState(mode);
+    if (mode === "shuffle") buildShuffleBag(storyIdRef.current);
+    else shuffleBagRef.current = [];
+    if (statusRef.current !== "idle") {
+      setMessage(mode === "shuffle" ? "Shuffle on. The collection plays in a random order." : "Sequential order. The collection plays in story order.");
+    }
+  }, [buildShuffleBag]);
+
+  /** Look at the next story without consuming it (used for the “Next:” hint). */
+  const peekNextId = useCallback((): string | null => {
+    const id = storyIdRef.current;
+    if (!id) return null;
+    if (orderModeRef.current === "shuffle") return shuffleBagRef.current[0] || null;
+    const index = stories.findIndex((story) => story.id === id);
+    return index >= 0 ? stories[index + 1]?.id || null : null;
+  }, []);
+
+  /** Consume the next story for auto-advance or an explicit Next press. */
+  const consumeNextId = useCallback((): string | null => {
+    const id = storyIdRef.current;
+    if (!id) return null;
+    if (orderModeRef.current === "shuffle") return shuffleBagRef.current.shift() || null;
+    const index = stories.findIndex((story) => story.id === id);
+    return index >= 0 ? stories[index + 1]?.id || null : null;
   }, []);
 
   const stop = useCallback(() => {
@@ -161,8 +203,10 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
   }, [clearAdvanceTimer, commitScene, commitStatus, commitStory, location.pathname, navigate, startNarration]);
 
   const start = useCallback((id: string, nextScene = 0) => {
+    // A fresh collection run always gets a fresh shuffled order.
+    if (orderModeRef.current === "shuffle") buildShuffleBag(id);
     goToStory(id, nextScene, true, true);
-  }, [goToStory]);
+  }, [buildShuffleBag, goToStory]);
 
   const resume = useCallback(() => {
     const id = storyIdRef.current;
@@ -219,20 +263,26 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
     clearAdvanceTimer();
     const id = storyIdRef.current;
     if (!id || statusRef.current !== "playing") return;
-    const index = stories.findIndex((story) => story.id === id);
-    const next = index >= 0 ? stories[index + 1] : undefined;
-    if (!next) {
+    const nextId = peekNextId();
+    if (!nextId) {
       commitStatus("ended");
-      setMessage("You’ve reached the end of the collection.");
+      setMessage(orderModeRef.current === "shuffle"
+        ? "You’ve reached the end of the shuffled collection."
+        : "You’ve reached the end of the collection.");
       musicRef.current?.pauseBackground();
       return;
     }
-    setMessage(`Next: ${next.title.display}`);
+    const nextStory = stories.find((story) => story.id === nextId);
+    setMessage(`Next: ${nextStory?.title.display || nextId}`);
     advanceTimerRef.current = setTimeout(() => {
       advanceTimerRef.current = null;
-      if (statusRef.current === "playing" && storyIdRef.current === id) goToStory(next.id, 0, true, true);
+      if (statusRef.current !== "playing" || storyIdRef.current !== id) return;
+      // Re-read the order at fire time: the mode may have changed while waiting.
+      const targetId = consumeNextId();
+      if (!targetId) return;
+      goToStory(targetId, 0, true, true);
     }, ADVANCE_DELAY_MS);
-  }, [clearAdvanceTimer, commitStatus, goToStory]);
+  }, [clearAdvanceTimer, commitStatus, consumeNextId, goToStory, peekNextId]);
 
   const syncScene = useCallback((next: "playing" | "paused" | "ended" | "error", id: string, index: number, detail = "") => {
     if (statusRef.current === "idle" || statusRef.current === "transitioning" || storyIdRef.current !== id || sceneIndexRef.current !== index) return;
@@ -272,12 +322,13 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
       selectScene(id, sceneIndexRef.current + 1);
       return;
     }
-    const index = stories.findIndex((story) => story.id === id);
-    const target = index >= 0 ? stories[index + 1] : undefined;
+    const targetId = consumeNextId();
+    if (!targetId) return;
     const shouldPlay = statusRef.current === "playing" || statusRef.current === "transitioning";
-    if (target) goToStory(target.id, 0, shouldPlay, shouldPlay);
-  }, [goToStory, selectScene]);
+    goToStory(targetId, 0, shouldPlay, shouldPlay);
+  }, [consumeNextId, goToStory, selectScene]);
 
+  // Previous always steps back in canonical story order, even while shuffled.
   const previous = useCallback(() => {
     const id = storyIdRef.current;
     if (!id || statusRef.current === "idle") return;
@@ -299,11 +350,15 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
   }, []);
 
   // Device narration reports completion through the shared player. Recorded
-  // scenes use syncScene instead; the two paths never race.
+  // scenes use syncScene instead; the two paths never race. The advance is
+  // deferred a tick so this effect only synchronizes with the external player
+  // state and the queue updates from the timer, not from inside the effect.
   useEffect(() => {
     const id = storyId;
     if (status !== "playing" || !id || getExperience(id)) return;
-    if (player.storyId === id && player.state === "ended") scheduleNextStory();
+    if (player.storyId !== id || player.state !== "ended") return;
+    const handle = window.setTimeout(() => scheduleNextStory(), 0);
+    return () => window.clearTimeout(handle);
   }, [player.state, player.storyId, scheduleNextStory, status, storyId]);
 
   useEffect(() => {
@@ -405,7 +460,7 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
   }, [clearAdvanceTimer]);
 
   const value: PlaybackQueueValue = {
-    status, storyId, sceneIndex, message,
+    status, storyId, sceneIndex, message, orderMode, setOrderMode,
     start, toggle, pause, resume, restart, stop, next, previous,
     selectScene, syncScene, registerScene,
   };

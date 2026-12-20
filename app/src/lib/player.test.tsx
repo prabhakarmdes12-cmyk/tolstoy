@@ -102,23 +102,24 @@ describe("PlayerProvider", () => {
     renderPlayer();
 
     await user.click(screen.getByRole("button", { name: "Read device story" }));
-    const first = spokenUtterance(synth);
-    act(() => {
-      first.onstart?.();
-      first.onend?.();
-    });
+    // The title card is utterance 0; completing it starts the first sentence.
+    const title = spokenUtterance(synth);
+    act(() => { title.onstart?.(); title.onend?.(); });
     expect(synth.speak).toHaveBeenCalledTimes(2);
-    const second = spokenUtterance(synth, 1);
+    const first = spokenUtterance(synth, 1);
+    act(() => { first.onstart?.(); first.onend?.(); });
+    expect(synth.speak).toHaveBeenCalledTimes(3);
+    const second = spokenUtterance(synth, 2);
     expect(screen.getByTestId("player-cursor")).toHaveTextContent("1");
 
     await user.click(screen.getByRole("button", { name: "Pause device story" }));
     expect(screen.getByTestId("player-state")).toHaveTextContent("paused");
     act(() => second.onend?.());
-    expect(synth.speak).toHaveBeenCalledTimes(2);
+    expect(synth.speak).toHaveBeenCalledTimes(3);
 
     await user.click(screen.getByRole("button", { name: "Resume device story" }));
-    expect(synth.speak).toHaveBeenCalledTimes(3);
-    expect(spokenUtterance(synth, 2).text).toBe(second.text);
+    expect(synth.speak).toHaveBeenCalledTimes(4);
+    expect(spokenUtterance(synth, 3).text).toBe(second.text);
 
     await user.click(screen.getByRole("button", { name: "Stop device story" }));
     expect(screen.getByTestId("player-state")).toHaveTextContent("idle");

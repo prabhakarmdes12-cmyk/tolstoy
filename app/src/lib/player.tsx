@@ -1,6 +1,7 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import { stories } from "./content";
 import { announceDeviceSpeechPause, announceDeviceSpeechStart, INTRO_MUSIC_START_EVENT, SCENE_AUDIO_START_EVENT } from "./audioEvents";
+import { speakStoryTitle } from "./storyTitle";
 import { hasKeyboardModifier, isInteractiveTarget } from "./keyboard";
 import { useIntroMusic } from "./introMusicContext";
 import { getNarrationLanguage, getNarrationText, splitNarrationText } from "./narrationText";
@@ -70,6 +71,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const [wordCursor, setWordCursor] = useState<number | null>(null);
   const [state, setState] = useState<PlayerState>("idle");
   const [message, setMessage] = useState("");
+  const [fullTransportCount, setFullTransportCount] = useState(0);
 
   const gen = useRef(0);
   const introRef = useRef(intro);
@@ -361,8 +363,13 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       setMessage("There is no text to read for this record.");
       return;
     }
-    const requested = opts?.startAt ?? (opts?.restart ? 0 : same && stateRef.current !== "ended" ? cursorRef.current : 0);
+    const previousState = stateRef.current;
+    const requested = opts?.startAt ?? (opts?.restart ? 0 : same && previousState !== "ended" ? cursorRef.current : 0);
     const startAt = Math.max(0, Math.min(requested, nextChunks.length - 1));
+    // A story that starts from its first sentence opens with its title and
+    // writer in audio. Resuming mid-story, seeking, or replaying a sentence
+    // never repeats the title card.
+    const announceTitle = startAt === 0 && (Boolean(opts?.restart) || !same || previousState === "ended" || previousState === "idle");
     gen.current++;
     synth.cancel();
     announceDeviceSpeechStart();
@@ -377,7 +384,32 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     if (sleepMinutesRef.current > 0 && sleepRemainingRef.current === null) {
       armSleepTimer(sleepMinutesRef.current, false);
     }
-    speakFrom(id, nextChunks, startAt, gen.current);
+    const token = gen.current;
+    const lang = getNarrationLanguage(id);
+    const voice = pickVoice(lang);
+    const startContent = () => {
+      if (token !== gen.current) return;
+      speakFrom(id, nextChunks, startAt, token);
+    };
+    if (announceTitle) {
+      // The title card speaks first; a failed or cancelled title never blocks
+      // the story itself. onComplete runs synchronously from the utterance
+      // callbacks so the first sentence follows without a microtask hop.
+      void speakStoryTitle(id, {
+        lang,
+        rate: rateRef.current,
+        voice,
+        isActive: () => token === gen.current,
+        onStart: () => {
+          if (token !== gen.current) return;
+          changeState("playing");
+          setMessage(voice ? `Reading with ${voice.name}.` : "Reading with the device default voice.");
+        },
+        onComplete: () => startContent(),
+      });
+    } else {
+      startContent();
+    }
   }
 
   /** All user-facing device playback entries share the route's intro provider. */
@@ -420,6 +452,11 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   function pause() {
     pauseWithMessage();
   }
+
+  const registerFullTransport = useCallback(() => {
+    setFullTransportCount((count) => count + 1);
+    return () => setFullTransportCount((count) => Math.max(0, count - 1));
+  }, []);
 
   function resume() {
     const id = storyIdRef.current;
@@ -529,7 +566,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     rate, setRate: updateRate, highlight, setHighlight,
     sleepMinutes, sleepRemaining, setSleepMinutes: updateSleepMinutes, message,
     playStory, seekStory, clearStory, pause, resume, stop, restart, replaySentence, nextSentence, previousSentence,
-    nextStory, prevStory, percent,
+    nextStory, prevStory, percent, fullTransport: fullTransportCount > 0, registerFullTransport,
   };
   return <PlayerContext.Provider value={value}>{children}</PlayerContext.Provider>;
 }
