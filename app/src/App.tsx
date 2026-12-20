@@ -12,6 +12,7 @@ const Home = lazy(() => import("./pages/Home").then(m => ({ default: m.Home })))
 const Stories = lazy(() => import("./pages/Stories").then(m => ({ default: m.Stories })));
 const StoryPage = lazy(() => import("./pages/Story").then(m => ({ default: m.StoryPage })));
 const About = lazy(() => import("./pages/About").then(m => ({ default: m.About })));
+const EditorApp = lazy(() => import("./editor/EditorApp").then(m => ({ default: m.EditorApp })));
 
 export default function App() {
   useEffect(() => {
@@ -39,6 +40,7 @@ export default function App() {
                   <Route path="/stories" element={<Stories />} />
                   <Route path="/stories/:id" element={<StoryPage />} />
                   <Route path="/about" element={<About />} />
+                  <Route path="/editor/*" element={<EditorApp />} />
                   <Route path="*" element={<Home />} />
                 </Routes>
               </Suspense>

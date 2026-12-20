@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build && node scripts/check-build.mjs",
     "lint": "oxlint",
     "test": "npm run test:content && npm run test:render && npm run test:interaction",
-    "test:content": "node --test ../scripts/release-gates.test.cjs ../scripts/global-sources.test.cjs ../scripts/validate-content.test.cjs ../scripts/story-music.test.cjs ../scripts/review-tracker.test.cjs && node ../scripts/validate-content.cjs",
+    "test:content": "node --test ../scripts/release-gates.test.cjs ../scripts/global-sources.test.cjs ../scripts/validate-content.test.cjs ../scripts/story-music.test.cjs ../scripts/review-tracker.test.cjs ../scripts/editor-store.test.cjs && node ../scripts/validate-content.cjs",
     "test:render": "node scripts/smoke-render.mjs",
     "test:interaction": "vitest run",
     "preview": "vite preview"

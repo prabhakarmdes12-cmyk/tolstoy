@@ -36,6 +36,7 @@ Three pilots include nine AI-generated draft WebP illustrations and nine revised
 - `content/inventory.json` — derived audit of the 104-record supplied package.
 - `content/canonical/` — schema 2.0.0 canonical aggregates and derived per-story views, including the separate global-candidate aggregate.
 - `content/production/` — derived JSON/CSV production manifest covering all 234 records.
+- `content/editorial/` — internal Story Editor state: workflow states/checklist/review drafts (`workflow.json`), version snapshots, and the activity log; never shipped to readers.
 - `content/experiences/pilots.json` — separate prototype art, narration, transcript, credit, and interaction manifest.
 - `content/experiences/covers.json` — fail-closed generated-cover draft manifest; sources and review states remain separate from canonical clearance.
 - `content/experiences/source-art/covers/` and `cover-prompts/` — durable JPEG masters and reproducible batch commissions.
@@ -55,7 +56,23 @@ npm run build
 npm run dev
 ```
 
-The content validator checks source fidelity, unique IDs, canonical/app/per-story copy freshness, global XHTML/title/paragraph and SHA-256 license/source correspondence, blocked cover commissions, demo references, experience assets and transcripts, generated-cover sources/derivatives and review states, manifest consistency, and the encoded publication-evidence gates. `npm test` runs 22 Node tests (including negative gates, source/import/corruption fixtures, local WAV format and loop-boundary checks, one-shot intro checks, and review-tracker music-inventory/evidence tests), server-rendered smoke checks, and **62 jsdom interaction tests across 13 files**. Coverage includes browser/manifest parity for all 234 records, Listen/Read position preservation, boundary/estimated highlighting, transition/music handoff and cancellation, optional-bed defaults/ducking/controls/retry, queue cancellation, visibility cleanup, and blocked-music fallback, keyboard controls, Previous/Next Story navigation, spoken title/writer pre-roll, sequential/shuffle queue order, compact-vs-full persistent bar, and route-level semantics. These tests do not replace real-browser playback, listening, visual, motion, or assistive-technology review. Synthesis does not establish listening approval or rights clearance. Lint reports zero warnings and zero errors; see `docs/IMPLEMENTATION_STATUS.md` for the remaining backlog.
+The content validator checks source fidelity, unique IDs, canonical/app/per-story copy freshness, global XHTML/title/paragraph and SHA-256 license/source correspondence, blocked cover commissions, demo references, experience assets and transcripts, generated-cover sources/derivatives and review states, manifest consistency, and the encoded publication-evidence gates. `npm test` runs 32 Node tests (including negative gates, source/import/corruption fixtures, local WAV format and loop-boundary checks, one-shot intro checks, review-tracker music-inventory/evidence tests, and Story Editor workflow/gate tests), server-rendered smoke checks, and **67 jsdom interaction tests across 14 files**. Coverage includes browser/manifest parity for all 234 records, Listen/Read position preservation, boundary/estimated highlighting, transition/music handoff and cancellation, optional-bed defaults/ducking/controls/retry, queue cancellation, visibility cleanup, and blocked-music fallback, keyboard controls, Previous/Next Story navigation, spoken title/writer pre-roll, sequential/shuffle queue order, compact-vs-full persistent bar, Story Editor authentication/listing/publishing flows, and route-level semantics. These tests do not replace real-browser playback, listening, visual, motion, or assistive-technology review. Synthesis does not establish listening approval or rights clearance. Lint reports zero warnings and zero errors; see `docs/IMPLEMENTATION_STATUS.md` for the remaining backlog.
+
+## Story Editor (founder workflow)
+
+The entire editorial and publishing workflow runs from a graphical interface — no JSON edits, no CLI commands, no source changes:
+
+```bash
+cd app
+npm run dev        # the editor API exists only on the dev/preview server
+# open http://localhost:5173/editor
+```
+
+- **Sign in** with the editor passphrase (`STORY_EDITOR_PASSPHRASE` in `.env`, see `.env.example`; development default `story-garden-editor`). The route is not linked from public navigation.
+- **Open any of the 234 stories** and work in five states: **Draft → In Review → Approved → Published**, plus **Unpublished** when a live story is pulled back.
+- **Tabs:** edit the story text (with reviewer name — the preserved source is never overwritten), preview illustrations/scenes/narration and listen with the device voice, enter source provenance (read-only) and rights information, work the six-item review checklist and record your review, and browse version history with restore plus an internal activity log.
+- **Publish Story** appears once a story is Approved, and only fires when every clearance gate passes — editorial, sensitivity/age, required specialist reviews, rights, narration, illustrations, and any selected demo/experience. Blockers are listed honestly; the server re-checks with the same logic as the content validator, so checks cannot be bypassed. A rights change that breaks clearance on a live story auto-unpublishes it.
+- Provenance, version history, and review evidence are retained internally under `content/editorial/` and are never exposed to readers or children using the site.
 
 ## Content workflow
 
