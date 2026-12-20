@@ -1,6 +1,6 @@
 import { useMemo, useState, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
-import { stories, THEMES, COLLECTIONS, LANGUAGES, getDemo, getDisplayText, languageLabel } from "../lib/content";
+import { stories, THEMES, COLLECTIONS, LANGUAGES, getDemo, getDisplayText, languageLabel, storyLength, SHORT_STORY_MAX_MINUTES } from "../lib/content";
 import { StoryCard } from "../components/StoryCard";
 
 export function Stories() {
@@ -10,6 +10,7 @@ export function Stories() {
   const [collection, setCollection] = useState(params.get("collection") || "all");
   const [theme, setTheme] = useState(params.get("theme") || "all");
   const [demoOnly, setDemoOnly] = useState(params.get("demo") === "1");
+  const [len, setLen] = useState(params.get("len") || "all");
 
   useEffect(() => {
     const next = new URLSearchParams();
@@ -18,8 +19,9 @@ export function Stories() {
     if (collection !== "all") next.set("collection", collection);
     if (theme !== "all") next.set("theme", theme);
     if (demoOnly) next.set("demo", "1");
+    if (len !== "all") next.set("len", len);
     setParams(next, { replace: true });
-  }, [q, lang, collection, theme, demoOnly, setParams]);
+  }, [q, lang, collection, theme, demoOnly, len, setParams]);
 
   const filtered = useMemo(() => {
     const n = q.trim().toLowerCase();
@@ -28,13 +30,14 @@ export function Stories() {
       if (lang !== "all" && s.language !== lang) return false;
       if (collection !== "all" && s.collection !== collection) return false;
       if (theme !== "all" && s.theme !== theme) return false;
+      if (len !== "all" && storyLength(s) !== len) return false;
       if (n) {
         const hay = `${s.id} ${s.title.display} ${s.theme} ${s.author} ${s.collection} ${s.region || ""} ${s.tradition || ""} ${getDisplayText(s)}`.toLowerCase();
         if (!hay.includes(n)) return false;
       }
       return true;
     });
-  }, [q, lang, collection, theme, demoOnly]);
+  }, [q, lang, collection, theme, demoOnly, len]);
 
   return (
     <section className="section catalog-page">
@@ -79,6 +82,14 @@ export function Stories() {
                 <select id="demo" value={demoOnly ? "demo" : "all"} onChange={e => setDemoOnly(e.target.value === "demo")}>
                   <option value="all">All stories</option>
                   <option value="demo">Illustrated only</option>
+                </select>
+              </div>
+              <div className="field">
+                <label htmlFor="len">Length</label>
+                <select id="len" value={len} onChange={e => setLen(e.target.value)}>
+                  <option value="all">Any length</option>
+                  <option value="short">Short · up to {SHORT_STORY_MAX_MINUTES} min</option>
+                  <option value="long">Long · {SHORT_STORY_MAX_MINUTES + 1}+ min</option>
                 </select>
               </div>
             </div>

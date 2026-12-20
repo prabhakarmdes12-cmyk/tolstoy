@@ -2,13 +2,14 @@ import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import App from "./App";
 import demoData from "./content/demo-retellings.canonical.json";
-import { getStory } from "./lib/content";
+import { getStory, stories } from "./lib/content";
 
 describe("App landing and accessible experience routes", () => {
   it("renders the cinematic landing, Play all, pilot artwork, and focusable skip target", async () => {
     window.history.pushState({}, "", "/");
-    const hero = getStory("TOL-001");
-    if (!hero) throw new Error("TOL-001 is missing");
+    // The hero is the editor-featured story; plain shelves fall back to the first record.
+    const hero = stories.find((story) => story.featured) ?? getStory("TOL-001");
+    if (!hero) throw new Error("hero story is missing");
     const { container } = render(<App />);
 
     expect(await screen.findByRole("heading", { name: hero.title.display, level: 1 })).toHaveAttribute("lang", "hi");

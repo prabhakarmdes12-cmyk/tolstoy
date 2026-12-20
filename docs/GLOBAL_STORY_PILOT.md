@@ -2,7 +2,7 @@
 
 ## Status and scope
 
-This is the first sourcing increment toward the request for **100 additional stories from around the world**. It adds **10 provisional candidates**, not 100 finished stories and not a finalized 10-story literary pilot. Ninety requested additions remain unsourced. The existing 104 supplied-package records and 120 Aesop previews are unchanged, so the catalog now contains 234 records.
+This is the first sourcing increment toward the request for **100 additional stories from around the world**. It adds **10 provisional candidates**, not 100 finished stories and not a finalized 10-story literary pilot. Ninety requested additions remain unsourced. The existing 104 supplied-package records and 120 Aesop previews are unchanged, so the catalog contained 234 records at the time of this increment (235 after the later featured-original addition).
 
 All ten new records are English-language digital editions. `GLB-007` additionally preserves Zuni-language songs without verified inline language markup, pronunciation, or translation review. The records are **not** represented as native-language editions or approved translations. The present set covers South Asia, Europe, Polynesia, and North America; it does not yet represent Africa, East Asia, Latin America, the Middle East, or the world’s languages equitably. No record has established “Tolstoy level” quality, cultural suitability, age appropriateness, accessibility, or publication rights. Catalog count is not a literary-quality metric.
 

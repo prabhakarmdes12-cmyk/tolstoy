@@ -118,6 +118,10 @@ function makeFixture(t, { stories } = {}) {
     path.join(root, "content/canonical/global-stories.canonical.json"),
     `${JSON.stringify({ schemaVersion: "2.0.0", count: 0, stories: [] }, null, 2)}\n`
   );
+  fs.writeFileSync(
+    path.join(root, "content/canonical/originals.canonical.json"),
+    `${JSON.stringify({ schemaVersion: "2.0.0", count: 0, stories: [] }, null, 2)}\n`
+  );
   return root;
 }
 

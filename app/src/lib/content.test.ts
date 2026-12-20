@@ -14,7 +14,9 @@ import {
   hasSensitivityApproval,
   hasTextApproval,
   isPublished,
+  SHORT_STORY_MAX_MINUTES,
   stories,
+  storyLength,
 } from "./content";
 
 type ManifestRecord = {
@@ -181,5 +183,27 @@ describe("publication gates", () => {
       expect(record.experience, `${story.id} experience-metadata parity`).toEqual(experience ? { ...experience, clearanceValid: hasExperienceClearance(experience) } : null);
       expect(isPublished(story), `${story.id} publication parity`).toBe(record.pipeline.published);
     }
+  });
+});
+
+describe("featured and short/long shelves", () => {
+  it("tops the catalog with the editor-featured original", () => {
+    const featured = stories.find((story) => story.featured);
+    expect(featured?.id).toBe("GVN-001");
+    expect(stories[0]?.id).toBe("GVN-001");
+    expect(featured?.collection).toBe("कहानी का पेड़");
+    expect(featured?.availability).toBe("catalog_only");
+  });
+
+  it("labels stories short at five minutes or less, long above", () => {
+    const short = stories.filter((story) => story.readingMinutesEstimate <= SHORT_STORY_MAX_MINUTES);
+    const long = stories.filter((story) => story.readingMinutesEstimate > SHORT_STORY_MAX_MINUTES);
+    expect(short.length).toBeGreaterThan(0);
+    expect(long.length).toBeGreaterThan(0);
+    expect(short.every((story) => storyLength(story) === "short")).toBe(true);
+    expect(long.every((story) => storyLength(story) === "long")).toBe(true);
+    const featured = getStory("GVN-001");
+    if (!featured) throw new Error("GVN-001 is missing");
+    expect(storyLength(featured)).toBe("long");
   });
 });

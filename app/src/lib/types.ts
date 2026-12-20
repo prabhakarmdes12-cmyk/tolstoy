@@ -56,6 +56,16 @@ export interface StoryEditorial {
   reviewFlags?: string[];
 }
 
+export interface StoryPlate {
+  /** Chapter number whose heading is followed by this plate (अध्याय headings). */
+  afterChapter: number;
+  /** Browser asset path, e.g. /media/plates/GVN-001-01.webp. */
+  src: string;
+  /** Preserved source JPEG under content/experiences/source-art/plates/. */
+  source: string;
+  alt: string;
+}
+
 export interface Story {
   id: string;
   title: { native: string; display: string };
@@ -80,6 +90,10 @@ export interface Story {
   editorial: StoryEditorial;
   interactive: { status: string; template: string | null; demoScriptId?: string };
   availability: Availability;
+  /** Editor-selected hero treatment for the home shelf and catalog top. */
+  featured?: boolean;
+  /** Optional chapter plates, rendered right after their chapter heading. */
+  plates?: StoryPlate[];
 }
 
 export interface DemoRetelling {

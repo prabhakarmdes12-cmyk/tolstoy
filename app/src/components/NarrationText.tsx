@@ -1,8 +1,10 @@
-import { Fragment, useEffect, useRef } from "react";
+import { Fragment, useEffect, useMemo, useRef } from "react";
 import { usePlayer } from "../lib/playerContext";
 import { getStory } from "../lib/content";
 import { getNarrationText, splitNarrationText } from "../lib/narrationText";
 import { getBookmarks } from "../lib/bookmarks";
+import { isChapterHeading } from "../lib/chapters";
+import type { StoryPlate } from "../lib/types";
 
 /** Word-level rendering for the active narration sentence. */
 export function ChunkContent({ text, wordCursor }: { text: string; wordCursor: number | null }) {
@@ -59,6 +61,17 @@ export function NarrationText({ storyId, variant, showBookmarks = false, classNa
   const bookmarked = new Set((showBookmarks ? getBookmarks(storyId) : []).map((item) => item.sentence));
   const activeRef = useRef<HTMLSpanElement | null>(null);
 
+  // Chapter plates are keyed by the chapter whose heading they follow.
+  const plateByChapter = useMemo(() => {
+    const map = new Map<number, StoryPlate[]>();
+    for (const plate of story?.plates ?? []) {
+      const list = map.get(plate.afterChapter) ?? [];
+      list.push(plate);
+      map.set(plate.afterChapter, list);
+    }
+    return map;
+  }, [story]);
+
   // Keep the spoken sentence in view while narration runs, without yanking
   // the page around while the reader is idle.
   useEffect(() => {
@@ -95,23 +108,48 @@ export function NarrationText({ storyId, variant, showBookmarks = false, classNa
       {chunks.map((chunk, index) => {
         const active = index === activeIndex && p.highlight && (state === "playing" || state === "paused");
         const flag = bookmarked.has(index);
+        const isHeading = chunk.paragraphStart && isChapterHeading(chunk.text);
+        const afterHeading =
+          chunk.paragraphStart &&
+          index > 0 &&
+          chunks[index - 1].paragraphStart &&
+          isChapterHeading(chunks[index - 1].text);
+        const chapterNumber = isHeading ? Number(chunk.text.match(/^अध्याय\s+(\d+)/)?.[1]) : null;
+        const chapterPlates = chapterNumber !== null ? plateByChapter.get(chapterNumber) : undefined;
+        const chunkSpan = (
+          <span
+            ref={index === activeIndex ? activeRef : undefined}
+            className={`narration-chunk${active ? " active" : ""}${variant === "read" ? " seekable" : ""}`}
+            aria-current={index === activeIndex && (state === "playing" || state === "paused") ? "true" : undefined}
+            data-testid={`reader-sentence-${index}`}
+            data-highlight={active ? (p.wordCursor === null ? "sentence" : "word") : undefined}
+            onClick={variant === "read" ? () => startFrom(index) : undefined}
+          ><ChunkContent
+            text={chunk.text}
+            wordCursor={active && variant === "read" ? p.wordCursor : null}
+          /></span>
+        );
         return (
           <Fragment key={`${index}-${chunk.text.slice(0, 16)}`}>
-            {chunk.paragraphStart && index > 0 && <span className="reader-paragraph-break" aria-hidden="true"><br /><br /></span>}
+            {chunk.paragraphStart && index > 0 && !isHeading && !afterHeading && (
+              <span className="reader-paragraph-break" aria-hidden="true"><br /><br /></span>
+            )}
             {flag && (
               <span className="bookmark-flag" data-testid={`bookmark-flag-${index}`} title="Bookmarked" aria-hidden="true">◆ </span>
             )}
-            <span
-              ref={index === activeIndex ? activeRef : undefined}
-              className={`narration-chunk${active ? " active" : ""}${variant === "read" ? " seekable" : ""}`}
-              aria-current={index === activeIndex && (state === "playing" || state === "paused") ? "true" : undefined}
-              data-testid={`reader-sentence-${index}`}
-              data-highlight={active ? (p.wordCursor === null ? "sentence" : "word") : undefined}
-              onClick={variant === "read" ? () => startFrom(index) : undefined}
-            ><ChunkContent
-              text={chunk.text}
-              wordCursor={active && variant === "read" ? p.wordCursor : null}
-            /></span>{" "}
+            {isHeading ? (
+              <h2 className="chapter-heading" id={`chapter-chunk-${index}`} lang={lang}>
+                {chunkSpan}
+              </h2>
+            ) : (
+              <>{chunkSpan}{" "}</>
+            )}
+            {chapterPlates?.map((plate) => (
+              <figure className="read-plate chapter-plate" key={plate.src}>
+                <img src={plate.src} alt={plate.alt} loading="lazy" width={414} height={310} />
+                <figcaption>Source artwork · draft</figcaption>
+              </figure>
+            ))}
           </Fragment>
         );
       })}

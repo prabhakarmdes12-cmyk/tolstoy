@@ -1,10 +1,43 @@
 {
-  "generatedAt": "2026-12-19T16:48:50.973Z",
+  "generatedAt": "2026-12-20T12:12:15.126Z",
   "schemaVersion": "2.0.0",
   "note": "Derived from canonical schema 2.0.0 records and the separate experience manifest. Catalog, import, demo, and prototype availability are not publication. experience.clearanceValid requires named evidence; canonical clearance and publication flags remain independently gated. Priorities are human planning labels.",
-  "count": 234,
+  "count": 235,
   "experienceCount": 3,
   "stories": [
+    {
+      "id": "GVN-001",
+      "title": "ज्ञान का वन",
+      "language": "hi",
+      "collection": "कहानी का पेड़",
+      "source_file": "content/sources/originals/gyaan-ka-van/gyaan-ka-van.pdf",
+      "priority": "backlog",
+      "pipeline": {
+        "imported": true,
+        "source_text_present": true,
+        "source_type": "ocr_transcription",
+        "text_approved": false,
+        "adaptation_written": false,
+        "adaptation_cleared": null,
+        "sensitivity_reviewed": false,
+        "rights_cleared": false,
+        "illustrations_cleared": false,
+        "audio_cleared": false,
+        "editorial_approved": false,
+        "experience_cleared": null,
+        "published": false
+      },
+      "experience": null,
+      "availability": "catalog_only",
+      "blockers": [
+        "rights_pending",
+        "approved_text_missing",
+        "needs_proofreading_against_source_pdf",
+        "sensitivity_and_age_review_required",
+        "narration_not_cleared",
+        "illustrations_not_cleared"
+      ]
+    },
     {
       "id": "TOL-001",
       "title": "घोड़ा और घोड़ी",

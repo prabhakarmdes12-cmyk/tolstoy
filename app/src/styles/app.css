@@ -672,7 +672,16 @@ p{margin:0 0 1em}
 .narration-chunk.seekable:hover{background:rgba(138,90,18,.09);box-shadow:0 0 0 4px rgba(138,90,18,.09)}
 .narration-chunk.seekable:focus-visible{outline:3px solid #8A5A12;outline-offset:3px}
 .bookmark-flag{color:#B07D2B;font-size:.78em;margin-right:2px}
-.chapter-nav{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;max-width:var(--reader-measure,68ch);padding-top:8px;border-top:1px dashed var(--line)}
+.chapter-nav{display:flex;flex-direction:column;gap:9px;width:100%;max-width:var(--reader-measure,68ch);padding-top:8px;border-top:1px dashed var(--line)}
+.chapter-nav-row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.chapter-nav-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.chapter-jump{flex:1;min-width:230px;margin:0}
+.chapter-jump select{width:100%}
+.chapter-heading{display:block;scroll-margin-top:96px;margin:1.7em 0 .55em;font-size:1.24em;line-height:1.35;font-weight:700}
+.chapter-heading .narration-chunk{font-weight:inherit}
+.chapter-plate{width:min(100%,34rem);margin:1.1em auto 1.5em}
+.chapter-plate img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px rgba(44,36,24,.12)}
+.featured-badge{display:inline-block;padding:2px 9px;border-radius:999px;background:var(--forest);color:#FFFDF8;font-size:.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
 .demo-host{position:relative;z-index:4;width:100%;max-width:1120px;margin:0 auto;padding-top:8px}
 .listen-mode .demo-host .story-heading-block{text-align:left;max-width:none;color:#FFFDF8}
 .listen-mode .demo-host .story-heading-block .garden-title{color:#FFFDF8}
@@ -728,6 +737,8 @@ p{margin:0 0 1em}
   .garden-wordmark{display:none}
   .read-article{gap:20px}
   .chapter-nav{flex-direction:column;align-items:stretch;text-align:center}
+  .chapter-nav-row{flex-direction:column;align-items:stretch;gap:8px}
+  .chapter-nav-tools{justify-content:center}
 }
 @media (max-width:600px){
   .listen-surface{border-radius:18px;min-height:calc(100vh - 130px)}

@@ -30,6 +30,7 @@ export function StoryCard({ story }: { story: Story }) {
       </div>
       <div className="story-card-body">
         <div className="card-meta">
+          {story.featured && <span className="featured-badge" data-testid="featured-badge">Featured</span>}
           <span>{languageLabel(story.language)}</span>
           <span aria-hidden="true">·</span>
           <span>{story.readingMinutesEstimate} min</span>

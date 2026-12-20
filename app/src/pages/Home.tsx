@@ -12,7 +12,7 @@ export function Home() {
     const story = getStory(experience.storyId);
     return story ? [story] : [];
   });
-  const heroStory = stories[0];
+  const heroStory = stories.find((story) => story.featured) ?? stories[0];
 
   return (
     <div className="home-page">

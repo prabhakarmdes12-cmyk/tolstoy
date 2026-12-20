@@ -4,6 +4,7 @@ const path = require("node:path");
 // Keep every multi-source catalog consumer on the same explicit collection
 // list. Demo retellings and experience manifests are separate by design.
 const CANONICAL_COLLECTIONS = Object.freeze([
+  Object.freeze({ key: "originals", file: "originals.canonical.json" }),
   Object.freeze({ key: "tolstoy", file: "stories.canonical.json" }),
   Object.freeze({ key: "world", file: "world-fables.canonical.json" }),
   Object.freeze({ key: "global", file: "global-stories.canonical.json" }),

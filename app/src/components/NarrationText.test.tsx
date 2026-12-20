@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter, Route, Routes, useParams } from "react-router-dom";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -171,5 +171,42 @@ describe("Read surface text", () => {
     renderReading("WLD-001");
     await enterRead(userEvent.setup());
     expect(screen.queryByTestId("chapter-nav")).toBeNull();
+  });
+
+  it("wires real अध्याय chapters: headings, plates, nav, and intro skip", async () => {
+    mockSpeech();
+    const user = userEvent.setup();
+    renderReading("GVN-001");
+    await enterRead(user);
+
+    // Chapter headings are section headings, not inline sentences.
+    const headings = document.querySelectorAll("h2.chapter-heading");
+    expect(headings.length).toBe(12);
+    expect(headings[0]?.textContent).toContain("जब ज्ञानवृक्ष रूप हो गया");
+    expect(headings[0]?.id).toMatch(/^chapter-chunk-\d+$/);
+
+    // The first chapter plate follows its heading with a real alt.
+    const plate = document.querySelector("figure.chapter-plate");
+    expect(plate).not.toBeNull();
+    expect(plate?.querySelector("img")?.getAttribute("src")).toMatch(/^\/media\/plates\/GVN-001-\d{2}\.webp$/);
+    expect((plate?.querySelector("img")?.getAttribute("alt") || "").length).toBeGreaterThan(10);
+
+    // Chapter nav carries the full jump list.
+    const nav = screen.getByTestId("chapter-nav");
+    const jump = within(nav).getByRole("combobox", { name: "Jump to chapter" });
+    expect(jump.querySelectorAll("option")).toHaveLength(12);
+
+    // Front matter (इस यात्रा के साथी) is the intro; skipping lands in chapter 1.
+    expect(screen.getByTestId("skip-intro")).toBeInTheDocument();
+    expect(screen.getByTestId("player-cursor")).toHaveTextContent("0");
+    await user.click(screen.getByTestId("skip-intro"));
+    const skipped = Number(screen.getByTestId("player-cursor").textContent);
+    expect(skipped).toBeGreaterThan(0);
+    expect(screen.queryByTestId("skip-intro")).toBeNull();
+
+    // Jumping further ahead seeks the narration cursor without autoplay.
+    await user.selectOptions(jump, "4");
+    expect(Number(screen.getByTestId("player-cursor").textContent)).toBeGreaterThan(skipped);
+    expect(screen.getByTestId("player-mode")).toHaveTextContent("read");
   });
 });

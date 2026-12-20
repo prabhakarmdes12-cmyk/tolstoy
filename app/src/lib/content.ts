@@ -1,3 +1,4 @@
+import originalsData from "../content/originals.canonical.json";
 import storiesData from "../content/stories.canonical.json";
 import demoData from "../content/demo-retellings.canonical.json";
 import worldData from "../content/world-fables.canonical.json";
@@ -6,10 +7,12 @@ import experienceData from "../content/experience-pilots.json";
 import coverData from "../content/experience-covers.json";
 import type { StoriesData, DemoData, Story, DemoRetelling, ExperienceData, StoryExperience, CoverData, CoverArtwork } from "./types";
 
+const originals = (originalsData as StoriesData).stories;
 const tolstoy = (storiesData as StoriesData).stories;
 const world = (worldData as StoriesData).stories;
 const globalCandidates = (globalData as StoriesData).stories;
-export const stories = [...tolstoy, ...world, ...globalCandidates];
+// Originals first: featured originals top the catalog and default shelves.
+export const stories = [...originals, ...tolstoy, ...world, ...globalCandidates];
 export const demos = (demoData as DemoData).items;
 export const demoNote = (demoData as DemoData).note;
 export const demoByStoryId = new Map<string, DemoRetelling>(demos.map((demo) => [demo.storyId, demo]));
@@ -186,6 +189,16 @@ export function isPublished(story: Story): boolean {
 /** Source text remains visible as a labeled preview until approved text exists. */
 export function getDisplayText(story: Story): string {
   return hasEditorialApproval(story) ? story.text.approvedText! : story.text.sourceText;
+}
+
+/**
+ * Short vs long shelf label. The threshold is five minutes of reading:
+ * short stories are quick picks, long ones are settle-in reads.
+ */
+export type StoryLength = "short" | "long";
+export const SHORT_STORY_MAX_MINUTES = 5;
+export function storyLength(story: Story): StoryLength {
+  return story.readingMinutesEstimate <= SHORT_STORY_MAX_MINUTES ? "short" : "long";
 }
 
 export const THEMES = Array.from(new Set(stories.map((story) => story.theme))).sort((a, b) => a.localeCompare(b, "hi"));

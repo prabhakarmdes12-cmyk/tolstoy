@@ -81,7 +81,7 @@ test("the isolated unmodified fixture passes the real validator", (t) => {
   const result = validate(fixture(t));
   assert.equal(result.status, 0, output(result));
   assert.match(result.stdout, /globalCandidates: 10/);
-  assert.match(result.stdout, /total: 234/);
+  assert.match(result.stdout, /total: 235/);
   assert.match(result.stdout, /coverCoverageComplete: false/);
   assert.match(result.stdout, /published: 0/);
 });

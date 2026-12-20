@@ -25,10 +25,10 @@ The original Tolstoy PDFs/scans are **not present** in this workspace. Standard 
 | Supplied Tolstoy package | 104 | 103 Hindi records (`TOL-001`–`TOL-103`) plus English `YAV-001`, credited to Yuri Averenkov |
 | World-fable import preview | 120 | First 120 of 147 records in `content/aesopFables.json` |
 | Provisional global-story candidates | 10 | Separate `GLB-*` aggregate; exact Standard Ebooks XHTML/licenses preserved; all English editions and all reviews pending |
-| **Total app catalog** | **234** | Catalog records, not completed experiences; 10 of 100 requested additions sourced, 90 remaining |
+| **Total app catalog** | **235** | Catalog records, not completed experiences; 10 of 100 requested additions sourced, 90 remaining |
 | Demo adaptation drafts | 3 | `TOL-027`, `TOL-034`, `TOL-076` |
 | Illustrated listening prototypes | 3 | Nine draft WebP scenes and nine revised synthetic MP3 clips; uncleared |
-| Generated cover drafts | 224 / 234 | Ten global candidates use labeled placeholders and blocked commissions; all existing drafts require human review/clearance |
+| Generated cover drafts | 225 / 235 | Ten global candidates use labeled placeholders and blocked commissions; all existing drafts require human review/clearance |
 | Editorially approved | 0 | No complete named editorial/sensitivity evidence |
 | Rights-cleared | 0 | No complete named rights evidence |
 | Published | 0 | No record passes the encoded publication-evidence gates; manual release gates also remain incomplete |
@@ -52,7 +52,7 @@ The original Tolstoy PDFs/scans are **not present** in this workspace. Standard 
 ## Editorial and rights risks
 
 1. **OCR is unverified for all 104 supplied-package records.** Hindi OCR may contain word substitutions, omissions, punctuation mistakes, and line-break artifacts. `YAV-001` is partially corrected but still needs final comparison. The English record also carries a 1973 translation copyright notice in the source metadata.
-2. **Rights are unverified for all 234 records.** The Hindi translation/2010 edition/illustrations, the Averenkov English translation, the specific world-fable wording/source edition, and every global candidate’s exact text/translation/jurisdiction require asset-specific review. Preserved Standard Ebooks licenses and traditional authorship alone are not clearance.
+2. **Rights are unverified for all 235 records.** The Hindi translation/2010 edition/illustrations, the Averenkov English translation, the specific world-fable wording/source edition, and every global candidate’s exact text/translation/jurisdiction require asset-specific review. Preserved Standard Ebooks licenses and traditional authorship alone are not clearance.
 3. **Attribution needs care.** The Tolstoy collection includes retellings of traditional fables; `YAV-001` is not Tolstoy-authored. World records use the qualified credit “Aesop (traditional)” and still require source/edition review.
 4. **Duplicate titles are not automatically duplicates.** `TOL-023` and `TOL-096` share “लोमड़ी और भेड़िया” but have different source text. `WLD-024`/`WLD-056` share “The Lion and the Ass”; `WLD-075`/`WLD-102` share “The Wolf and the Shepherd,” also with different text. Keep distinct IDs pending editorial comparison; do not silently deduplicate.
 5. **Age, literary, cultural, and sensitivity review is incomplete.** Some tales depict cruelty, animal deaths, domestic abuse, decapitation, colonial-era labels, religious material, gender/caste/class assumptions, color-based plot devices, or despair. Existing numeric ranges are suggestions only; global candidates have `ageRange: null`. Named literary and relevant cultural/community reviewers are required, with specific warnings registered in `docs/GLOBAL_STORY_PILOT.md`.
@@ -76,8 +76,8 @@ The original Tolstoy PDFs/scans are **not present** in this workspace. Standard 
 - Added a separate `content/canonical/global-stories.canonical.json` and a shared canonical-collection registry; the preserved Aesop source and 120-record aggregate remain independent.
 - Added commit-pinned digital-source fields, raw XHTML/license preservation, SHA-256 validation, and exact title/paragraph extraction checks.
 - Added nullable age guidance for unassessed imports, optional required literary/cultural review evidence, and matching browser/Node fail-closed helpers. Approved age guidance now requires a valid range as well as named sensitivity evidence.
-- Regenerated app copies and the 234-record production manifest, with explicit literary/cultural blockers and exact blocker-list validation.
-- Added blocked global cover commissions and registration refusal; no new artwork was generated or registered, so cover coverage remains honestly incomplete at 224/234.
+- Regenerated app copies and the 235-record production manifest, with explicit literary/cultural blockers and exact blocker-list validation.
+- Added blocked global cover commissions and registration refusal; no new artwork was generated or registered, so cover coverage remains honestly incomplete at 225/235.
 
 ## Safe interim decision
 

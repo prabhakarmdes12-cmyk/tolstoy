@@ -3135,6 +3135,19 @@
       "clearanceBasis": null,
       "altReviewStatus": "pending_human_review",
       "proofCheck": "agent_visual_check_only"
+    },
+    {
+      "storyId": "GVN-001",
+      "src": "/media/covers/GVN-001.webp",
+      "alt": "Forest friends — a lion, fox, wolf, rabbit, turtle, mouse, and crow — gathered beneath a banyan tree at sunrise over a river valley.",
+      "source": "content/experiences/source-art/covers/GVN-001.jpg",
+      "status": "generated_draft",
+      "publicationCleared": false,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "clearanceBasis": null,
+      "altReviewStatus": "pending_human_review",
+      "proofCheck": "agent_visual_check_only"
     }
   ]
 }

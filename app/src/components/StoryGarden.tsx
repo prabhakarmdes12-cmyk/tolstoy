@@ -11,7 +11,8 @@ import { usePlaybackQueue } from "../lib/playbackQueueContext";
 import { useArtPalette } from "../lib/artPalette";
 import { toggleBookmark, useBookmarks } from "../lib/bookmarks";
 import { getReadingPosition, saveReadingPosition } from "../lib/readingPosition";
-import { getChapters } from "../lib/chapters";
+import { chapterAt, getChapters } from "../lib/chapters";
+import type { Chapter } from "../lib/chapters";
 import type { DemoRetelling, Story, StoryExperience } from "../lib/types";
 import { DemoExperience } from "./DemoExperience";
 import { ListenSurface } from "./ListenSurface";
@@ -84,23 +85,74 @@ function DemoSkip({ storyId }: { storyId: string }) {
 }
 
 function ChapterNav({ storyId, demo, sceneIndex }: { storyId: string; demo?: DemoRetelling; sceneIndex: number }) {
-  // Gated on real chapter divisions. Stories with demo scenes render
-  // DemoExperience's own scene stepping instead (no duplicate nav); plain
-  // stories have no chapter data yet, so nothing renders — never fake chapters.
+  // Gated on real chapter divisions: experience/demo scenes, or अध्याय
+  // headings embedded in the story text. Plain stories render nothing —
+  // never fake chapters.
   const chapters = useMemo(() => (demo ? [] : getChapters(storyId)), [storyId, demo]);
   const queue = usePlaybackQueue();
+  const player = usePlayer();
   if (chapters.length <= 1) return null;
-  const current = Math.min(Math.max(sceneIndex, 0), chapters.length - 1);
-  const go = (chapter: { scene: number }) => queue?.selectScene(storyId, chapter.scene);
+
+  // Text chapters track the reader's cursor; demo chapters track the queue.
+  const textMode = chapters[0]?.chunk !== undefined;
+  const cursor = player.storyId === storyId ? player.cursor : 0;
+  const activeChapter = chapterAt(chapters, cursor);
+  const current = textMode
+    ? Math.max(0, activeChapter?.index ?? 0)
+    : Math.min(Math.max(sceneIndex, 0), chapters.length - 1);
+
+  const go = (chapter: Chapter) => {
+    if (chapter.chunk !== undefined) {
+      player.seekStory(storyId, chapter.chunk);
+      // Optional call: jsdom does not implement scrollIntoView.
+      requestAnimationFrame(() => {
+        document.getElementById(`chapter-chunk-${chapter.chunk}`)?.scrollIntoView?.({ block: "start", behavior: "smooth" });
+      });
+      return;
+    }
+    if (chapter.scene !== undefined) queue?.selectScene(storyId, chapter.scene);
+  };
+
+  const introChunks = textMode && chapters[0].chunk !== undefined ? chapters[0].chunk : 0;
+  const inIntro = introChunks > 0 && cursor < introChunks;
+
   return (
     <nav className="chapter-nav" aria-label="Chapters" data-testid="chapter-nav">
-      <button type="button" className="btn btn-secondary btn-sm" disabled={current === 0} onClick={() => go(chapters[current - 1])}>
-        ← {chapters[current - 1]?.title || "Previous chapter"}
-      </button>
-      <span className="small" role="status">Chapter {current + 1} of {chapters.length}: {chapters[current].title}</span>
-      <button type="button" className="btn btn-secondary btn-sm" disabled={current >= chapters.length - 1} onClick={() => go(chapters[current + 1])}>
-        {chapters[current + 1]?.title || "Next chapter"} →
-      </button>
+      <div className="chapter-nav-row">
+        <button type="button" className="btn btn-secondary btn-sm" disabled={current === 0} onClick={() => go(chapters[current - 1])}>
+          ← {chapters[current - 1]?.title || "Previous chapter"}
+        </button>
+        <span className="small" role="status">Chapter {current + 1} of {chapters.length}: {chapters[current].title}</span>
+        <button type="button" className="btn btn-secondary btn-sm" disabled={current >= chapters.length - 1} onClick={() => go(chapters[current + 1])}>
+          {chapters[current + 1]?.title || "Next chapter"} →
+        </button>
+      </div>
+      {textMode && (
+        <div className="chapter-nav-tools">
+          <label className="field chapter-jump">
+            <span className="sr-only">Jump to chapter</span>
+            <select
+              value={current}
+              aria-label="Jump to chapter"
+              onChange={(event) => go(chapters[Number(event.target.value)] ?? chapters[0])}
+            >
+              {chapters.map((chapter, index) => (
+                <option key={chapter.index} value={index}>अध्याय {index + 1}: {chapter.title}</option>
+              ))}
+            </select>
+          </label>
+          {inIntro && (
+            <button
+              type="button"
+              className="btn btn-secondary btn-sm"
+              data-testid="skip-intro"
+              onClick={() => go(chapters[0])}
+            >
+              Skip intro · अध्याय 1 →
+            </button>
+          )}
+        </div>
+      )}
     </nav>
   );
 }
@@ -318,8 +370,8 @@ export function StoryGarden({ story, demo, experience, coverCaption, statusLabel
                 <StoryArtwork story={story} eager />
                 {coverCaption && <figcaption>{coverCaption}</figcaption>}
               </figure>
-              <NarrationText storyId={story.id} variant="read" showBookmarks testId="story-transcript" />
               <ChapterNav storyId={story.id} demo={demo} sceneIndex={queue?.sceneIndex ?? 0} />
+              <NarrationText storyId={story.id} variant="read" showBookmarks testId="story-transcript" />
             </article>
           )}
         </div>

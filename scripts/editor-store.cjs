@@ -34,7 +34,7 @@ const CHECKLIST = Object.freeze([
   { id: "accessibility", label: "Language and accessibility checked", help: "Language tag, titles, and transcript or reading aids look right." },
 ]);
 const TEXT_STATUSES = Object.freeze(["ocr_draft_unverified", "imported_text_unreviewed", "editorial_draft", "approved"]);
-const COLLECTION_BY_PREFIX = Object.freeze({ TOL: "tolstoy", WLD: "world", GLB: "global" });
+const COLLECTION_BY_PREFIX = Object.freeze({ GVN: "originals", TOL: "tolstoy", WLD: "world", GLB: "global" });
 const MAX_VERSIONS = 30;
 const MAX_HISTORY = 200;
 const MAX_APPROVED_TEXT = 500_000;

@@ -1,8 +1,9 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import type { ReactNode } from "react";
 import { usePlayer } from "../lib/playerContext";
 import { usePlaybackQueue } from "../lib/playbackQueueContext";
 import { stories } from "../lib/content";
+import { getChapters } from "../lib/chapters";
 import type { Story } from "../lib/types";
 import { useBookmarks } from "../lib/bookmarks";
 import { ChevronDownIcon, StopIcon } from "./ControlIcons";
@@ -30,6 +31,12 @@ export function PlayerSheet({ open, onClose, story, details, onSeek }: Props) {
   const queue = usePlaybackQueue();
   const bookmarks = useBookmarks(story.id);
   const closeRef = useRef<HTMLButtonElement | null>(null);
+  // Only text-embedded chapters jump the narration cursor; demo scenes step
+  // through their own experience UI instead.
+  const textChapters = useMemo(
+    () => getChapters(story.id).filter((chapter) => chapter.chunk !== undefined),
+    [story.id]
+  );
   const lang = story.language || "en";
   const matching = p.voices.filter((voice) => voice.lang.toLowerCase().startsWith(lang.toLowerCase()));
 
@@ -147,6 +154,28 @@ export function PlayerSheet({ open, onClose, story, details, onSeek }: Props) {
                   ))}
                 </ul>
               )}
+            </section>
+          )}
+
+          {textChapters.length > 1 && (
+            <section className="sheet-section" aria-label="Chapters">
+              <h2>Chapters</h2>
+              <ul className="sheet-up-next">
+                {textChapters.map((chapter, index) => (
+                  <li key={chapter.index}>
+                    <button
+                      type="button"
+                      className="btn btn-secondary btn-sm"
+                      onClick={() => {
+                        onClose();
+                        if (chapter.chunk !== undefined) onSeek?.(chapter.chunk);
+                      }}
+                    >
+                      {index + 1}. {chapter.title}
+                    </button>
+                  </li>
+                ))}
+              </ul>
             </section>
           )}
 

@@ -1,10 +1,11 @@
-import { useRef, useState } from "react";
+import { useRef, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { usePlayer } from "../lib/playerContext";
 import { useIntroMusic } from "../lib/introMusicContext";
 import { usePlaybackQueue } from "../lib/playbackQueueContext";
 import { getExperience, languageLabel, stories } from "../lib/content";
 import { getNarrationText, splitNarrationText } from "../lib/narrationText";
+import { chapterAt, chapterHeadingLabel, getChapters } from "../lib/chapters";
 import { useArtPalette } from "../lib/artPalette";
 import type { Story } from "../lib/types";
 import {
@@ -121,6 +122,15 @@ export function ListenSurface({ story, statusLabel, coverCaption, onOpenSheet }:
   const currentChunk = chunks[cursor];
   const upcoming = chunks.slice(cursor + 1, cursor + 1 + KARAOKE_NEXT_LINES);
   const shuffleOn = queue?.orderMode === "shuffle";
+  const chapters = useMemo(() => getChapters(storyId), [storyId]);
+  const activeChapter = chapterAt(chapters, cursor);
+  const karaokeLabel = introActive || transitioning
+    ? "Intro"
+    : activeChapter
+      ? chapterHeadingLabel(activeChapter)
+      : playing
+        ? "Now playing"
+        : "Begin the story";
 
   return (
     <section
@@ -156,7 +166,7 @@ export function ListenSurface({ story, statusLabel, coverCaption, onOpenSheet }:
           </div>
 
           <div className="ls-karaoke" aria-hidden="true">
-            <span className="ls-karaoke-label">{playing ? "Now playing" : introActive || transitioning ? "Intro" : "Begin the story"}</span>
+            <span className="ls-karaoke-label" data-testid="ls-karaoke-label">{karaokeLabel}</span>
             {currentChunk ? (
               <button
                 type="button"

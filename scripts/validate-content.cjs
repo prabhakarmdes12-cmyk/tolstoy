@@ -55,7 +55,7 @@ function parseCsv(text) {
 const inventory = readJson("content/inventory.json");
 const rawTolstoy = readJson("stories.json");
 const collections = readCanonicalCollections(root);
-const { tolstoy, world, global: globalStories } = collections;
+const { originals, tolstoy, world, global: globalStories } = collections;
 const globalSource = readJson("content/sources/global/stories.json");
 const demoData = readJson("content/canonical/demo-retellings.canonical.json");
 const experienceData = readJson("content/experiences/pilots.json");
@@ -73,6 +73,7 @@ const isPublished = (story) => hasPublicationClearance(
   experienceByStoryId.get(story.id)
 );
 
+check(originals.schemaVersion === "2.0.0", "Originals canonical schema must be 2.0.0");
 check(tolstoy.schemaVersion === "2.0.0", "Tolstoy canonical schema must be 2.0.0");
 check(world.schemaVersion === "2.0.0", "World canonical schema must be 2.0.0");
 check(globalStories.schemaVersion === "2.0.0", "Global canonical schema must be 2.0.0");
@@ -84,6 +85,8 @@ check(nonEmpty(experienceData.status) && nonEmpty(experienceData.note), "Experie
 check(coverData.schemaVersion === "1.0.0", "Cover manifest schema must be 1.0.0");
 check(nonEmpty(coverData.status) && nonEmpty(coverData.note), "Cover manifest needs status and provenance notes");
 check(manifest.schemaVersion === "2.0.0", "Production manifest schema must be 2.0.0");
+check(originals.count === originals.stories.length, "Originals count does not match its records");
+check(originals.stories.length > 0, "Originals collection must not be empty");
 check(tolstoy.count === tolstoy.stories.length, "Tolstoy count does not match its records");
 check(world.count === world.stories.length, "World count does not match its records");
 check(globalStories.count === globalStories.stories.length, "Global count does not match its records");
@@ -361,6 +364,48 @@ for (const cover of coverData.items) {
   if (cover.publicationCleared || cover.status === "approved") check(clearanceValid, `${id} cover clearance requires approved status, named review, date, basis, and approved alt text`);
 }
 
+// Chapter plates follow the same asset discipline as covers: conventional
+// paths, preserved JPEG sources, real alt text, and honest draft state.
+for (const story of allStories) {
+  if (story.plates === undefined) continue;
+  check(Array.isArray(story.plates) && story.plates.length > 0, `${story.id} plates must be a non-empty array`);
+  if (!Array.isArray(story.plates)) continue;
+  const chapterNumbers = new Set(
+    story.text.sourceText
+      .split(/\n\s*\n/)
+      .map((paragraph) => paragraph.trim().match(/^अध्याय\s+(\d+)/))
+      .filter(Boolean)
+      .map((match) => Number(match[1]))
+  );
+  const plateIds = new Set();
+  for (const [plateIndex, plate] of story.plates.entries()) {
+    const nn = String(plateIndex + 1).padStart(2, "0");
+    const label = `${story.id} plate ${nn}`;
+    check(!plateIds.has(nn), `${label} is duplicated`);
+    plateIds.add(nn);
+    check(Number.isInteger(plate.afterChapter) && plate.afterChapter >= 1, `${label} needs a positive afterChapter`);
+    if (Number.isInteger(plate.afterChapter) && chapterNumbers.size > 0) {
+      check(chapterNumbers.has(plate.afterChapter), `${label} afterChapter ${plate.afterChapter} has no matching chapter heading`);
+    }
+    check(nonEmpty(plate.alt), `${label} needs alt text`);
+    check(plate.src === `/media/plates/${story.id}-${nn}.webp`, `${label} must use its conventional WebP path`);
+    check(plate.source === `content/experiences/source-art/plates/${story.id}-${nn}.jpg`, `${label} must preserve its conventional JPEG source`);
+    checkPublicAsset(plate.src, label, "image");
+    const plateSourceFile = path.resolve(root, plate.source || "");
+    const platesRoot = path.resolve(root, "content/experiences/source-art/plates");
+    const plateRelative = path.relative(platesRoot, plateSourceFile);
+    const plateInside = Boolean(plateRelative) && !plateRelative.startsWith("..") && !path.isAbsolute(plateRelative);
+    check(plateInside, `${label} source escapes the source-art directory`);
+    if (plateInside && fs.existsSync(plateSourceFile) && fs.statSync(plateSourceFile).isFile()) {
+      const bytes = fs.readFileSync(plateSourceFile).subarray(0, 3);
+      check(bytes.length === 3 && bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff, `${label} source is not a JPEG`);
+      check(fs.statSync(plateSourceFile).size > 100, `${label} source is empty or too small`);
+    } else {
+      check(false, `${label} source is missing: ${plate.source}`);
+    }
+  }
+}
+
 const experienceIds = new Set();
 let narrationClipCount = 0;
 for (const experience of experienceData.items) {
@@ -471,6 +516,7 @@ if (csvHeaderMatches) {
 }
 
 console.log("checks:", {
+  originals: originals.stories.length,
   sourcePackage: tolstoy.stories.length,
   worldImports: world.stories.length,
   globalCandidates: globalStories.stories.length,

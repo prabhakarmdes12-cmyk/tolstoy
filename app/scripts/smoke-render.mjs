@@ -100,6 +100,31 @@ try {
     console.log(`RENDER OK ${story.id}: card and story route`);
   }
 
+  // Featured original: chapters, plate art, and the honest draft cover.
+  const originals = readJson("content/canonical/originals.canonical.json").stories;
+  const gvn = originals.find((story) => story.id === "GVN-001");
+  assert.ok(gvn, "GVN-001 featured original is missing");
+  const gvnCard = renderToStaticMarkup(h(MemoryRouter, null, h(StoryCard, { story: gvn })));
+  assert.ok(gvnCard.includes("Featured"), "GVN-001 card missing the featured badge");
+  assert.ok(gvnCard.includes("Draft cover"), "GVN-001 card cover label is not honestly marked draft");
+  const gvnPage = renderToStaticMarkup(
+    h(MemoryRouter, { initialEntries: ["/stories/GVN-001"] },
+      h(StoryIntroProvider, null,
+        h(PlayerProvider, null,
+          h(PlaybackQueueProvider, null,
+            h(Routes, null, h(Route, { path: "/stories/:id", element: h(StoryPage) }))
+          )
+        )
+      )
+    )
+  );
+  assert.ok(gvnPage.includes(gvn.title.display), "GVN-001 page title missing");
+  assert.ok(gvnPage.includes("/media/covers/GVN-001.webp"), "GVN-001 cover asset missing");
+  assert.ok(gvnPage.includes("aria-label=\"Chapters\""), "GVN-001 chapter jump list missing");
+  assert.ok(gvnPage.includes("1. जब ज्ञानवृक्ष रूप हो गया"), "GVN-001 first chapter missing");
+  assert.ok(gvnPage.includes("12. ज्ञानवृक्ष के नीचे फिर सुबह"), "GVN-001 last chapter missing");
+  console.log("RENDER OK GVN-001: featured card, cover, and chapter jump list");
+
   const home = renderToStaticMarkup(
     h(MemoryRouter, null,
       h(StoryIntroProvider, null,
