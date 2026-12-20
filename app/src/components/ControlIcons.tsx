@@ -39,6 +39,16 @@ export function ReplayIcon(props: IconProps) {
   return <Icon {...props}><path d="M4 12a8 8 0 1 0 2.3-5.6" /><path d="M4 4v5h5" /></Icon>;
 }
 
+export function BookIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M12 7c-1.6-1.3-3.7-1.8-6.5-1.6-.3 0-.5.3-.5.6v11.6c0 .3.2.6.5.6 2.7-.2 4.8.3 6.5 1.6" />
+      <path d="M12 7c1.6-1.3 3.7-1.8 6.5-1.6.3 0 .5.3.5.6v11.6c0 .3-.2.6-.5.6-2.7-.2-4.8.3-6.5 1.6" />
+      <path d="M12 7v12.8" />
+    </Icon>
+  );
+}
+
 export function SkipBackIcon(props: IconProps) {
   return <Icon {...props}><path d="M18 6v12L9 12z" fill="currentColor" stroke="none" /><path d="M6 6v12" /></Icon>;
 }

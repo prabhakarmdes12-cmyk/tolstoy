@@ -136,7 +136,9 @@ main{min-height:70vh}
 /* Listen: full-bleed camera movement and one large active passage. */
 .story-page.listen-mode{background:var(--cinema-night)}
 .story-garden.listen-mode{z-index:100;background:var(--cinema-night)}
-.listen-mode .garden-inner{z-index:auto;max-width:none;min-height:100%;padding:clamp(20px,3.5vw,48px);padding-bottom:132px}
+.listen-mode .garden-inner{z-index:auto;max-width:none;min-height:100%;padding:0}
+.listen-mode .garden-inner.with-demo{padding:clamp(20px,3.5vw,48px);padding-bottom:132px}
+@media (max-width:900px){.listen-mode .garden-inner.with-demo{padding:12px;padding-bottom:96px}}
 .listen-mode .garden-backdrop{position:fixed;inset:-5%;z-index:0;display:block;overflow:hidden;background:var(--cinema-night);animation:none;transform:none;filter:none}
 .listen-mode .garden-backdrop-art{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;filter:saturate(.72) contrast(1.06);transform-origin:center;animation:garden-camera 22s ease-in-out infinite alternate;will-change:transform}
 .listen-mode .garden-scrim{z-index:2;display:block;background:radial-gradient(circle at 70% 30%,transparent 0%,rgba(8,24,20,.18) 45%,rgba(8,24,20,.72) 100%),linear-gradient(180deg,rgba(8,24,20,.62) 0%,rgba(8,24,20,.18) 35%,rgba(8,24,20,.94) 100%)}
@@ -150,7 +152,11 @@ main{min-height:70vh}
 .listen-mode .garden-details>summary{border-color:rgba(215,231,225,.5);background:rgba(16,43,37,.58);color:#fffdf8;backdrop-filter:blur(12px)}
 .listen-mode .mode-switch{border-color:rgba(215,231,225,.42);background:rgba(16,43,37,.58);backdrop-filter:blur(12px)}
 .listen-mode .garden-story-nav a,.listen-mode .garden-story-nav button{border-color:rgba(215,231,225,.42);background:rgba(16,43,37,.58);backdrop-filter:blur(12px)}
-.listen-mode .garden-reader{position:relative;z-index:4;display:flex;flex:1;flex-direction:column;justify-content:flex-end;width:100%;max-width:1120px;margin:0 auto;padding-top:20px}
+.listen-mode .garden-reader{position:relative;z-index:4;display:flex;flex:1;flex-direction:column;justify-content:flex-end;width:100%;max-width:none;margin:0;padding-top:0}
+.listen-mode .garden-reader.demo-host{max-width:1120px;margin:0 auto;padding-top:20px}
+/* Reference layout: artwork owns the whole viewport; the glass HUD docks to
+   its bottom edge and the chrome floats over the image. */
+.listen-mode .listen-surface{min-height:100svh;margin:0;border:0;border-radius:0;box-shadow:none}
 .listen-mode .player.card{display:flex;flex-direction:column;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none;color:#fffdf8}
 .listen-mode .player-head{align-items:center;margin-bottom:4px}
 .listen-mode .player-head .eyebrow{margin:0;color:var(--cinema-cream)}

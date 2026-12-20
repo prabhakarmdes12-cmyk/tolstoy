@@ -296,7 +296,7 @@ export function StoryGarden({ story, demo, experience, coverCaption, statusLabel
         </>
       )}
 
-      <div className="garden-inner">
+      <div className={`garden-inner${demo ? " with-demo" : ""}`}>
         <header className={`garden-chrome${chromeHidden ? " is-hidden" : ""}`}>
           <div className="garden-chrome-left">
             <Link to="/stories" className="garden-all-stories" onClick={clearForNavigation}>← Stories</Link>
