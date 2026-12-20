@@ -28,7 +28,7 @@ describe("App landing and accessible experience routes", () => {
       const image = card.querySelector("img");
       expect(image).toHaveAttribute("alt", "");
       expect(image?.getAttribute("src")).toMatch(/^\/media\//);
-      expect(card.querySelector(".story-art-label")?.textContent).toMatch(/Draft art|Draft cover|Placeholder art/);
+      expect(card.querySelector(".story-art-label")?.textContent).toMatch(/Draft art|Placeholder art/);
     }
     expect(container.querySelector(".story-card h3[lang='hi']")).not.toBeNull();
     expect(container.querySelector(".home-hero-art")).toHaveAttribute("aria-hidden", "true");

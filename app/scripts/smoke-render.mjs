@@ -106,7 +106,7 @@ try {
   assert.ok(gvn, "GVN-001 featured original is missing");
   const gvnCard = renderToStaticMarkup(h(MemoryRouter, null, h(StoryCard, { story: gvn })));
   assert.ok(gvnCard.includes("Featured"), "GVN-001 card missing the featured badge");
-  assert.ok(gvnCard.includes("Draft cover"), "GVN-001 card cover label is not honestly marked draft");
+  assert.ok(gvnCard.includes("Draft art"), "GVN-001 card cover label is not honestly marked draft");
   const gvnPage = renderToStaticMarkup(
     h(MemoryRouter, { initialEntries: ["/stories/GVN-001"] },
       h(StoryIntroProvider, null,

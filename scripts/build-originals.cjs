@@ -69,7 +69,7 @@ if (!fs.existsSync(path.join(root, "app/public/media/covers/GVN-001.webp"))) {
 const story = {
   id: "GVN-001",
   title: { native: "ज्ञान का वन", display: "ज्ञान का वन" },
-  author: "अज्ञात",
+    author: "प्रभाकर",
   language: "hi",
   collection: "कहानी का पेड़",
   source: {

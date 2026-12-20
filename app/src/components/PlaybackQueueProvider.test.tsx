@@ -240,23 +240,32 @@ describe("continuous cinematic playback", () => {
     expect(utteranceAt(synth, 1).text).toBe(storyTitleLine("TOL-028"));
   });
 
-  it("cancels pending continuous playback on manual navigation", () => {
+  it("keeps pending continuous playback after leaving the story route", () => {
     vi.useFakeTimers();
     const synth = mockSpeech();
     renderQueue();
     fireEvent.click(screen.getByRole("button", { name: "Start device queue" }));
     finishTransition();
     const spoken = finishDeviceStory(synth, "WLD-001");
+    const cancelsBeforeLeave = synth.cancel.mock.calls.length;
     fireEvent.click(screen.getByRole("link", { name: "Leave story" }));
-    act(() => { vi.advanceTimersByTime(5_000); });
+    // Leaving the story route must not cancel the queue.
     expect(screen.getByTestId("queue-location")).toHaveTextContent("/stories");
-    expect(screen.getByTestId("queue-status")).toHaveTextContent("idle");
-    expect(screen.getByTestId("queue-story")).toHaveTextContent("none");
-    expect(synth.speak).toHaveBeenCalledTimes(spoken);
-    expect(synth.cancel).toHaveBeenCalled();
+    expect(screen.getByTestId("queue-status")).toHaveTextContent("playing");
+    expect(screen.getByTestId("queue-story")).toHaveTextContent("WLD-001");
+    expect(synth.cancel.mock.calls.length).toBe(cancelsBeforeLeave);
+    // The collection keeps advancing; the route follows the story.
+    act(() => { vi.advanceTimersByTime(1_200); });
+    expect(screen.getByTestId("queue-story")).toHaveTextContent("WLD-002");
+    expect(screen.getByTestId("queue-status")).toHaveTextContent("transitioning");
+    expect(screen.getByTestId("queue-location")).toHaveTextContent("/stories/WLD-002");
+    finishTransition();
+    expect(screen.getByTestId("queue-status")).toHaveTextContent("playing");
+    expect(synth.speak).toHaveBeenCalledTimes(spoken + 1);
+    expect(utteranceAt(synth, spoken).text).toBe(storyTitleLine("WLD-002"));
   });
 
-  it("cancels a pending story transition on manual navigation", () => {
+  it("keeps a pending story transition after leaving the story route", () => {
     vi.useFakeTimers();
     const synth = mockSpeech();
     renderQueue();
@@ -266,8 +275,9 @@ describe("continuous cinematic playback", () => {
     act(() => { vi.advanceTimersByTime(5_000); });
     fireEvent.ended(screen.getByTestId("dramatic-intro-audio"));
     expect(screen.getByTestId("queue-location")).toHaveTextContent("/stories");
-    expect(screen.getByTestId("queue-status")).toHaveTextContent("idle");
-    expect(synth.speak).not.toHaveBeenCalled();
+    expect(screen.getByTestId("queue-status")).toHaveTextContent("playing");
+    expect(synth.speak).toHaveBeenCalledTimes(1);
+    expect(utteranceAt(synth, 0).text).toBe(storyTitleLine("WLD-001"));
   });
 
   it("plays a fresh transition when returning to a previously completed story", () => {

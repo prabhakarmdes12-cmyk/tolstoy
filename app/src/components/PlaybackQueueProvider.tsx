@@ -41,6 +41,7 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
   const advanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const transitionRequestRef = useRef(0);
   const pausedTransitionRef = useRef(false);
+  const transitionFinishRef = useRef<(() => void) | null>(null);
   const statusRef = useRef<PlaybackQueueStatus>("idle");
   const storyIdRef = useRef<string | null>(null);
   const sceneIndexRef = useRef(0);
@@ -212,7 +213,8 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
     if (!autoplay) return;
 
     if (transition) {
-      const started = musicRef.current!.playTransition(id, () => {
+      const finish = () => {
+        transitionFinishRef.current = null;
         if (
           request !== transitionRequestRef.current || statusRef.current !== "transitioning" ||
           storyIdRef.current !== id || sceneIndexRef.current !== nextScene
@@ -220,8 +222,11 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
         commitStatus("playing");
         setMessage("Playing");
         startNarration(id, nextScene, true);
-      }, true);
+      };
+      transitionFinishRef.current = finish;
+      const started = musicRef.current!.playTransition(id, finish, true);
       if (!started) {
+        transitionFinishRef.current = null;
         commitStatus("playing");
         startNarration(id, nextScene, true);
       }
@@ -479,9 +484,17 @@ export function PlaybackQueueProvider({ children }: { children: ReactNode }) {
     return () => document.removeEventListener("visibilitychange", onVisibilityChange);
   }, [pause]);
 
-  // Links, browser Back, and other manual route changes cancel continuous play.
+  // Landing on a different story route cancels continuous play; leaving the
+  // story routes entirely keeps the queue running behind the NowPlayingBar.
   useEffect(() => {
-    if (statusRef.current !== "idle" && storyIdRef.current && routeStoryId(location.pathname) !== storyIdRef.current) stop();
+    const routeId = routeStoryId(location.pathname);
+    if (!routeId) {
+      // The music provider drops a pending transition when the route leaves
+      // the story, so hand off to narration before that cancel lands.
+      if (statusRef.current === "transitioning") transitionFinishRef.current?.();
+      return;
+    }
+    if (statusRef.current !== "idle" && storyIdRef.current && routeId !== storyIdRef.current) stop();
   }, [location.pathname, stop]);
 
   useEffect(() => () => {

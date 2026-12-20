@@ -6,7 +6,6 @@ import { getNarrationText, splitNarrationText } from "../lib/narrationText";
 import { isInteractiveTarget, hasKeyboardModifier } from "../lib/keyboard";
 import { usePlayer } from "../lib/playerContext";
 import { useReaderSettings } from "../lib/readerSettings";
-import { useIntroMusic } from "../lib/introMusicContext";
 import { usePlaybackQueue } from "../lib/playbackQueueContext";
 import { useArtPalette } from "../lib/artPalette";
 import { toggleBookmark, useBookmarks } from "../lib/bookmarks";
@@ -160,7 +159,6 @@ function ChapterNav({ storyId, demo, sceneIndex }: { storyId: string; demo?: Dem
 /** Route-level reader shell; providers remain above it across mode changes. */
 export function StoryGarden({ story, demo, experience, coverCaption, statusLabel, details }: Props) {
   const player = usePlayer();
-  const music = useIntroMusic();
   const queue = usePlaybackQueue();
   const { mode, setMode } = player;
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -256,11 +254,6 @@ export function StoryGarden({ story, demo, experience, coverCaption, statusLabel
     };
   }, [mode]);
 
-  const clearForNavigation = () => {
-    queue?.stop();
-    player.clearStory();
-    music?.stopMusic();
-  };
   const title = story.title.display;
 
   const onToggleBookmark = () => {
@@ -299,7 +292,7 @@ export function StoryGarden({ story, demo, experience, coverCaption, statusLabel
       <div className={`garden-inner${demo ? " with-demo" : ""}`}>
         <header className={`garden-chrome${chromeHidden ? " is-hidden" : ""}`}>
           <div className="garden-chrome-left">
-            <Link to="/stories" className="garden-all-stories" onClick={clearForNavigation}>← Stories</Link>
+            <Link to="/stories" className="garden-all-stories">← Stories</Link>
             <span className="garden-wordmark">Story Garden</span>
           </div>
           <div className="mode-switch" role="group" aria-label="Reading mode">

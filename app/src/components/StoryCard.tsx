@@ -19,7 +19,7 @@ export function StoryCard({ story }: { story: Story }) {
   const artLabel = experience
     ? experienceCleared ? "Experience art" : "Draft art"
     : generatedCover
-      ? coverCleared ? "Cover art" : "Draft cover"
+      ? coverCleared ? "Cover art" : "Draft art"
       : "Placeholder art";
 
   return (

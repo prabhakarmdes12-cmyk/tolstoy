@@ -59,7 +59,7 @@ export function StoryPage() {
   const coverCaption = experience
     ? experienceCleared ? "Illustrated preview" : "Draft art · synthetic narration"
     : generatedCover
-      ? coverCleared ? "Cover artwork" : "Draft cover"
+      ? coverCleared ? "Cover artwork" : undefined
       : "Placeholder artwork";
   const coverDetails = experience
     ? "Pilot scene art · see the experience credits and review status in Details."

@@ -465,8 +465,8 @@ p{margin:0 0 1em}
   .garden-inner{padding:16px}
   .garden-topbar{gap:16px}
   .garden-actions{width:100%}
-  .mode-switch{width:100%}
-  .mode-switch button{flex:1;min-width:0}
+  .mode-switch.queue-order{width:100%}
+  .mode-switch.queue-order button{flex:1;min-width:0}
   .garden-story-nav{width:100%}
   .garden-story-nav a,.garden-story-nav button{flex:1;justify-content:center;text-align:center}
   .garden-utility-bar{align-items:flex-start;padding:10px}
@@ -753,8 +753,12 @@ p{margin:0 0 1em}
 }
 @media (max-width:600px){
   .listen-surface{border-radius:18px;min-height:calc(100vh - 130px)}
+  /* Shrink-to-fit surface so the progress labels clear the mobile fold. */
+  .story-garden.listen-mode .listen-surface{min-height:calc(100svh - 24px)}
   .ls-main{--ls-gutter:10px;padding:10px;padding-bottom:0}
-  .ls-hud{border-bottom:0;border-radius:18px 18px 0 0;padding:10px 14px 12px}
+  .ls-hud{border-bottom:0;border-radius:18px 18px 0 0;padding:6px 14px 12px;gap:6px}
+  .ls-hud-row{gap:6px}
+  .ls-seek{margin-top:0}
   .ls-hud-quick .ls-chip{display:none}
   .ls-hud-disclosures{font-size:.64rem;gap:4px 10px}
   .ls-play{width:58px;height:58px}
