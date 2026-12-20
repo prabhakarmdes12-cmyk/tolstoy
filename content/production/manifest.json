@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:12:15.126Z",
+  "generatedAt": "2026-12-20T14:14:53.146Z",
   "schemaVersion": "2.0.0",
   "note": "Derived from canonical schema 2.0.0 records and the separate experience manifest. Catalog, import, demo, and prototype availability are not publication. experience.clearanceValid requires named evidence; canonical clearance and publication flags remain independently gated. Priorities are human planning labels.",
   "count": 235,
