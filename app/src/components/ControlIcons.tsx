@@ -55,6 +55,14 @@ export function ChevronRightIcon(props: IconProps) {
   return <Icon {...props}><path d="M9 5l7 7-7 7" /></Icon>;
 }
 
+export function ChevronUpIcon(props: IconProps) {
+  return <Icon {...props}><path d="M5 15l7-7 7 7" /></Icon>;
+}
+
+export function ChevronDownIcon(props: IconProps) {
+  return <Icon {...props}><path d="M5 9l7 7 7-7" /></Icon>;
+}
+
 export function ShuffleIcon(props: IconProps) {
   return (
     <Icon {...props}>

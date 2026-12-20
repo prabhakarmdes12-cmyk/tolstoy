@@ -6,6 +6,13 @@ import { hasKeyboardModifier, isInteractiveTarget } from "../lib/keyboard";
 import { getNarrationText, splitNarrationText } from "../lib/narrationText";
 import { useIntroMusic } from "../lib/introMusicContext";
 import { usePlaybackQueue } from "../lib/playbackQueueContext";
+import {
+  READER_FONT_MAX,
+  READER_FONT_MIN,
+  READER_FONT_STEP,
+  setReaderSettings,
+  useReaderSettings,
+} from "../lib/readerSettings";
 import { PauseIcon, PlayIcon, ReplayIcon, SkipBackIcon, SkipForwardIcon } from "./ControlIcons";
 import { QueueOrderToggle } from "./QueueOrderToggle";
 
@@ -17,7 +24,7 @@ function formatRemaining(seconds: number): string {
   return `${minutes}:${String(remainder).padStart(2, "0")}`;
 }
 
-function ChunkContent({ text, wordCursor }: { text: string; wordCursor: number | null }) {
+export function ChunkContent({ text, wordCursor }: { text: string; wordCursor: number | null }) {
   if (wordCursor === null) return <>{text}</>;
   const parts = text.split(/(\s+)/);
   return (
@@ -35,6 +42,93 @@ function ChunkContent({ text, wordCursor }: { text: string; wordCursor: number |
         );
       })}
     </>
+  );
+}
+
+const LINE_HEIGHT_OPTIONS: Array<{ label: string; value: number }> = [
+  { label: "Tight", value: 1.6 },
+  { label: "Normal", value: 1.9 },
+  { label: "Loose", value: 2.2 },
+];
+
+const MEASURE_OPTIONS: Array<{ label: string; value: number }> = [
+  { label: "Narrow", value: 58 },
+  { label: "Medium", value: 68 },
+  { label: "Wide", value: 80 },
+];
+
+const THEME_OPTIONS: Array<{ label: string; value: "light" | "sepia" | "night" }> = [
+  { label: "Light", value: "light" },
+  { label: "Sepia", value: "sepia" },
+  { label: "Night", value: "night" },
+];
+
+/** PDF-reader style controls: text size, spacing, measure, and page theme. */
+function ReaderToolbar() {
+  const settings = useReaderSettings();
+  return (
+    <div className="reader-toolbar" role="group" aria-label="Reading settings">
+      <div className="reader-tool-group" role="group" aria-label="Text size">
+        <button
+          type="button"
+          className="btn btn-secondary btn-sm"
+          onClick={() => setReaderSettings({ fontSize: settings.fontSize - READER_FONT_STEP })}
+          disabled={settings.fontSize <= READER_FONT_MIN}
+          aria-label="Smaller text"
+        >
+          A−
+        </button>
+        <span className="reader-tool-value" aria-live="polite">{settings.fontSize}px</span>
+        <button
+          type="button"
+          className="btn btn-secondary btn-sm"
+          onClick={() => setReaderSettings({ fontSize: settings.fontSize + READER_FONT_STEP })}
+          disabled={settings.fontSize >= READER_FONT_MAX}
+          aria-label="Larger text"
+        >
+          A+
+        </button>
+      </div>
+      <div className="reader-tool-group" role="group" aria-label="Line spacing">
+        {LINE_HEIGHT_OPTIONS.map((option) => (
+          <button
+            key={option.value}
+            type="button"
+            className="btn btn-secondary btn-sm"
+            aria-pressed={settings.lineHeight === option.value}
+            onClick={() => setReaderSettings({ lineHeight: option.value })}
+          >
+            {option.label}
+          </button>
+        ))}
+      </div>
+      <div className="reader-tool-group" role="group" aria-label="Column width">
+        {MEASURE_OPTIONS.map((option) => (
+          <button
+            key={option.value}
+            type="button"
+            className="btn btn-secondary btn-sm"
+            aria-pressed={settings.measure === option.value}
+            onClick={() => setReaderSettings({ measure: option.value })}
+          >
+            {option.label}
+          </button>
+        ))}
+      </div>
+      <div className="reader-tool-group" role="group" aria-label="Reading theme">
+        {THEME_OPTIONS.map((option) => (
+          <button
+            key={option.value}
+            type="button"
+            className="btn btn-secondary btn-sm"
+            aria-pressed={settings.theme === option.value}
+            onClick={() => setReaderSettings({ theme: option.value })}
+          >
+            {option.label}
+          </button>
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -169,6 +263,11 @@ export function NarrationPlayer({ storyId, label = "Read or listen", mode: modeP
       <div className="progress-bar" role="progressbar" aria-label="Narration progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={isCurrent ? p.percent : 0}>
         <div className="progress-fill" style={{ width: `${isCurrent ? p.percent : 0}%` }} />
       </div>
+      {hasChunks && (
+        <p className="small narration-counter" data-testid="narration-counter">
+          {`Sentence ${Math.min(cursor + 1, chunks.length)} of ${chunks.length} · ${isCurrent ? p.percent : 0}%`}
+        </p>
+      )}
       <div className="player-status" role="status">
         <span className="small">{isQueued ? queue?.message : isCurrent ? p.message : "Press Play all to begin the collection."}</span>
       </div>
@@ -216,15 +315,18 @@ export function NarrationPlayer({ storyId, label = "Read or listen", mode: modeP
       </details>
 
       <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">{announcedChunk}</p>
-      <button
-        type="button"
-        className="btn btn-secondary btn-sm transcript-toggle"
-        aria-expanded={transcriptOpen}
-        aria-controls={transcriptId}
-        onClick={() => setTranscriptOpen((open) => !open)}
-      >
-        {transcriptOpen ? "Hide text" : "Show text"}
-      </button>
+      {mode === "read" && <ReaderToolbar />}
+      {mode === "listen" && (
+        <button
+          type="button"
+          className="btn btn-secondary btn-sm transcript-toggle"
+          aria-expanded={transcriptOpen}
+          aria-controls={transcriptId}
+          onClick={() => setTranscriptOpen((open) => !open)}
+        >
+          {transcriptOpen ? "Hide text" : "Show text"}
+        </button>
+      )}
       <div
         id={transcriptId}
         className={`narration-text reader-text ${mode}-mode`}

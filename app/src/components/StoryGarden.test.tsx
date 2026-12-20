@@ -5,6 +5,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { getDemo, getExperience, getStory } from "../lib/content";
 import { PlayerProvider } from "../lib/player";
 import { usePlayer } from "../lib/playerContext";
+import { setReaderSettings } from "../lib/readerSettings";
 import { StoryGarden } from "./StoryGarden";
 import { StoryPage } from "../pages/Story";
 import { StoryIntroProvider } from "./StoryIntroProvider";
@@ -290,5 +291,26 @@ describe("Story Garden interaction acceptance", () => {
     expect(screen.getByTestId("location")).toHaveTextContent("/stories/WLD-001");
     expect(screen.getByTestId("player-story")).toHaveTextContent("none");
     await finishIntro();
+  });
+
+  it("applies reader preferences to the story section", () => {
+    mockSpeech();
+    setReaderSettings({ fontSize: 20, lineHeight: 1.9, measure: 68, theme: "light" });
+    renderGarden("YAV-001");
+    fireEvent.click(screen.getByRole("button", { name: "Read" }));
+
+    const section = document.querySelector("section.story-garden");
+    expect(section).not.toBeNull();
+
+    fireEvent.click(screen.getByRole("button", { name: "Sepia" }));
+    expect(section).toHaveAttribute("data-reader-theme", "sepia");
+
+    fireEvent.click(screen.getByRole("button", { name: "Larger text" }));
+    expect(section!.getAttribute("style")).toContain("--reader-font: 22px");
+
+    fireEvent.click(screen.getByRole("button", { name: "Night" }));
+    expect(section).toHaveAttribute("data-reader-theme", "night");
+
+    setReaderSettings({ fontSize: 20, lineHeight: 1.9, measure: 68, theme: "light" });
   });
 });

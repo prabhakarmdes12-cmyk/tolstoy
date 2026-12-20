@@ -382,13 +382,17 @@ describe("continuous cinematic playback", () => {
     fireEvent.click(screen.getByRole("button", { name: "Start device queue" }));
     finishTransition();
     const bar = within(screen.getByRole("region", { name: "Continuous playback" }));
-    // Compact: status plus Stop and the order switch — no transport repeat.
+    // Compact: essentials only — play/pause, Stop, order switch, and the
+    // full-screen expand. The on-page player still owns sentence transport.
     expect(bar.getAllByRole("status")[0]).toHaveTextContent("Playing");
+    expect(bar.getByRole("button", { name: "Pause" })).toBeInTheDocument();
     expect(bar.getByRole("button", { name: "Stop" })).toBeInTheDocument();
     expect(bar.getByRole("group", { name: "Collection order" })).toBeInTheDocument();
-    expect(bar.queryByRole("button", { name: "Pause" })).toBeNull();
-    // The full player on the story page owns the transport instead.
-    expect(screen.getByRole("button", { name: "Pause" })).toBeInTheDocument();
+    expect(bar.getByRole("button", { name: "Open full-screen player" })).toBeInTheDocument();
+    // The full player on the story page owns the sentence transport instead.
+    const pagePlayer = within(screen.getByRole("region", { name: "Story reader and narration player" }));
+    expect(pagePlayer.getByRole("button", { name: "Next sentence" })).toBeInTheDocument();
+    expect(screen.getAllByRole("button", { name: "Pause" }).length).toBeGreaterThanOrEqual(2);
     expect(synth.speak).toHaveBeenCalledTimes(1);
   });
 });

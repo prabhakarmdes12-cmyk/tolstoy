@@ -357,3 +357,10 @@ html[data-page-hidden="true"] *,html[data-page-hidden="true"] *::before,html[dat
   .story-card:hover .story-card-art .story-cover,.story-card:focus-visible .story-card-art .story-cover,.btn:hover{transform:none}
   .listen-mode .reader-text{scroll-behavior:auto}
 }
+
+/* Header story-skip renders as icon circles: the text labels stay for
+   accessible names but must not overflow the 42px buttons. */
+.garden-story-nav .story-nav-label{display:none}
+
+/* Guarantee contrast for the active sentence over any artwork. */
+.cinematic-caption{background:linear-gradient(180deg,rgba(8,24,20,0) 0%,rgba(8,24,20,.46) 30%,rgba(8,24,20,.7) 100%);border-radius:20px;padding:26px 18px 28px;margin:6px -10px 0}

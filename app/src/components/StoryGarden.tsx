@@ -1,9 +1,10 @@
 import { useEffect, useRef } from "react";
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { languageLabel, stories } from "../lib/content";
 import { isInteractiveTarget, hasKeyboardModifier } from "../lib/keyboard";
 import { usePlayer } from "../lib/playerContext";
+import { useReaderSettings } from "../lib/readerSettings";
 import { useIntroMusic } from "../lib/introMusicContext";
 import { usePlaybackQueue } from "../lib/playbackQueueContext";
 import type { DemoRetelling, Story, StoryExperience } from "../lib/types";
@@ -30,6 +31,7 @@ export function StoryGarden({ story, demo, experience, coverCaption, statusLabel
   const queue = usePlaybackQueue();
   const { mode, setMode } = player;
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const reader = useReaderSettings();
   const storyIndex = stories.findIndex((item) => item.id === story.id);
   const previous = storyIndex > 0 ? stories[storyIndex - 1] : undefined;
   const next = storyIndex >= 0 ? stories[storyIndex + 1] : undefined;
@@ -64,7 +66,17 @@ export function StoryGarden({ story, demo, experience, coverCaption, statusLabel
   const title = story.title.display;
 
   return (
-    <section className={`story-garden ${mode}-mode${queueActive ? " queue-active" : ""}`} aria-label={`${title} story experience`} data-mode={mode}>
+    <section
+      className={`story-garden ${mode}-mode${queueActive ? " queue-active" : ""}`}
+      aria-label={`${title} story experience`}
+      data-mode={mode}
+      data-reader-theme={reader.theme}
+      style={{
+        "--reader-font": `${reader.fontSize}px`,
+        "--reader-lh": String(reader.lineHeight),
+        "--reader-measure": `${reader.measure}ch`,
+      } as CSSProperties}
+    >
       <div className="garden-backdrop" aria-hidden="true">
         <StoryArtwork story={story} eager decorative className="garden-backdrop-art" />
       </div>
@@ -100,14 +112,14 @@ export function StoryGarden({ story, demo, experience, coverCaption, statusLabel
             </div>
             <nav className="garden-story-nav" aria-label="Previous and next story">
               {previous ? (
-                <StoryLink storyId={previous.id} onClick={clearForNavigation} aria-label="Previous story" title={previous.title.display} data-testid="previous-story"><ChevronLeftIcon />Prev</StoryLink>
+                <StoryLink storyId={previous.id} onClick={clearForNavigation} aria-label="Previous story" title={previous.title.display} data-testid="previous-story"><ChevronLeftIcon /><span className="story-nav-label">Prev</span></StoryLink>
               ) : (
-                <button type="button" disabled aria-label="Previous story" data-testid="previous-story"><ChevronLeftIcon />Prev</button>
+                <button type="button" disabled aria-label="Previous story" data-testid="previous-story"><ChevronLeftIcon /><span className="story-nav-label">Prev</span></button>
               )}
               {next ? (
-                <StoryLink storyId={next.id} onClick={clearForNavigation} aria-label="Next story" title={next.title.display} data-testid="next-story">Next<ChevronRightIcon /></StoryLink>
+                <StoryLink storyId={next.id} onClick={clearForNavigation} aria-label="Next story" title={next.title.display} data-testid="next-story"><span className="story-nav-label">Next</span><ChevronRightIcon /></StoryLink>
               ) : (
-                <button type="button" disabled aria-label="Next story" data-testid="next-story">Next<ChevronRightIcon /></button>
+                <button type="button" disabled aria-label="Next story" data-testid="next-story"><span className="story-nav-label">Next</span><ChevronRightIcon /></button>
               )}
             </nav>
           </div>
