@@ -643,13 +643,13 @@ p{margin:0 0 1em}
 .ls-karaoke-current:hover{color:#F3D99B}
 .ls-karaoke-next{display:none;margin:0;color:rgba(228,238,233,.48);font-size:.95rem;line-height:1.5;text-shadow:0 2px 10px rgba(0,0,0,.4)}
 @media (min-width:1100px){.ls-karaoke-next{display:block}}
+.ls-transport{display:flex;align-items:center;justify-content:flex-end;gap:clamp(8px,1.3vw,16px)}
 @media (max-width:1000px){
   .ls-hud-row{grid-template-columns:1fr;gap:10px}
   .ls-hud-id{justify-content:space-between}
   .ls-hud-id .ls-hud-titles{flex:1}
   .ls-transport{justify-content:center}
 }
-.ls-transport{display:flex;align-items:center;justify-content:flex-end;gap:clamp(8px,1.3vw,16px)}
 .ls-seek{display:block;margin-top:2px}
 .ls-seek input{width:100%;min-height:26px;accent-color:#F3D99B;cursor:pointer}
 .ls-progress-labels{display:flex;justify-content:space-between;gap:12px;font-size:.74rem;color:#D7E7E1;font-variant-numeric:tabular-nums}
